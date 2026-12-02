@@ -280,6 +280,13 @@
    "found": 46,
    "new": 6,
    "cumulative": 215
+  },
+  {
+   "date": "2026-12-02",
+   "shown": 8,
+   "found": 34,
+   "new": 8,
+   "cumulative": 223
   }
  ],
  "deals": {
@@ -2249,11 +2256,75 @@
    "stage": "Announced",
    "value": "$1.3 billion",
    "usd": 1300000000.0
+  },
+  "tempus|personalis": {
+   "acquirer": "Tempus",
+   "target": "Personalis",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Completed",
+   "value": "$1.5 billion",
+   "usd": 1500000000.0
+  },
+  "gold fields|northern star": {
+   "acquirer": "Gold Fields",
+   "target": "Northern Star",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Announced",
+   "value": "$3.6bn",
+   "usd": 3600000000.0
+  },
+  "leonardo|raft": {
+   "acquirer": "Leonardo",
+   "target": "Raft",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Completed",
+   "value": "$450 million",
+   "usd": 450000000.0
+  },
+  "midocean|santos": {
+   "acquirer": "MidOcean",
+   "target": "Santos",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Announced",
+   "value": "$2.3 billion",
+   "usd": 2300000000.0
+  },
+  "bombardier|mitsubishi": {
+   "acquirer": "Bombardier",
+   "target": "Mitsubishi",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Completed"
+  },
+  "assa abloy|gunnebo": {
+   "acquirer": "ASSA ABLOY",
+   "target": "Gunnebo",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Completed"
+  },
+  "intesa|mps": {
+   "acquirer": "Intesa",
+   "target": "MPS",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Pending approval"
+  },
+  "kkr|coco ichibanya": {
+   "acquirer": "KKR",
+   "target": "CoCo Ichibanya",
+   "first_seen": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "stage": "Announced"
   }
  },
  "totals": {
-  "deals": 215,
-  "with_usd_value": 108,
-  "usd": 911029700000.0
+  "deals": 223,
+  "with_usd_value": 112,
+  "usd": 918879700000.0
  }
 }
