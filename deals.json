@@ -1,322 +1,375 @@
 {
-  "date": "Wednesday, December 02",
-  "generated_at": "2026-12-02T09:06:15.761121+00:00",
+  "date": "Thursday, December 03",
+  "generated_at": "2026-12-03T13:28:44.279445+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Tempus completes acquisition of Personalis for $1.5 billion, while Gold Fields increases its offer for Northern Star to $3.6 billion.",
+  "lede": "Nvidia is securing approval for its $7 billion Mellanox deal, while GIP and EQT have taken private AES for $35.1 billion.",
   "deals": [
     {
-      "acquirer": "Tempus",
-      "target": "Personalis",
-      "value": "$1.5 billion",
+      "acquirer": "Nvidia",
+      "target": "Mellanox",
+      "value": "$7 billion",
       "pinned": false,
-      "stage": "Completed",
-      "articles": 4,
-      "outlets": 4,
-      "latest": "2026-12-01T23:21:40+00:00",
+      "stage": "Pending approval",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-03T09:15:00+00:00",
       "sources": [
         1,
         2,
-        3,
+        3
+      ],
+      "stripped": [],
+      "headline": "Nvidia and Mellanox Deal",
+      "body": "Nvidia is securing approval for its $7 billion Mellanox deal by keeping key technology outside the US [1, 2, 3]. The deal's status is pending approval [1, 2, 3].",
+      "found": [
+        {
+          "n": 1,
+          "acquirer": "Nvidia",
+          "target": "Mellanox",
+          "stage": "Completed"
+        },
+        {
+          "n": 2,
+          "acquirer": "Nvidia",
+          "target": "Mellanox",
+          "stage": "Completed"
+        },
+        {
+          "n": 3,
+          "acquirer": "Nvidia",
+          "target": "Mellanox",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "GIP",
+      "target": "AES",
+      "value": "$33.4bn",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-03T09:08:37+00:00",
+      "sources": [
         4,
         5,
         6
       ],
       "stripped": [],
-      "headline": "Tempus and Personalis Deal Completed",
-      "body": "Tempus has completed its acquisition of Personalis, leading to Personalis' delisting from the Nasdaq stock exchange [1, 2, 3]. The deal was valued at approximately $1.5 billion, with Tempus taking ownership of Personalis' cancer-test partnership [2, 4]. The acquisition was initially announced with a cash election of $600 million, as stated in the merger agreement [5, 6].",
+      "headline": "GIP and EQT Take Private AES",
+      "body": "GIP and EQT have taken private AES [4, 5, 6]. AES has delisted from the stock market [6]. The deal is valued at $35.1 billion [4].",
       "found": [
         {
-          "n": 1,
-          "acquirer": "Tempus",
-          "target": "Personalis",
-          "stage": "Completed"
-        },
-        {
-          "n": 2,
-          "acquirer": "Tempus AI",
-          "target": "Personalis",
-          "stage": "Completed"
-        },
-        {
-          "n": 3,
-          "acquirer": "Tempus AI",
-          "target": "Personalis",
-          "stage": "Completed"
-        },
-        {
           "n": 4,
-          "acquirer": "Tempus",
-          "target": "Personalis",
+          "acquirer": "GIP",
+          "target": "AES",
+          "stage": "Completed"
+        },
+        {
+          "n": 5,
+          "acquirer": "GIP",
+          "target": "AES",
+          "stage": "Completed"
+        },
+        {
+          "n": 6,
+          "acquirer": "GIP",
+          "target": "AES",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Gold Fields",
-      "target": "Northern Star",
-      "value": "$3.6bn",
+      "acquirer": "Northern Star",
+      "target": "Gold Fields",
+      "value": "$38.5 billion",
       "pinned": false,
       "stage": "Announced",
       "articles": 3,
       "outlets": 3,
-      "latest": "2026-12-02T08:31:37+00:00",
+      "latest": "2026-12-03T06:22:00+00:00",
       "sources": [
         7,
         8,
         9,
-        10
+        10,
+        11,
+        12,
+        13
       ],
       "stripped": [],
-      "headline": "Gold Fields to Buy Northern Star",
-      "body": "Gold Fields is acquiring Northern Star [7, 8, 9]. Gold Fields is increasing its offer by $3.6 billion [7, 8, 9]. Gold Fields is adding $3.6 billion in cash to its bid [7, 8, 9].",
+      "headline": "Northern Star and Gold Fields Deal",
+      "body": "Northern Star and Gold Fields are in a takeover bid [8, 9, 10]. Gold Fields has revised its takeover bid for Northern Star [7, 10]. The bid includes a cash component [11, 12, 13].",
       "found": [
         {
           "n": 7,
-          "acquirer": "Gold Fields",
-          "target": "Northern Star",
-          "stage": "Announced"
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
+          "stage": "Rumored"
         },
         {
           "n": 8,
-          "acquirer": "Gold Fields",
-          "target": "Northern Star",
-          "stage": "Announced"
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
+          "stage": "Completed"
         },
         {
           "n": 9,
-          "acquirer": "Gold Fields",
-          "target": "Northern Star",
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
           "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Leonardo",
-      "target": "Raft",
-      "value": "$450 million",
-      "pinned": false,
-      "stage": "Completed",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-02T08:51:37+00:00",
-      "sources": [
-        11,
-        12
-      ],
-      "stripped": [],
-      "headline": "Leonardo and Raft Deal",
-      "body": "Leonardo acquired Raft for $450 million [11, 12]. The deal is now completed [11, 12].",
-      "found": [
-        {
-          "n": 11,
-          "acquirer": "Leonardo",
-          "target": "Raft",
-          "stage": "Completed"
-        },
-        {
-          "n": 12,
-          "acquirer": "Leonardo DRS",
-          "target": "Raft",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "MidOcean",
-      "target": "Santos",
-      "value": "$2.3 billion",
+      "acquirer": "Hershey",
+      "target": "Built Brands",
+      "value": "$2.8 billion",
       "pinned": false,
       "stage": "Announced",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-02T02:32:00+00:00",
+      "latest": "2026-12-03T12:34:06+00:00",
       "sources": [
-        13,
         14,
         15
       ],
       "stripped": [],
-      "headline": "MidOcean and Santos Deal",
-      "body": "MidOcean is seeking a 4.99% stake in Santos [13, 15]. MidOcean is offering $2.3 billion for the stake [14, 15]. The deal has been announced [13, 14, 15].",
+      "headline": "Hershey to Buy Built Brands",
+      "body": "Hershey agreed to buy protein-bar maker Built Brands [14, 15]. The deal was announced on December 3 [14, 15]. Nothing new has been reported since the announcement [14, 15].",
       "found": [
-        {
-          "n": 13,
-          "acquirer": "MidOcean",
-          "target": "Santos",
-          "stage": "Completed"
-        },
         {
           "n": 14,
-          "acquirer": "MidOcean",
-          "target": "Santos",
-          "stage": "Pending approval"
+          "acquirer": "Hershey",
+          "target": "Built Brands",
+          "stage": "Announced"
+        },
+        {
+          "n": 15,
+          "acquirer": "Hershey",
+          "target": "BUILT Brands",
+          "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Bombardier",
-      "target": "Mitsubishi",
+      "acquirer": "Archer",
+      "target": "Boeing",
       "value": "",
       "pinned": false,
       "stage": "Completed",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-02T08:05:55+00:00",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-03T08:19:47+00:00",
       "sources": [
         16,
-        17
-      ],
-      "stripped": [],
-      "headline": "Bombardier and Mitsubishi Deal",
-      "body": "Bombardier has acquired Mitsubishi's factory [16, 17]. The deal is now completed [16, 17]. The acquired factory will now be part of Bombardier [16, 17].",
-      "found": [
-        {
-          "n": 16,
-          "acquirer": "Bombardier",
-          "target": "Mitsubishi",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "ASSA ABLOY",
-      "target": "Gunnebo",
-      "value": "",
-      "pinned": false,
-      "stage": "Completed",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-02T07:18:00+00:00",
-      "sources": [
+        17,
         18
       ],
       "stripped": [],
-      "headline": "ASSA ABLOY Completes Gunnebo Acquisition",
-      "body": "ASSA ABLOY has completed its acquisition of Gunnebo [18]. The deal is now completed [18].",
+      "headline": "Archer Completes Boeing Acquisition",
+      "body": "Archer has completed its acquisition of Boeing's Wisk, Insitu and SkyGrid [16, 17]. The deal is now completed and Archer has added significant revenue-generating operations to its business [16, 17]. The acquisition was announced in November, and Archer has now received the FAA market survey certificate [18].",
       "found": [
         {
-          "n": 18,
-          "acquirer": "ASSA ABLOY",
-          "target": "Gunnebo",
+          "n": 16,
+          "acquirer": "Archer",
+          "target": "Boeing",
+          "stage": "Completed"
+        },
+        {
+          "n": 17,
+          "acquirer": "Archer Aviation",
+          "target": "Boeing",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Intesa",
-      "target": "MPS",
+      "acquirer": "Renaissance US LLC",
+      "target": "Citigold Corporation",
       "value": "",
       "pinned": false,
-      "stage": "Pending approval",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-02T07:00:26+00:00",
+      "stage": "Announced",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-03T07:09:23+00:00",
       "sources": [
         19,
         20
       ],
       "stripped": [],
-      "headline": "Intesa and MPS Deal",
-      "body": "The Intesa and MPS deal is a €34 billion acquisition of Monte dei Paschi [19, 20]. The deal is pending approval from Italian antitrust authorities [19]. Intesa CEO is confident of antitrust clearance for the deal [20].",
+      "headline": "Renaissance US LLC to Acquire Citigold Corporation",
+      "body": "Renaissance US LLC is acquiring Citigold Corporation [19, 20]. The deal was announced by Renaissance US LLC [19, 20]. No further information is available [19, 20].",
       "found": [
         {
           "n": 19,
-          "acquirer": "Intesa",
-          "target": "MPS",
+          "acquirer": "Renaissance US LLC",
+          "target": "Citigold Corporation",
+          "stage": "Completed"
+        },
+        {
+          "n": 20,
+          "acquirer": "Renaissance US LLC",
+          "target": "Citigold Corporation Limited",
+          "stage": "Pending approval"
+        }
+      ]
+    },
+    {
+      "acquirer": "Merck KGaA",
+      "target": "Bio-Techne",
+      "value": "$11.3B",
+      "pinned": false,
+      "stage": "Completed",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-02T18:05:04+00:00",
+      "sources": [
+        21,
+        22
+      ],
+      "stripped": [],
+      "headline": "Merck KGaA Buys Bio-Techne",
+      "body": "Merck KGaA has acquired Bio-Techne in a $11.3 billion deal [21, 22]. The deal is now completed [21, 22]. The stock has been delisted after the acquisition [22].",
+      "found": [
+        {
+          "n": 21,
+          "acquirer": "Merck KGaA",
+          "target": "Bio-Techne",
+          "stage": "Completed"
+        },
+        {
+          "n": 22,
+          "acquirer": "Merck KGaA",
+          "target": "Bio-Techne",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "KKR",
-      "target": "CoCo Ichibanya",
-      "value": "",
+      "acquirer": "Magnolia Oil & Gas",
+      "target": "WildFire",
+      "value": "$4 Billion",
       "pinned": false,
       "stage": "Announced",
-      "articles": 1,
+      "articles": 2,
       "outlets": 1,
-      "latest": "2026-12-02T03:39:43+00:00",
+      "latest": "2026-12-02T23:11:24+00:00",
       "sources": [
-        21,
-        22,
         23,
         24
       ],
       "stripped": [],
-      "headline": "KKR to Acquire CoCo Ichibanya",
-      "body": "KKR is acquiring CoCo Ichibanya, a Japanese curry chain [21, 22, 23]. The deal was first announced in November [21, 22, 23]. No further updates are available [21, 22, 23].",
+      "headline": "Magnolia Oil & Gas to Buy WildFire",
+      "body": "Magnolia Oil & Gas is set to acquire WildFire [23, 24]. The deal is worth over $4 billion [23, 24]. No further information is available [23, 24].",
       "found": [
         {
-          "n": 21,
-          "acquirer": "KKR",
-          "target": "CoCo Ichibanya",
-          "stage": "Completed"
+          "n": 23,
+          "acquirer": "Magnolia Oil & Gas",
+          "target": "WildFire",
+          "stage": "Announced"
+        },
+        {
+          "n": 24,
+          "acquirer": "Magnolia Oil & Gas",
+          "target": "WildFire",
+          "stage": "Announced"
         }
       ]
     }
   ],
-  "also": [],
-  "brief": "Tempus completes acquisition of Personalis for $1.5 billion, while Gold Fields increases its offer for Northern Star to $3.6 billion.\n\nTempus / Personalis (Completed): Tempus and Personalis Deal Completed. Tempus has completed its acquisition of Personalis, leading to Personalis' delisting from the Nasdaq stock exchange [1, 2, 3]. The deal was valued at approximately $1.5 billion, with Tempus taking ownership of Personalis' cancer-test partnership [2, 4]. The acquisition was initially announced with a cash election of $600 million, as stated in the merger agreement [5, 6].\nGold Fields / Northern Star (Announced): Gold Fields to Buy Northern Star. Gold Fields is acquiring Northern Star [7, 8, 9]. Gold Fields is increasing its offer by $3.6 billion [7, 8, 9]. Gold Fields is adding $3.6 billion in cash to its bid [7, 8, 9].\nLeonardo / Raft (Completed): Leonardo and Raft Deal. Leonardo acquired Raft for $450 million [11, 12]. The deal is now completed [11, 12].\nMidOcean / Santos (Announced): MidOcean and Santos Deal. MidOcean is seeking a 4.99% stake in Santos [13, 15]. MidOcean is offering $2.3 billion for the stake [14, 15]. The deal has been announced [13, 14, 15].\nBombardier / Mitsubishi (Completed): Bombardier and Mitsubishi Deal. Bombardier has acquired Mitsubishi's factory [16, 17]. The deal is now completed [16, 17]. The acquired factory will now be part of Bombardier [16, 17].\nASSA ABLOY / Gunnebo (Completed): ASSA ABLOY Completes Gunnebo Acquisition. ASSA ABLOY has completed its acquisition of Gunnebo [18]. The deal is now completed [18].\nIntesa / MPS (Pending approval): Intesa and MPS Deal. The Intesa and MPS deal is a €34 billion acquisition of Monte dei Paschi [19, 20]. The deal is pending approval from Italian antitrust authorities [19]. Intesa CEO is confident of antitrust clearance for the deal [20].\nKKR / CoCo Ichibanya (Announced): KKR to Acquire CoCo Ichibanya. KKR is acquiring CoCo Ichibanya, a Japanese curry chain [21, 22, 23]. The deal was first announced in November [21, 22, 23]. No further updates are available [21, 22, 23].",
+  "also": [
+    {
+      "n": 25,
+      "note": "Apollo, CPPIB to take Capital Power private in $14-billion deal [25]."
+    },
+    {
+      "n": 26,
+      "note": "Audi, Volkswagen to hold crunch talks on planned US plant next week, sources say [26]."
+    },
+    {
+      "n": 27,
+      "note": "Ambienta’s Milena Torciano: From investor to entrepreneur and back [27]."
+    }
+  ],
+  "brief": "Nvidia is securing approval for its $7 billion Mellanox deal, while GIP and EQT have taken private AES for $35.1 billion.\n\nNvidia / Mellanox (Pending approval): Nvidia and Mellanox Deal. Nvidia is securing approval for its $7 billion Mellanox deal by keeping key technology outside the US [1, 2, 3]. The deal's status is pending approval [1, 2, 3].\nGIP / AES (Announced): GIP and EQT Take Private AES. GIP and EQT have taken private AES [4, 5, 6]. AES has delisted from the stock market [6]. The deal is valued at $35.1 billion [4].\nNorthern Star / Gold Fields (Announced): Northern Star and Gold Fields Deal. Northern Star and Gold Fields are in a takeover bid [8, 9, 10]. Gold Fields has revised its takeover bid for Northern Star [7, 10]. The bid includes a cash component [11, 12, 13].\nHershey / Built Brands (Announced): Hershey to Buy Built Brands. Hershey agreed to buy protein-bar maker Built Brands [14, 15]. The deal was announced on December 3 [14, 15]. Nothing new has been reported since the announcement [14, 15].\nArcher / Boeing (Completed): Archer Completes Boeing Acquisition. Archer has completed its acquisition of Boeing's Wisk, Insitu and SkyGrid [16, 17]. The deal is now completed and Archer has added significant revenue-generating operations to its business [16, 17]. The acquisition was announced in November, and Archer has now received the FAA market survey certificate [18].\nRenaissance US LLC / Citigold Corporation (Announced): Renaissance US LLC to Acquire Citigold Corporation. Renaissance US LLC is acquiring Citigold Corporation [19, 20]. The deal was announced by Renaissance US LLC [19, 20]. No further information is available [19, 20].\nMerck KGaA / Bio-Techne (Completed): Merck KGaA Buys Bio-Techne. Merck KGaA has acquired Bio-Techne in a $11.3 billion deal [21, 22]. The deal is now completed [21, 22]. The stock has been delisted after the acquisition [22].\nMagnolia Oil & Gas / WildFire (Announced): Magnolia Oil & Gas to Buy WildFire. Magnolia Oil & Gas is set to acquire WildFire [23, 24]. The deal is worth over $4 billion [23, 24]. No further information is available [23, 24].\n\nAlso worth knowing:\n- Apollo, CPPIB to take Capital Power private in $14-billion deal [25].\n- Audi, Volkswagen to hold crunch talks on planned US plant next week, sources say [26].\n- Ambienta’s Milena Torciano: From investor to entrepreneur and back [27].",
   "sources": [
     {
       "n": 1,
-      "title": "Tempus completes acquisition of Personalis, leading to Nasdaq delisting By Investing.com",
-      "source": "Investing.com Canada",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ2REYzlQS2J1bHpNcEdRYjJqZVVJcEwxLWs2RjRUdlRVRUg0amtUelJFSXRCQVd3MDRITmVyeDAzaklDVFZTYW5YM1dZTU1VcldiMmtjSktwV3ctR25YOVA2WjlpdkdTb2JpVFMxQUw1bFI0OElJYkZfaTVXdHFYbk93S2JMN3d6MFRFSnVfRV9GYm5CSmIxbFNLZDBfdWdTQlY2Zmh0Q3dnVEZxZUFBZlVLRTBjU2JWSGd5UUpsNGthVHVVcjM1MG9FYw?oc=5",
-      "snippet": "Investing.com Canada",
-      "published": "2026-12-01T23:21:40+00:00"
+      "title": "Nvidia chose China over US to secure approval for $7 billion Mellanox deal",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMU1ra2ZRVUVpSmdqS2RQVGZOMFE5Y292OVdCdDhnSHFueEx2MHp3QlNobTVQWTRHcnpic2s0ZWxvMEtIOG1HSS1mR0hYVDQ0MWdlaW5xUFdRZ0ZNU0F6VWgzQU1BekRIUkFzc1lHMlp1WGlMUHJfWXdGMnF4OWY0Qm5hSFI0U0dVWjk2TVd0Y3Z5RFZ2QlFFdm4wYlZxaURuNWxtY0RZczVSME5fcTQ2TzdaNmRZd3ZGWE1KeXNLbHZhbTRPVlZQSEFHZkdTVFk5aDRaaFpRUUQ3Z2pR0gHiAUFVX3lxTFBYVlVJOWxHWGMyLW1DUUFwb29qbUJvV2ZJeHZxVnhsZzJ1UzRqM2tMNS04NTdwRDJ0SS1IUHhOSW1vaGVRMFo0T2EwNzZEQ21mS095QVBxLTE5QUIxbzZpZmRrOW5tSjNBYm5LWnE2YVpRdlR2ajNtbl9hZlpDUHNtdlZxTlJ4MFl1aDBTVmtJdUdMeUdURWRwVXhtZ0ktUTJtaUlUbnlTTWI2OGk4QWJyQ1FkbVQya1RjbzZPRGFCRDNhYlFWRElJaDhFX2VhSENsN2RKbElUT2NXRTRsWHZrTmc?oc=5",
+      "snippet": "The Times of India",
+      "published": "2026-12-03T09:15:00+00:00"
     },
     {
       "n": 2,
-      "title": "Tempus AI completes $1.5 billion Personalis deal, taking ownership of cancer-test partner",
-      "source": "Superpower Daily",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQTFRYlBTNG1ENjJCMFNabXVDYXJ6WEVXbTVUcWcyNXc5MmlMWEdlTHBEZmFsVUNZNDJJZHRjZ3BJeU50TVB5VDM2ZmpRc0FVcFZLY09mZGhaRkpkQWJtSVFVVFBndi05LTNxMlJlTXFPX0w0anBCdmlhZy0wQXZnRk5BXzFfRGJKOUxrRHRKRk82ZUNwT3p4aDRIRDJWb3BxTmJVcG9zUVBzV2txMkxJODV1THpleE40dG1xcEVB?oc=5",
-      "snippet": "Superpower Daily",
-      "published": "2026-12-01T23:00:28+00:00"
+      "title": "Nvidia Agreed to Keep Key Technology Outside US for China's Approval of Mellanox Deal, Says US Lawmaker",
+      "source": "Ratopati",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzdoTFhmbEd2bzRDeFFiZjNScElGZzBEVkJGRnBlaWtHbmgtOXM3ekxyZXZEdzYwcG54NklDZFFJVl9QSWU3a2pLV3pWQThCaWJDRFpObExfWmprZ01Rb1FURF85OG5lUUVzSjM5ZkNSbGVEMXJ4cFM2NWtiUDNGci1qLThjN0VrS3pTdG41Q0RDQU1Hd3huT3JPOTRuUExGamZFRUNzdU1oVHZmNWROb19lUUMycXNqRlNvOHh3?oc=5",
+      "snippet": "Ratopati",
+      "published": "2026-12-03T08:31:43+00:00"
     },
     {
       "n": 3,
-      "title": "Tempus AI completes Personalis acquisition with about US$600M in cash and US$900M in stock",
-      "source": "Mugglehead Investment Magazine",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZFNSRHlDU21HdzM5ZkNpTHFzSWx4YkIzdFZJVUdaNjl3LVVNZHBtVWVQbUVfN05yQmJlUlZsM2tKaDJFWVozemhfalY5T1FnQ3Q0WWp4RTRYYjVrQnUzaThiX2hSMnF5R3BvSEhNZ2dhREt5RVR3WkQ1RHB6Y0Vma0hxaDQ?oc=5",
-      "snippet": "Mugglehead Investment Magazine",
-      "published": "2026-12-01T15:21:04+00:00"
+      "title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUpoYXpqYVBJZnNHbmRqbzVDNFRPOXJWWElIZlh0UVFkbGg1V2hTbUY4WFBNUEhZLTk5bnQ2amhhSDR1dl9VZnlhQXVOZl8tV0FldlR5amRWTEtIU0lVZVBDdlZWU2F1eF9WOTAtWU1MWThwWmN3VlB2aWZxTlh4WTdJam95bkR4eWY5Zy1wUmhVM25CUUxZbmdldGhadXJ4cnJuYTRFNlR2N05GRzNmUWotdUZZazU5c1gyc1FDb3hwMFA0ZVI4?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-03T06:08:00+00:00"
     },
     {
       "n": 4,
-      "title": "Tempus Completes Acquisition of Personalis",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNS0lkUmJSV21zTEdUOS05c0FSaWQ4X21YTTZvQ0Jsb0p6LU5zMXVnLVJMX2pTRFpGQVNLX3NrVWJoUXJEbEpiT1NCOVNlYUoyY2tfU29jLW5JY3V2OUFYWDVSaFBscjJ2Y0dPMWxqQ1I0Q0VKaEQ2dTFYZlA0QVJQcjhrZUk0WTJ2blNjYzZ3?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-01T14:16:44+00:00"
+      "title": "GIP, EQT-led group seals USD-35.1bn take-private deal for AES",
+      "source": "Renewables Now",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd2FZV2N1MEhoZVNtWnlaNnMwb3Ntd1kzbzJwZVNmR25lMjd6NEUtYWRubEItT01aTTRrU0VOdGduMER0aW1qeFd0YkJPaW5LcG1Gb3AtMjJQR3pXQ25wMG5nMmhWNWNLZjZpTGJDMWhLVmZFM1YzS2Z1M01vc2ZyQk0zMzFuQ0RndFExMEhXWTVZcllYOXJEMmdLODVveUdwNEE?oc=5",
+      "snippet": "Renewables Now",
+      "published": "2026-12-03T09:08:37+00:00"
     },
     {
       "n": 5,
-      "title": "Tempus to acquire Personalis with $600 million cash election in merger agreement",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1plQVA4Y3YzQnZUdVVyY0FLb29wSWhIWVlrU3BiMGJJdGVxa1pNWDZtQTd4TjFZWTZ4cGxTazdYTlcwU0Q3b0NhNFdKVENEWFNRZ09zWmZFeG40SllSQWtyX2VyemUyQkRJV3pRY2RYdUFRLVNaczdRSUxkMk9CV2RkU1FLN2pVQkFyMjZLbGNhRHlsWndNMFZrNnNSdGR4Y044MTlkaHNZVE9YQmFkQ015QkdSOHFyaDZKTmI4c3cxUURPNDVJbDNfeUcxUzlP?oc=5",
-      "snippet": "Investing.com",
-      "published": "2026-11-25T23:05:27+00:00"
+      "title": "GIP, EQT close $33.4bn AES take-private, leading slate of PE deal closings",
+      "source": "Alternatives Watch",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaWFudDNEc2VVVlZETVpzVXNvRmVBTC1vanFRcU83QTFndFk1NEtKSWY3OE1WR1JOVFBDUExyZ29nUDd4bmNzWXNyVngxTXpHM253NVZuTUlKYnBHaVFLYzdiZUZxSmc4dFFuTlItTFc4amF2a2ZVVmFfRGRMRTdaaFhwbTlrX3FJTkRYSXNXNWd4UFBMdlE?oc=5",
+      "snippet": "Alternatives Watch",
+      "published": "2026-12-03T02:57:55+00:00"
     },
     {
       "n": 6,
-      "title": "Personalis Announces Tempus Merger Cash Election Terms",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVRheU15ODNLanpfeXpmYjZwQXlHQkJyRkJXeTlNTGs0dXNhRUNTb1JkMnI0X2Q2bUVGRVc4cGFQdktNRTlhRjNRRTVaMEdoaHFaU2ZFSEtRTEx5Y3F6ME9Sci1kVUhXR05aRjl2aHpaVmRld1RIbjlHRlRDdFRSMUdCYWY2MW43NE1rX0hpNVBNT1VZeTFpZ0FIUEV5QzRrSllHVEFYNWxEQQ?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-11-25T22:49:34+00:00"
+      "title": "AES delists after $10.7 billion buyout at $15 a share by GIP and EQT",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZHhMa0RTZjRKUUZPTmZoRzFfcE1CdHBUMzAtSW9PM3NjSk9MLUF2d0c4VWlyc3hGMV9Tb3pZVkpjM3IwWEc3a3V3eXV3ZEtCRzhlUjgtMDN2SFhBQ1JBZGJsQzlyb2tGbTlELU1SS3NCTDVXZ2RMekRvOV9IWDRQYU80NjBwSDNuTVZ3d1B0UFNNZ2RMcE1LRHB2UQ?oc=5",
+      "snippet": "Quantisnow",
+      "published": "2026-12-02T22:37:16+00:00"
     },
     {
       "n": 7,
-      "title": "Gold Fields sweetens Northern Star bid with $3.6bn in cash",
-      "source": "The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWjg4cm5SS3g4cS0waEpLTUZlWFItMkhyOVNGdXhwWE45aHNETDNPajVTY2t1RHI2VjE4eldpcXY3dDg4RTU4cEFXSllHOW44TndxZ3VCeFhtdXRSSFExYW5jN0EzdkplV0NJdGtrb2NESVRrNW51SGZvUmlRV3g2RnhmUFZEMTQwWVZreVJJMUJieVBONUkyTUo3YmpjUlZTX0hidzgyZlBZQXBtTVdiT1VLYThiQ25oWXZXalRpdkFtdUVuNFc3LXgzRTJXQ1Q0ZlJHVVhDRFBoSEVaR0NuLXprSlIzeFJlSGV1cmx0N0s3bTU0?oc=5",
-      "snippet": "The Australian",
-      "published": "2026-12-02T08:31:37+00:00"
+      "title": "Northern Star Says Hasn’t Formed View on Latest Gold Fields Bid",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWFTTDVWaXdFbWVJTE5MUHBoS1Y1OVVHUXZBSks3Q25fZnl1ekp2SVFiQ2V2VUFLbUlWODM3anRvREQxX2NVTlY0bE5OTXl4ejlRZXEyLVl2T2YtYWFRUmdpNlhmUVVLbGQ4cFBtRGFCckM2eHJBYzB0clJyMnZHcms3ZTJVbDRNN2FBejFTNTVBemJqeWowWUVOelM4R0NwUVVXVGU1dWRyUlFhOHlDSVkwdmU?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-03T06:22:00+00:00"
     },
     {
       "n": 8,
+      "title": "Northern Star shares rally on revised $38.5 billion Gold Fields takeover bid",
+      "source": "Proactive financial news",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM29mS2RTOWUwekdUX0pHbHJ3d0RBWVNFRm9IYVRwTTNPYndwRVJhWFBWZ3JWeW9DbWxZWWZEZ1hhQm10UU1KU3psbDB5YUw4eDEyamIzMkltcXk3Qm9TV00zMHBKT1NySjNtNDdhcFgzRmJrR2Z4eE5OYjRwVUFYelFwcUEwcThwWEM4dmZ5UHJxd2RTZ0NwR0dkTGlla3ZSSGI2VzBseFdOaHlCN0NjV1RJeVlLdzVsejdMcVVGNjY3LUNKRHhuOVp4aC0wRDlpOGdmWHQ0dEJUdkVkM084?oc=5",
+      "snippet": "Proactive financial news",
+      "published": "2026-12-03T00:40:00+00:00"
+    },
+    {
+      "n": 9,
+      "title": "Gold Fields Raises Takeover Bid for Northern Star, Set to Create World’s Second-Largest Gold Miner",
+      "source": "NAI500",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX0JwMnhGTUdKVENJWUJvY21EeXhnRGxfUTNPNzFfTzFKQzdPUFU3elpIM1pheGtrV3FXSUZBRk1zWkl3WHo2QjV4azUwTklOb2cxcmxwbVFhM3REWnc4Z2ZweVJBaDROOVlqN0lWU081Yk9RazhwTWZsMF9xTzY4YXpNSE9aY3FYSDVsMkZ2WE15QWJMUFVlR2xDajFSRDlDQXd1eWE5Znp6QTlkUHFoRXNhOHByNUlMWHNqaGYtMG9rcExmcndyQQ?oc=5",
+      "snippet": "NAI500",
+      "published": "2026-12-02T23:46:21+00:00"
+    },
+    {
+      "n": 10,
       "title": "Gold Fields sweetens Northern Star takeover bid by A$3.6bn",
       "source": "MiningMX",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLWp2TGhfQk1Tb0ZpR1RBVkQxU2VCQS10a3hGYUZ4eEJyTy1fTG9GWHVXU2JPNVMyNWZMWWc3ZkpwZ3dhSmdtcklYNTctejlnU3hKWHRQaUxsTFFqbnNTX0IwM1VKRF9NTC1kQmE2NUJEZGVERU9VcHhId1gzbXNNRTlrRDRGQ25sRkE?oc=5",
@@ -324,7 +377,7 @@
       "published": "2026-12-02T07:12:51+00:00"
     },
     {
-      "n": 9,
+      "n": 11,
       "title": "Gold Fields adds $3.6b cash to Northern Star takeover",
       "source": "The West Australian",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPckc5ZXhxZUpkcm9NblkzQXU4dkZ3RUJBRTNwLTMxazc5Qmk4elZqaTlHWDA3UE5ETVVFdFRIeElBT3Q1bVBqdS1wVU15RUR6aW5TTERXT0RuYUlqakpjZlZ0Q3BTaGVvZkFwN0dzVXY0RldDUHlKQmNXaWtHc0FzRldybkQtejFDN2tzeHZTdFRqVDZMOVFsa3RwMVpuc0xtcVBTOElGZEVJZmJZYUtLOC1sWFo1aVFjNG5JSklQektRc1ozU01aRXUxUWoyaTFLOEFHRFgyWE1ZaTZSYS1BMnhXTWpuN25IUkVIeGRR?oc=5",
@@ -332,188 +385,172 @@
       "published": "2026-12-02T07:01:00+00:00"
     },
     {
-      "n": 10,
-      "title": "Gold Fields urged to sweeten bid for Northern Star",
-      "source": "The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeTB3OFRQRHQ2X2RZQ04tSGgtMEVyZkVhOGZVWWNsS1NtbkJlM3M4TUZwMFBNdXJ0SFZLejN2T1VxR2pHU1RYZ18wMWxwczlWek5SMHRlVWtxUXN6cUdMQlpkQmM4RGJoWm1DbHQ5TXR6TkI1RkVFb2FPYllUaUlPZHFsUVlET2pHYUpBZFlCZnJ4a3c1TnlTT2VtWjR5eTE5eTdxUF9jWVZaWFdBUEUyYzM3UEJ0bjQzZksxQWpCT2RuOHNJVF9LYlNMOFlkaE9nb09iS3F6Y1ZJOXlUa2VUVG95QU9yTHF3dFd5V1BBNkVGbWpiSnJjUmhSY2pmcTlRQm9SQWk0ZXFGVXc?oc=5",
-      "snippet": "The Australian",
-      "published": "2026-11-11T08:00:00+00:00"
-    },
-    {
-      "n": 11,
-      "title": "Leonardo expands US defense AI footprint with $450 million Raft acquisition",
-      "source": "Decode39",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1laYk1QM1Y2WV9PVEhkaDJMYlhIVlhvQzlBTnduM0tVcVFPanFNTHN6Q21aTVJOaGZPNjU0OVNqckx0MGdFcFlHQmtlbU9HTkZyZ09INWMzR1NtMmtQQmFnalRzRHVKVi1XMXowRUNWbzRXVlJmU2ZtTTJyWkJDWFNTa1RXUDdEV01NWjBJZXNRYWlxMktNOFBBMDduaDEwRVdWbQ?oc=5",
-      "snippet": "Decode39",
-      "published": "2026-12-02T08:51:37+00:00"
-    },
-    {
       "n": 12,
-      "title": "Leonardo DRS completes $450M acquisition of Raft",
-      "source": "Virginia Business",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVVBva0NmNXFXdVJucDFEVklUVTBTRFp2Q00ySy1zanBUUkdrWXV6VE54RzdPTmhIeDNvYnVvT2xxbS0zc1hYMGxEeU5xMHZpc2NKVjBzclpRNFliTkJrSzZHcW84MG5tOWxQZ2NIZmxmSmtVUUdtOFY5M1JidEV6M0gxNA?oc=5",
-      "snippet": "Virginia Business",
-      "published": "2026-12-01T16:01:47+00:00"
+      "title": "Gold Fields raises bid cash component for Northern Star takeover",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdE04Qkp0Ti01VVFXY2JjM3BrZ19LcVJiLTdlRnZvVlkyU2JMb1o2UkQxWXZZOF9MNEkzcTRzMFFCeHZjaFowRUVoVkQ0NXlvOVFEb2RTTktaQjFhNW45Tm9pZWh3V0xyMmtlRWlRakYxaVBSVUViclRUWkhZNnEzRUlyUTlLajBWTlBVZ2VsT0JVSDIz?oc=5",
+      "snippet": "Traders Union",
+      "published": "2026-12-02T09:55:35+00:00"
     },
     {
       "n": 13,
-      "title": "Australian LNG Major Santos Says MidOcean Has Built 4.99% Stake",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGRaNmFNbVp1bnBlbk9ZZ1JscGxPZ0Z1c1hub1VRU0ktY0pFWWhTMzhydUlZRzdwbEVSZFo1SERCcU85eUxPV2h0UzlkdFlYSkVUNE1vTi1Va2J2MC1NNE5LQlZiTUtMRWtUNzJiWHNaanVtZExnbGhqSmNfTUpyWU5WLXNhUXJFMDYyVmREUGRMSjgxT0tPVUc1VzRITTlCNUNsS2lpVm4tQXFvcDJYbExkZw?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-12-02T02:32:00+00:00"
+      "title": "Gold Fields sweetens Northern Star bid with $3.6bn in cash",
+      "source": "The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWjg4cm5SS3g4cS0waEpLTUZlWFItMkhyOVNGdXhwWE45aHNETDNPajVTY2t1RHI2VjE4eldpcXY3dDg4RTU4cEFXSllHOW44TndxZ3VCeFhtdXRSSFExYW5jN0EzdkplV0NJdGtrb2NESVRrNW51SGZvUmlRV3g2RnhmUFZEMTQwWVZreVJJMUJieVBONUkyTUo3YmpjUlZTX0hidzgyZlBZQXBtTVdiT1VLYThiQ25oWXZXalRpdkFtdUVuNFc3LXgzRTJXQ1Q0ZlJHVVhDRFBoSEVaR0NuLXprSlIzeFJlSGV1cmx0N0s3bTU0?oc=5",
+      "snippet": "The Australian",
+      "published": "2026-12-02T08:31:37+00:00"
     },
     {
       "n": 14,
-      "title": "LNG investor MidOcean launches US$2.3 billion bid to increase Santos stake",
-      "source": "BNN Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYU5mMWFKVDhMLWRnUEdQNXYxUUNwc2NSTDdDMHU3NmtNWGhZNjdKbzlndjUzV2NRZVZhWS05OVVtTklPOEtOakZBMXNOVGZFR3FhQmdZTWhlamt5bzRrTURfOW5qaW9fbXJvLTQ2d251V3RPVWVnWEZNYXJJM2lzNm5fQkJ4c0NYN2pDUEsxYll1bm43X2RwWWhCNmx3bHZIcElzU2NJNkZmTDdrNkFjUjEyb0pnLXViUnc2WEtONU5SV2w0Qk4zNWttUmJfWWlu?oc=5",
-      "snippet": "BNN Bloomberg",
-      "published": "2026-12-01T17:33:49+00:00"
+      "title": "Hershey agreed to buy protein-bar maker Built Brands in a $2.8 billion deal",
+      "source": "Quartz",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xTVVDdFdZOXhESUpkeGMtU09hZUVzS3pIbTlRMzUwa0dIdnpuR25na1F0Y1RRQ0FEZzBSM2plTXJkZkpkNm1QLUdQYlpiOTdGQUJ1bXNvUkh0akZhWHZqd092U2kyYW51bFdweWR0Nnc1STMzcXc?oc=5",
+      "snippet": "Quartz",
+      "published": "2026-12-03T12:34:06+00:00"
     },
     {
       "n": 15,
-      "title": "MidOcean Energy Seeks $2.3 Billion Stake in Santos, AFR Says",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTTMyajJpUXhHbzlSSzA4VzZ0VVVVQXo4ZWJDQ1paWUtiZC1GbWI4UXA0S2pVUUVOd2tyWTNtazVtQUVkY3N1Y18wQjRFdUpndlU0VGQ3WWpTVmxhZHZXOXhCSjl6X2lpemhuejhGSTJlMVVDNS1YbUFwcTZpM1FxRXVBdkFTZEptblRfcmpBdjZCSVAyQnNPbjJVcWJuQkNyZ2JfMWhDanVobjU2WXc?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-12-01T08:05:15+00:00"
+      "title": "Hershey agrees to buy protein-bar maker BUILT Brands for $2.8 billion",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0dkUVR4aDZBVnJKblo3cFFkNklLbTVLM0dST2tVLUl5b25jZGtieHRzTmE2UDlIdU1XTEl1eFBpdFR1Y1JKMzNta2RPSl9vaEtNZU00V3I2VHhfY1JxRWJhTlpVdUpNd2tObnBDREM4d3ZLZFpxUVF1akpqdUpWVnBuc0d5TjF3OVJTaGhKUjVlQQ?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-03T12:31:26+00:00"
     },
     {
       "n": 16,
-      "title": "Bombardier completes Mitsubishi factory acquisition, bringing all wing production in-house",
-      "source": "Air Data News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbnFQYkZndkp6LWxDckZET1R1RzFxa1lheFVFTmotZXl3M2ZwSGctYTIzX2JEVUZmcDRpVWR2dVFRME1WNkhfUGlRbmt2SXJBMVRPWE9tT2U2MV9XbU5ESmd2cjN1clhJZWJfSXhldXN1Z3FzS3ExaXVLRFFHNTZ4Q2hMVEwwSi1xdm51MzA0YkpHNzNIS0tCaE9KOVg4b2J3WjlsT3VTb2ZCNGJvLXNFZkVXQm1PV1VNblE?oc=5",
-      "snippet": "Air Data News",
-      "published": "2026-12-02T08:05:55+00:00"
+      "title": "Archer completes acquisition of Boeing’s Wisk, Insitu and SkyGrid",
+      "source": "Aerospace Testing International",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcy1GcDBJRzJmOUJtWjA1dTFnOFZrOTVGdzdxSGpmdFJhX19CZE9CSk1FMTJJOVVrWUtMWk1MbzktYTItdDVGY2UteDVoMzZXeXlBcnNGRW4tZkZocGc3SHJKN1FTWTRocE95LXVTOFJsNExDTnF4Mm12NmQ2aG1peUZBSXNlVGE5NG15Z0lDUThaR0RzT3EyaGg4QUNuM0pKMWNhLVUxd1BJeDNkV2o2T0lpYll5NlcteXJj?oc=5",
+      "snippet": "Aerospace Testing International",
+      "published": "2026-12-03T08:19:47+00:00"
     },
     {
       "n": 17,
-      "title": "Bombardier completes acquisition of MHI Canada Aerospace, renames it Bombardier Mississauga Aerostructures",
-      "source": "Avi-Go",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rNTJIU3U2VlNEZTNFanpaMXdzYlJMVGRteTJiTm10ZHlaSV81b3RoZWNLYlNwNWU2SW1wVVRqMDUtcm9HbDBQVU9RWERjbGh4ZEpKcDlvVmxmRENPb0ZZRjVtTDFTaV8wdXc0a0d5bWJKaUU?oc=5",
-      "snippet": "Avi-Go",
-      "published": "2026-12-01T22:42:52+00:00"
+      "title": "Archer Closes Acquisition of Boeing’s Wisk, Insitu and SkyGrid, Adding Significant Revenue Generating Operations to Its Business",
+      "source": "Archer Aviation",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOakw5QTg2ckFKR3lDcTJPb0JNcTVJUHZyOWJaczV4Mzd5S3lYNnlCSUVFaHlZVDktUlBmQ0xnY2lDRkZGVFNHYk44NDhlV3BXdl84THNBdUZQcXNpMlJlLXdkVGh2ZkRyZmxPQjA5R2ktWklmSl8wMEdwci1RUzkzb0RhelRQS2dCLVhCWC1Pa3FZVlg4RmhPZmtRWkVXM0pBNjRzQWNGbnBkTURwVmdubVBzN0p0UERLNGhiUk9EMG5Va29QVUZlZ1F0VEdiQWV3WGFFWFN4WGtQSkVOcnpyNng4SU5VRFZRZm90dnpqT3BKeDJuRzZJMER6ODliQk9tN0xtOS1XT3lTY3ZzZldMM0IycWNrUTBINEtNVS1Fdw?oc=5",
+      "snippet": "Archer Aviation",
+      "published": "2026-12-02T13:13:04+00:00"
     },
     {
       "n": 18,
-      "title": "ASSA ABLOY (ASSA_B) Completes Gunnebo Entrance Control Acquisition",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcFFXQTd0Z0tzMVE5S19mWi1vUTVPVXBTQ1FmVEFPb2VkVkllR1hPaEVYUlk0WmJmOW0wZGVNNTdfYlRQMGl5RjNLUmVCNmR4UzY3ZlVzWm5yZ2dpMmx3enBhNExGcVRCTl9vckFoc0ZMSGlETW9HRU9pMFBzeGpRdEdoNlpxQ0I0V28yQk9fUE1xR0ZmM0FVUFdMNnJoQzJJVVJVWDhtd0QyaUp1NnlmRWhtbzBvSEtSaWRKbmlRVmFtN0RR?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-02T07:18:00+00:00"
+      "title": "Archer Announces Q3 2026 Results; Receives FAA Market Survey Certificate Unlocking LA Operations and Boeing Deal Close Imminent",
+      "source": "Archer Aviation",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNU2hyOEZWbFVBenF1SFZ3SHVUNUQwN2k5X1JNaURsVk0xOU9hWWg3dXBLekNvdDJjcTc2QXlkTk5IbDM0UEtkMzFybWkwNTl2MU1RZzlUZmRwdk1XSXBJeUJEcTlHU1JkNGx4QkpDbHgyR0szTy11U24zVFVaRDgzZzdZWmc2T1Nya1h0b2xRS2tfYi1CcHZ2VHRHbXlpOFlsdzR0NXo1cWlCUzJrVzI1NWd1LXBvZ0dTX0pfeWxkUGJrRWczZ2RiSTZkRjJ4bjVtcVNMcUZKNnVLUGNjT0wzc3oyVURGQXhaN3FFYVJPVk9nM3ZJOUkxRk50bzNVMGp3M2JWWnhCUU9pZ1Y2R3pYZzRUSW43UG1PUTYw?oc=5",
+      "snippet": "Archer Aviation",
+      "published": "2026-11-09T21:08:10+00:00"
     },
     {
       "n": 19,
-      "title": "Italy antitrust OKs Intesa-MPS deal imposing trustee, different b",
-      "source": "Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVFY2RVpTRWdhX2pmTXZRMVJQeWFXUFJ3S011ODdZRjJvNDRHSHBneHlTVUREdDJXNVB6OUgzUXBaSERiNG5RYThfSW9LaGNzeFRiUzc4WGxaZ0p2SnphbFhfQkIxVC1MVnFiMTY3UHFwaDI4NDEwckh3SEwxV2FYT3MzemFST1VGTlVjMVo3dmFQWWh3cmt2MQ?oc=5",
-      "snippet": "Global Banking & Finance Review",
-      "published": "2026-12-02T07:00:26+00:00"
+      "title": "Citigold Corporation Receives Unsolicited Proportional Takeover Bid from Renaissance US LLC",
+      "source": "Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ3J3T3hVb2hRTl9TWWlld0x6S2N4cHVtWWJmMXRtM1FkdlR6VXpmeFpGV0hHUmNfaUNYNC1Ld1hhZlppbWUyRnlUeEtFU2xPcFZBYTVSN2NpR1ZmVzVaanZIeGlPanA2bHB1eWJFQjhsVGNaT0tEVkk3bHk0aGRsU3NlY0dleC1xbGpZbEpQU2RSRWVMUHlIamtsOWhaY2YtSkkxMm8xdEYtQWp4OGZ6bENPZW9aODlTOTRRR3U3OUxCRGctQTI3MV8zNmJvQQ?oc=5",
+      "snippet": "Kalkine",
+      "published": "2026-12-03T07:09:23+00:00"
     },
     {
       "n": 20,
-      "title": "Intesa CEO Confident of Antitrust Clearance for €34 Billion Monte dei Paschi Bid",
-      "source": "PYMNTS.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamVqRmV3OG5aVlBmYU93YXpfNlZGX2hnQ2lSZ1pQY1J2d0NCVzhqcjNSUGVqLXVxd0NWaktvbkpSVDRFZzVkZnN4RHhYY2ZmVmEtRld3aHZpcHNlN1FrLTVacmZFTk1UYk40Ym9MdTV2UEtTX3VqZ2VidVZVbEpIUVI5aDJnamw5SV9FVWRsdFZaUjV1NFNjU0tQR3o2ekMyWjlVQlpaVzdldllFMXRaWks4S2k?oc=5",
-      "snippet": "PYMNTS.com",
-      "published": "2026-11-03T20:34:40+00:00"
+      "title": "Renaissance US LLC Launches Proportional Takeover Bid for Citigold Corporation Limited",
+      "source": "Finance News Network",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnpDcnFXS0k5OFhRMjVDYjNMdFhranE3bmo2cTdFU2ZXQ3poVEdLUU5tT1hlVk15WXBMZmtST1hTZG9JMzV1OHVONXhnekJwVUFFbjNEdXdkZEh6LXh0YkhMQ3liZjRzNnlOSVl4LXp1ZWNjZ1BYXy1lUGgwaFVQNg?oc=5",
+      "snippet": "Finance News Network",
+      "published": "2026-12-03T02:55:23+00:00"
     },
     {
       "n": 21,
-      "title": "KKR to acquire CoCo Ichibanya operator in take-private deal",
-      "source": "QSR Media Asia",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcVpWN2ZyQ0lHYkcyTm01aEVfYlE0OTJINzhkdzRCcnFMMzhNQXlxSWtDNHFWaFVYSlM4UnpEV09WRUw4RktDdzQwa3RfaE12a2cxTng5R0tQY19QMUpfN0tkZ0JnM2RnU21zN1dWWDVmejh2dUI3WEhJd05OVk1lN2h6NlEtWW5YNkZGNjBZUzN6UDQ?oc=5",
-      "snippet": "QSR Media Asia",
-      "published": "2026-12-02T03:39:43+00:00"
+      "title": "Merck KGaA completes $11.3B acquisition of Bio-Techne in life sciences bet",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWhTVldRbUNVZ29sWVZfNUNhX05RZmhNam9zVmVrVUVnSkp6MmlCeHlfMVZaUFdBdDhKdVFUZmNJWkV6cTRFOGQxdmwtZ19yUHVYSVVNbkVKd2ZBVzd5czNpNDJrTV9zcl9rTjEtREFRYmp0QWVrMF9ER3M1VmRfQVhGM2RXV19UaVRUS0JPNkREakdGU2ZTdA?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-02T18:05:04+00:00"
     },
     {
       "n": 22,
-      "title": "KKR launches bid to take Ichibanya private in $1.06 billion deal",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQM1k1aGppN1hNbGxVNTA3cXhIWWdnakZING5KMkkwb0l2cFFVdjJVQ093cF82dDE5Y19LSF9iQVNtbks4YkVFYzhjc0ZzN21MRzYwQmFzVUlmREExUmhKQzNOcl91TU9CRTFtYXF5ZUh1cmRSTzVBTkEteVpGRmxMNkxvTmZDb1VEMV91TExsNA?oc=5",
-      "snippet": "Traders Union",
-      "published": "2026-11-30T13:48:35+00:00"
+      "title": "Merck KGaA closes $11.3 billion Bio-Techne buyout and delists the stock at $73 a share",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc0hfX3JSV2x3YTFQeWI2aUNBLWkxTU5KWnJKeFY4c3pKOTlBRERBVGhYd2RYTV9yb3l1Z2xDT2FvbDAxUFJtM0cwTlpSbWxKZG5PSEV2NGNiM1UybjRkT2g0SDN5dTJtQUpBUExuVGlHWDMxTnZPNzlaNGdqNC1DX3hSOEJCUHVlY0NuYmQxY3hVSlVkMG9pWFk1TnVjSm1OMGJBLTg2djY2d1E?oc=5",
+      "snippet": "Quantisnow",
+      "published": "2026-12-02T17:07:11+00:00"
     },
     {
       "n": 23,
-      "title": "KKR Bids for Japanese Curry Chain Ichibanya in $1.1 Billion Deal",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVpoQndrU0NfSW54MUlaaTR5dEUycEJPYXJhT1ZIM2N2Q1NSbnp4QVVjMXNvb3NtR0JLUE9kLUZhVzZUNTkxVEFpcmp3c0xQVE1MQjlDajRKRGh6ZndjZERDVEJjVERUa0FfcmRVaThTOWlBQUtFV2ROcDJFSEFjU1BrNXQtYmdDNk5pcWhMbTJTdnk1NHRBR29EOTZWMDdyREVsS2NOVVlId2NDNlhaTDZuOTg?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-11-30T13:02:16+00:00"
+      "title": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion",
+      "source": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
+      "snippet": "EnergyNow.com",
+      "published": "2026-12-02T23:11:24+00:00"
     },
     {
       "n": 24,
-      "title": "KKR Is Said to Emerge as Preferred Bidder for Japanese Curry Chain Ichibanya",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTGJFeHlEdGhrZVIwNWVQNDBCdFI1V3BGakotSHZUSTdnNlgzb0xiMGhEbmkxNjdSZGU4Q3cyYmhkWFFtSGQzaG9RNXgxb1RnLUV6b3lCa2dKb1dvbFlmbTRzUXVPakxNNU5yaUFpZXVuOVIyRUpJa2YySXVaUW02emY3Z2p2dWE1ZHNOdlVyb0lZQk9pMk8zSkYzM2JaVVRzSWc2ZElTU2N4QnM5Nl9jLTFDMUpTMDJ5eHlTWWVScDlDeXBCbEE?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-11-17T08:48:31+00:00"
+      "title": "M&A: Magnolia Oil & Gas to Buy WildFire Energy in $4.06 Billion Deal",
+      "source": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVBXM1dLLWlsb1FCVHVmZ29aejE5aUc5cldRczNkZ2tTNEY2elZNTGctQzJkWXU1ak9jTVVSQnc5RVhBSGs5QWpOeWVnc1pwRENIVWQ4eURYdlVIQ1JmRVFkZkJPTHJYUVowT1k0XzhoYzhCbEhRc0ZhRUpmZGN0cno3VUZUM0hmZUt3OGFQd0c1MjZqQnc?oc=5",
+      "snippet": "EnergyNow.com",
+      "published": "2026-12-02T22:59:03+00:00"
     },
     {
       "n": 25,
-      "title": "IP risks that can undermine a deal",
-      "source": "pv magazine Global",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DNFcxY2FFd2NzNWh3ZXR3RzhVWEdpUWxndHdRa0U1ZERJVFpLai1tVWFwRWNfNUh6OHhzanY5Rk00NER6NkFPMG4xRmlSbWg0cmZMODZ3TTdaeEQ1ZkJDZ2lTUTg1anFBU1A3RE1zZ2EtT3dvbl9aZU9PR09hcVk?oc=5",
-      "snippet": "pv magazine Global",
-      "published": "2026-12-02T08:11:19+00:00"
+      "title": "Apollo, CPPIB to take Capital Power private in $14-billion deal",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT1lNNWkyTzEyaDVveVVLMWttaWxGaXlNbXI2UENGNnZxOUMteFZmV0lxR2Z2V0w4NGlxN0ZLeVhVRmJlVEQyVEhETk5CQ3B1WTlpYWY5V2Y3enhzN2VGbkUzd29aTVV2c3dzdUhxSmp3QzFTTVA3djh5anFSRDlzUUgxX0lVelNZQW44MzdRU1V2VTVNSjFSOG0xMUQxX3p2OThxVEtnVWxEUTQzMnFjWg?oc=5",
+      "snippet": "The Globe and Mail",
+      "published": "2026-12-03T13:03:55+00:00"
     },
     {
       "n": 26,
-      "title": "Key facts: FCC okays 1M satellites; Tesla merger warning; NVIDIA deal",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONHZvNkFGUm8wa215bXIyYUM5cl9WdktoakkyVHhsN0M1dVAxYVNMbG56elZpQ05JXzZwOVgwbzZqTlIwcVhHdWVFR1ZNVF9iNXd0U3E5RXRrc19nM29sOC1SbUREZG5EQzR6THI2cEhEZno2M2RsVmVtaWJENkROUDBTbng0NTR4VFpCaEUwVlBiNmZLSndmVXpsQWh3d0ZZY1VIX2p0NzVsMU1jMDFuQ3QtT3BZTi1TT21TR1BDOUdmVTFKbUNz?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-02T08:00:00+00:00"
+      "title": "Audi, Volkswagen to hold crunch talks on planned US plant next week, sources say",
+      "source": "SRN News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRFNtVklvZkkzVk1zdllVX3dheDFycXlRT3I2d0NNUGlQUmoxc1NCVTY1OWZJcTFpNkFkMkVvMUZwUzlHcE5ENklLUk9oNTZKQmFXVzVQbnc5MS1hX2xkU1ZXendfWkZKYnNpcTY1SlZHV29HR2t1QnE3bldBSk1fRHFCNERJSFpoTFBQdm9abW5aS2wzdWxYb2x2WFRMN3Nq?oc=5",
+      "snippet": "SRN News",
+      "published": "2026-12-03T12:13:59+00:00"
     },
     {
       "n": 27,
-      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law.",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW1mQlF1enZUSmV4cWdCTU1wbEVwTXlBeUFNVUxuWGdUREx3M2dTMTcyWkxfeURXTmJ1bTFrOS1oaXphRHVRMVlyOG9KX1RDU3BaTk9IOVA4VWVDZmhQekhxM3VBcjJ4Rm5rV0VjSUNXemJXTThtZGRacEtsbFRkS2QxVGdyNlBxQ0NEdWxtT2hEelZ6eXpNTGF3SXg4WGM0ak5ZYW5Rd216UXBvNUswMEZnUzJHZ2JN?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-02T07:32:07+00:00"
+      "title": "Ambienta’s Milena Torciano: From investor to entrepreneur and back",
+      "source": "PEI Private Equity",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFlaU0Vpa3ZadDJWM0dhNkhjOWRadTZLWGg0NHMzQ000ME5Ed2UtMXNINVFTdDZnV3h3cUQ4UEFKbW1KSWpuelBEN09zNWVvNGd5UWI3NmMwNE9sdDA5V1V6cFNsbWw1NXhmVWxJS0NlZGpCck5OY0ZBVHVNWkhYX2NEZWRkdWl5X2Q1cFVKY3dGenh5dko2M2wyRU5UN2lnbEVwTlF6aUpHcklMSXJLWkVVaG1DVTA?oc=5",
+      "snippet": "PEI Private Equity",
+      "published": "2026-12-03T12:12:29+00:00"
     },
     {
       "n": 28,
-      "title": "Samsung Electronics Weighs Cutting About 10,000 DX Division Jobs as Phone and Appliance Businesses Post Two Straight Quarterly Losses",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XZm9LSHJtVXdjS1EzbmlkQkxnZTBHMm51RTRQS2dVSFJRUW8taF9OM3ZydWJmVzBSTU1mSFhybmVVNmF3cXhlZENNR0wtVFZhWGN2bGp5ZUVtTzY4YUZyT1BMSWM2a1VhSjZ0d1BOV0NsM1BRVEE?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-12-02T06:06:00+00:00"
+      "title": "MISC winds up dormant product tanker unit",
+      "source": "The Edge Malaysia",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWdTQ0OFU4OWN2QUxhcHphMHpqQVhhSW1VczZNQVJLaDYyM25KTHFraW02OWUtUG9md2hDWnQxVnhaUTZGa016UE0zM0xfRmxJ?oc=5",
+      "snippet": "The Edge Malaysia",
+      "published": "2026-12-03T12:04:40+00:00"
     },
     {
       "n": 29,
-      "title": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring",
+      "title": "Private Equity Clashes With Wall Street Over Who Can Hold Debt",
       "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeGwxbTdCNmFycHYtX21LRHN1Y0ZfU3NEYXdKb0p6NHA5Rml5dmxpV3VtZTBkYlVXWGVaTjBNWUFwcW9sdmRRSE5TQmZrV1VnbHRUcy15bUpXWUZ0cndycE1pdnVjMG01WFFsM3gwR3ZqS21LejFWMl9XaWtsUFhDWjNENWJpSWNZUVJPd3Rwa0VScnJRb08tNGZsX0JGOEtGbHhGbkZKTWJaM1pHeFhvM2ZSbXhnOG9oQ3l4Zg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzRFU1c5aUpmZ3pvWW5RaDR3ZVNraWtjNUgzUFU4aEFnWWcyeVdfMmptaUtWUFlTczdMNE5FWjNPY3p6aE1aVUZ1Sl9ycmYtY2Q3MUs2MVZBTU9QR0c4SEtvV190STN0blAzUGNRMFpVeGotbnFlN2t0My10dHZ6ZHVUbm5rVGRUNW5QSUNBZU95dXpzeUdEb09vQjVCMWNIMExUeDJzOUh0aWstUUQxY1VQNA?oc=5",
       "snippet": "Bloomberg.com",
-      "published": "2026-12-02T04:58:00+00:00"
+      "published": "2026-12-03T12:02:02+00:00"
     },
     {
       "n": 30,
-      "title": "Air Industries (AIRI) Calls Off Tenax Merger; Shares Rise 6%",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzQ2eE80cEpUbThXRi13V0wxb0U1azlENjJZbktzRmlmQVVjLTVNUTUyblRqY00xaHBmVnRnR2N4T1ZTbXVTV1Y4ZTBWX1JBb25wYjdWNGhSRG1FcmpETHlxdExZWVJDU09XSXFGSmhyWUdKN0lVR05mclZWY0pKWlpjN0h1bnFJSlhIV1ZLQnU5b1pzdWZPOTVpbw?oc=5",
-      "snippet": "GuruFocus",
-      "published": "2026-12-02T04:16:00+00:00"
+      "title": "Deutsche AM completes the acquisition of Peakside Capital Advisors and launches a value-add real estate fund",
+      "source": "RankiaPro",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPV3VCTFA5enFFb0ZTTXo5WlY4Y29oa2NuUXphNWpndVcxdUtzUnIteU5LOS1zek52TGpPa3BPTk5hbXViZFpKUzZzNmZBR2lkVW1MQ1NHTG1Md3ViNUJ6elh4Snd1WXlGSmVySkh1WmFMclhKbk95eGo2ZlV4MEJDa3dxbjRocVU5OUFqTU9vbzA4enZtd3I3eWZjQ0JjY0Z2b2w4WWlmSVBDVFRwYmh5T0l2cWdYMkFyTTA5YlJwU1IwekphN0V2amRyTGdvOGdIODI4cE5n?oc=5",
+      "snippet": "RankiaPro",
+      "published": "2026-12-03T11:49:06+00:00"
     },
     {
       "n": 31,
-      "title": "Sapphire Foods and Devyani International File Joint NCLT Application for Merger Approval",
-      "source": "Sahi",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS0M2S0lVX3l2VDdrakx4LWk2QktEeURMNmxMYzdSM2Y0ZjdNd0pibXdBandvVGUxSHFOQThmN2xBdlRrNFJ2ZGotZmtvREJna2NLWTRUUWcyd0lOOW5YWi1BRVBUVmlIbzJHZURJaFJZaUM0cDlBNnZBd0dpQlpVT2s3YU1VQm95NUdnTG0teTdORkF1QVJ5VjJqbjVUXzJXWTE3YXA3LUw4X0tDdF9jdnBwRmo?oc=5",
-      "snippet": "Sahi",
-      "published": "2026-12-02T03:47:20+00:00"
+      "title": "Corient eyes $8bn Monaco wealth firm",
+      "source": "Financial News London",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdWlVemdjSlNIcEZxckZJN3o0SGp5V0Z0WEhRN0RQYkluMFFGQTYyc0ZOdWFoU2FRRVNZM3FEUkVISWVLZVFOSFNUVjFYamVRNW1iUVVXeE1RLUxJcjh6c1ZqYWhuTmRZUzZ6LXZSQzdHY3JzSzFEajNCWGhjdTJFZjVpSTM?oc=5",
+      "snippet": "Financial News London",
+      "published": "2026-12-03T11:43:31+00:00"
     },
     {
       "n": 32,
-      "title": "India Eyes Biggest-Ever BrahMos Export Deal As UAE In Talks To Buy Missiles Worth $800 Million: Report",
-      "source": "Swarajya",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXNBbTBiMk1hY0ljTU9WWTJqc3NxN0NKeWczVGJKRnFJeEszRDNjcndRWnYwNWREc3NKbllKTkFjWHdLRDI1bTJGOGJQMGo1eF90NjdlbmN5Sk9fWVJtNEJjMkRHeFk5VHdqaThaQk0wb2FpbXROQzhhMzM3cllYOUpMNmY2MXJqLWR2aTFObUR6YTNsYTRFd012Q05LTk9WWVd6eGlUUXdFd0V1RlFqQkFoVkhKMXpQRlNLTnJxMndOLW1kWnZrN2RR0gHaAUFVX3lxTE13WnN1TV9ZT2tkdVY4VUFIc1dQV0x6WGRsaDFMVXJJUnZYb0dsX2c1cThRSjUxX3ZMUk5XQ0ZRcWhaWlZvcklhaV9MN2RldVNuVVh5NDhoMzFTcWcwakVPcTJXMzVSRmc4azNZYnRBS29GU0gyS0p2cWRqbXFLOTUtRDMyN2YtMll3U0M0X1hWdmRwa2ZYVHZMOTlCWklUNWRVektlZUdDTHhMd3F2Mk9YUFZmY09FR1pXVUZpZjNxblEtRzZLUkNrbGxTQS1RdG5Wd2RQSDNobGpn?oc=5",
-      "snippet": "Swarajya",
-      "published": "2026-12-02T03:44:38+00:00"
+      "title": "Vinted in talks to fundraise at €16 billion value",
+      "source": "FashionNetwork France",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObmh6LWpMMDQ0UVdNSTMtbElhV2x3dG1RZVFFUzRlclllNXJVaGY3RkJDMTlrMHluQzJ3V0k2UEdSckNoLWdNdkJWM0hUdFZiSlc2NWh0VWxXcnRJX3JybGt5MHBPRWdRUzBfZ2N2Q1pBR1BkZXltSW83QWxsWFNmTE5CdjVrMnAtX1B0TGs1c3ltdzhPZHk3LWJoWkc?oc=5",
+      "snippet": "FashionNetwork France",
+      "published": "2026-12-03T11:40:42+00:00"
     }
   ],
   "cited": [
@@ -526,6 +563,7 @@
     7,
     8,
     9,
+    10,
     11,
     12,
     13,
@@ -538,160 +576,160 @@
     20,
     21,
     22,
-    23
+    23,
+    24,
+    25,
+    26,
+    27
   ],
   "invalid_citations": [],
-  "example_prompt": "Deal: Tempus and Personalis.\nStage: Completed.\n\nHeadlines:\n[1] Investing.com Canada, Dec 01 06:21 PM ET: Tempus completes acquisition of Personalis, leading to Nasdaq delisting By Investing.com\n    Investing.com Canada\n[2] Superpower Daily, Dec 01 06:00 PM ET: Tempus AI completes $1.5 billion Personalis deal, taking ownership of cancer-test partner\n    Superpower Daily\n[3] Mugglehead Investment Magazine, Dec 01 10:21 AM ET: Tempus AI completes Personalis acquisition with about US$600M in cash and US$900M in stock\n    Mugglehead Investment Magazine\n[4] Quantisnow, Dec 01 09:16 AM ET: Tempus Completes Acquisition of Personalis\n    Quantisnow\n[5] Investing.com, Nov 25 06:05 PM ET: Tempus to acquire Personalis with $600 million cash election in merger agreement\n    Investing.com\n[6] TipRanks, Nov 25 05:49 PM ET: Personalis Announces Tempus Merger Cash Election Terms\n    TipRanks\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: Nvidia and Mellanox.\nStage: Pending approval.\n\nHeadlines:\n[1] The Times of India, Dec 03 04:15 AM ET: Nvidia chose China over US to secure approval for $7 billion Mellanox deal\n    The Times of India\n[2] Ratopati, Dec 03 03:31 AM ET: Nvidia Agreed to Keep Key Technology Outside US for China's Approval of Mellanox Deal, Says US Lawmaker\n    Ratopati\n[3] Reuters, Dec 03 01:08 AM ET: Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says\n    Reuters\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "Tempus / Personalis",
-      "query": "Tempus Personalis acquisition merger deal",
+      "deal": "Nvidia / Mellanox",
+      "query": "Nvidia Mellanox acquisition merger deal",
       "hits": [
         {
-          "n": 5,
-          "similarity": 0.871
-        },
-        {
-          "n": 3,
-          "similarity": 0.815
-        },
-        {
           "n": 1,
-          "similarity": 0.786
-        },
-        {
-          "n": 6,
-          "similarity": 0.783
-        },
-        {
-          "n": 4,
-          "similarity": 0.778
+          "similarity": 0.777
         },
         {
           "n": 2,
-          "similarity": 0.763
+          "similarity": 0.732
+        },
+        {
+          "n": 3,
+          "similarity": 0.728
         }
       ]
     },
     {
-      "deal": "Gold Fields / Northern Star",
-      "query": "Gold Fields Northern Star acquisition merger deal",
+      "deal": "GIP / AES",
+      "query": "GIP AES acquisition merger deal",
       "hits": [
         {
-          "n": 8,
+          "n": 6,
+          "similarity": 0.76
+        },
+        {
+          "n": 4,
+          "similarity": 0.742
+        },
+        {
+          "n": 5,
+          "similarity": 0.741
+        }
+      ]
+    },
+    {
+      "deal": "Northern Star / Gold Fields",
+      "query": "Northern Star Gold Fields acquisition merger deal",
+      "hits": [
+        {
+          "n": 10,
           "similarity": 0.814
         },
         {
-          "n": 9,
-          "similarity": 0.789
-        },
-        {
-          "n": 7,
-          "similarity": 0.746
-        },
-        {
-          "n": 10,
-          "similarity": 0.701
-        }
-      ]
-    },
-    {
-      "deal": "Leonardo / Raft",
-      "query": "Leonardo Raft acquisition merger deal",
-      "hits": [
-        {
-          "n": 12,
-          "similarity": 0.831
+          "n": 8,
+          "similarity": 0.792
         },
         {
           "n": 11,
-          "similarity": 0.753
-        }
-      ]
-    },
-    {
-      "deal": "MidOcean / Santos",
-      "query": "MidOcean Santos acquisition merger deal",
-      "hits": [
-        {
-          "n": 15,
-          "similarity": 0.716
+          "similarity": 0.787
         },
         {
-          "n": 14,
-          "similarity": 0.688
+          "n": 12,
+          "similarity": 0.768
         },
         {
           "n": 13,
-          "similarity": 0.63
+          "similarity": 0.746
+        },
+        {
+          "n": 9,
+          "similarity": 0.746
         }
       ]
     },
     {
-      "deal": "Bombardier / Mitsubishi",
-      "query": "Bombardier Mitsubishi acquisition merger deal",
+      "deal": "Hershey / Built Brands",
+      "query": "Hershey Built Brands acquisition merger deal",
       "hits": [
         {
-          "n": 16,
-          "similarity": 0.766
+          "n": 14,
+          "similarity": 0.753
         },
+        {
+          "n": 15,
+          "similarity": 0.738
+        }
+      ]
+    },
+    {
+      "deal": "Archer / Boeing",
+      "query": "Archer Boeing acquisition merger deal",
+      "hits": [
         {
           "n": 17,
-          "similarity": 0.717
-        }
-      ]
-    },
-    {
-      "deal": "ASSA ABLOY / Gunnebo",
-      "query": "ASSA ABLOY Gunnebo acquisition merger deal",
-      "hits": [
-        {
-          "n": 18,
-          "similarity": 0.833
-        }
-      ]
-    },
-    {
-      "deal": "Intesa / MPS",
-      "query": "Intesa MPS acquisition merger deal",
-      "hits": [
-        {
-          "n": 19,
-          "similarity": 0.685
+          "similarity": 0.773
         },
         {
-          "n": 20,
-          "similarity": 0.678
+          "n": 16,
+          "similarity": 0.768
+        },
+        {
+          "n": 18,
+          "similarity": 0.712
         }
       ]
     },
     {
-      "deal": "KKR / CoCo Ichibanya",
-      "query": "KKR CoCo Ichibanya acquisition merger deal",
+      "deal": "Renaissance US LLC / Citigold Corporation",
+      "query": "Renaissance US LLC Citigold Corporation acquisition merger deal",
+      "hits": [
+        {
+          "n": 20,
+          "similarity": 0.841
+        },
+        {
+          "n": 19,
+          "similarity": 0.809
+        }
+      ]
+    },
+    {
+      "deal": "Merck KGaA / Bio-Techne",
+      "query": "Merck KGaA Bio-Techne acquisition merger deal",
       "hits": [
         {
           "n": 21,
-          "similarity": 0.829
+          "similarity": 0.88
         },
         {
           "n": 22,
-          "similarity": 0.789
+          "similarity": 0.851
+        }
+      ]
+    },
+    {
+      "deal": "Magnolia Oil & Gas / WildFire",
+      "query": "Magnolia Oil & Gas WildFire acquisition merger deal",
+      "hits": [
+        {
+          "n": 24,
+          "similarity": 0.86
         },
         {
           "n": 23,
-          "similarity": 0.77
-        },
-        {
-          "n": 24,
-          "similarity": 0.714
+          "similarity": 0.854
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 203,
-    "headlines_new": 134,
-    "index_size": 2504,
+    "headlines_fetched": 171,
+    "headlines_new": 119,
+    "index_size": 2422,
     "deals_found": 34,
     "deals_shown": 8,
     "extraction_calls": 10,
