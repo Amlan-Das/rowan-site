@@ -301,6 +301,13 @@
    "found": 31,
    "new": 7,
    "cumulative": 236
+  },
+  {
+   "date": "2026-12-08",
+   "shown": 8,
+   "found": 23,
+   "new": 4,
+   "cumulative": 239
   }
  ],
  "deals": {
@@ -2182,10 +2189,10 @@
    "acquirer": "Verizon",
    "target": "Fidium",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-01",
-   "stage": "Rumored",
-   "value": "$6B",
-   "usd": 6000000000.0
+   "last_seen": "2026-12-08",
+   "stage": "Announced",
+   "value": "$6.5 billion",
+   "usd": 6500000000.0
   },
   "slate medicines|fulcrum therapeutics": {
    "acquirer": "Slate Medicines",
@@ -2239,8 +2246,8 @@
    "acquirer": "Tesla",
    "target": "SpaceX",
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "stage": "Rumored",
+   "last_seen": "2026-12-08",
+   "stage": "Terminated",
    "value": "$3.4 Trillion",
    "usd": null
   },
@@ -2339,10 +2346,10 @@
    "acquirer": "Nvidia",
    "target": "Mellanox",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "stage": "Pending approval",
-   "value": "$7 billion",
-   "usd": 7000000000.0
+   "last_seen": "2026-12-08",
+   "stage": "Announced",
+   "value": "$6.9 bn",
+   "usd": 6900000000.0
   },
   "gip|aes": {
    "acquirer": "GIP",
@@ -2357,10 +2364,10 @@
    "acquirer": "Northern Star",
    "target": "Gold Fields",
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-08",
    "stage": "Announced",
-   "value": "$38.5 billion",
-   "usd": 38500000000.0
+   "value": "$25.9 billion",
+   "usd": 25900000000.0
   },
   "hershey|built brands": {
    "acquirer": "Hershey",
@@ -2450,11 +2457,47 @@
    "stage": "Completed",
    "value": "$1.714 billion",
    "usd": 1714000000.0
+  },
+  "tpg|paretohealth": {
+   "acquirer": "TPG",
+   "target": "ParetoHealth",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "stage": "Rumored",
+   "value": "$6.5 billion",
+   "usd": 6500000000.0
+  },
+  "ovintiv|csv midstream": {
+   "acquirer": "Ovintiv",
+   "target": "CSV Midstream",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "stage": "Announced",
+   "value": "$1.2 Billion",
+   "usd": 1200000000.0
+  },
+  "new york times|letterboxd": {
+   "acquirer": "New York Times",
+   "target": "Letterboxd",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "stage": "Announced",
+   "value": "$330M",
+   "usd": 330000000.0
+  },
+  "samsung|modexus": {
+   "acquirer": "Samsung",
+   "target": "Modexus",
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "stage": "Rumored",
+   "value": "$15 Billion",
+   "usd": 15000000000.0
   }
  },
  "totals": {
-  "deals": 236,
-  "with_usd_value": 120,
-  "usd": 1032236700000.0
+  "deals": 239,
+  "with_usd_value": 123,
+  "usd": 1042736700000.0
  }
 }

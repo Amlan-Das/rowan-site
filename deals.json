@@ -1,19 +1,19 @@
 {
-  "date": "Friday, December 04",
-  "generated_at": "2026-12-04T19:52:52.757039+00:00",
+  "date": "Monday, December 07",
+  "generated_at": "2026-12-08T00:41:27.687061+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Apollo and Capital Power are acquiring Capital Power in a $14 billion take-private transaction.",
+  "lede": "Northern Star Resources has rejected Gold Fields' A$42.3 billion takeover bid, ending the takeover bid.",
   "deals": [
     {
-      "acquirer": "Apollo",
-      "target": "Capital Power",
-      "value": "$14bn",
+      "acquirer": "Northern Star",
+      "target": "Gold Fields",
+      "value": "$25.9 billion",
       "pinned": false,
       "stage": "Announced",
-      "articles": 11,
-      "outlets": 10,
-      "latest": "2026-12-04T12:12:10+00:00",
+      "articles": 9,
+      "outlets": 9,
+      "latest": "2026-12-07T23:00:44+00:00",
       "sources": [
         1,
         2,
@@ -25,679 +25,845 @@
         8
       ],
       "stripped": [],
-      "headline": "Apollo and Capital Power Deal",
-      "body": "Apollo and Capital Power are acquiring Capital Power in a $14 billion deal [2, 3, 6]. The deal is a take-private transaction [1, 6]. No new information is available [4, 5, 7].",
+      "headline": "Northern Star Rejects Gold Fields' Takeover Bid",
+      "body": "Northern Star Resources has rejected Gold Fields' takeover bid [1, 2, 3]. The deal was for A$42.3 billion or $25.9 billion [1, 5, 6]. The bid was revised after initial talks [1, 5, 6]. The board's unanimous rejection ends the takeover bid [4, 2, 3].",
       "found": [
         {
           "n": 1,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
           "stage": "Completed"
         },
         {
           "n": 2,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
           "stage": "Completed"
         },
         {
           "n": 3,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
           "stage": "Completed"
         },
         {
           "n": 4,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
           "stage": "Completed"
         },
         {
           "n": 5,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
-          "stage": "Announced"
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
+          "stage": "Completed"
         },
         {
           "n": 6,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
           "stage": "Completed"
         },
         {
           "n": 7,
-          "acquirer": "Apollo Funds",
-          "target": "Capital Power",
-          "stage": "Announced"
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
+          "stage": "Completed"
         },
         {
           "n": 8,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
-          "stage": "Announced"
-        },
-        {
-          "n": 10,
-          "acquirer": "Apollo",
-          "target": "Capital Power",
+          "acquirer": "Northern Star",
+          "target": "Gold Fields",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Couche-Tard",
-      "target": "Cumberland Farms",
-      "value": "$8 Billion",
+      "acquirer": "TPG",
+      "target": "ParetoHealth",
+      "value": "$6.5 billion",
       "pinned": false,
       "stage": "Rumored",
       "articles": 4,
       "outlets": 4,
-      "latest": "2026-12-04T18:25:00+00:00",
+      "latest": "2026-12-07T22:57:07+00:00",
       "sources": [
-        11,
-        12,
         13,
         14,
-        15
+        15,
+        16
       ],
       "stripped": [],
-      "headline": "Couche-Tard to Buy Cumberland Farms",
-      "body": "Couche-Tard is in exclusive talks to buy Cumberland Farms [11, 12, 13]. The deal is reportedly worth $8 Billion [11]. No further information is available at this time [14, 15].",
+      "headline": "TPG and ParetoHealth Deal Rumors",
+      "body": "TPG is reportedly nears a $6.5 billion deal for ParetoHealth [13, 14, 15]. The deal is said to be nearing completion [13, 14, 15]. No new information is available [16].",
       "found": [
         {
-          "n": 11,
-          "acquirer": "Couche-Tard",
-          "target": "Cumberland Farms",
-          "stage": "Announced"
-        },
-        {
-          "n": 12,
-          "acquirer": "Couche-Tard",
-          "target": "Cumberland Farms",
-          "stage": "Rumored"
-        },
-        {
           "n": 13,
-          "acquirer": "Couche-Tard",
-          "target": "Cumberland Farms",
-          "stage": "Rumored"
+          "acquirer": "TPG",
+          "target": "ParetoHealth",
+          "stage": "Announced"
         },
         {
           "n": 14,
-          "acquirer": "Couche-Tard",
-          "target": "Cumberland Farms",
+          "acquirer": "TPG",
+          "target": "ParetoHealth",
           "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Kinterra",
-      "target": "Maronan Metals",
-      "value": "$243m",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-04T17:00:00+00:00",
-      "sources": [
-        16,
-        17,
-        18
-      ],
-      "stripped": [],
-      "headline": "Kinterra to Acquire Maronan Metals",
-      "body": "Kinterra is acquiring Maronan Metals in an all-cash takeover bid [16, 17, 18]. The deal is valued at A$243 million [16, 17, 18]. The takeover bid has been recommended by Maronan Metals [18].",
-      "found": [
+        },
+        {
+          "n": 15,
+          "acquirer": "TPG",
+          "target": "ParetoHealth",
+          "stage": "Announced"
+        },
         {
           "n": 16,
-          "acquirer": "Kinterra",
-          "target": "Maronan Metals",
-          "stage": "Announced"
-        },
-        {
-          "n": 17,
-          "acquirer": "Kinterra",
-          "target": "Maronan Metals",
-          "stage": "Announced"
-        },
-        {
-          "n": 18,
-          "acquirer": "Kinterra",
-          "target": "Maronan Metals",
-          "stage": "Announced"
+          "acquirer": "TPG",
+          "target": "ParetoHealth",
+          "stage": "Pending approval"
         }
       ]
     },
     {
-      "acquirer": "HERSHEY",
-      "target": "BUILT Brands",
-      "value": "$2.8 Billion",
+      "acquirer": "Verizon",
+      "target": "Fidium",
+      "value": "$6.5 billion",
       "pinned": false,
       "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-04T00:17:50+00:00",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-07T20:58:55+00:00",
       "sources": [
+        17,
+        18,
         19,
         20,
         21,
         22,
-        23,
-        24
+        23
       ],
       "stripped": [],
-      "headline": "HERSHEY and BUILT Brands Deal",
-      "body": "HERSHEY is acquiring BUILT Brands for $2.8 Billion [19, 20, 21]. The deal was announced by The Hershey Company [22, 23]. The next step is likely due diligence and integration planning [19, 20, 21].",
+      "headline": "Verizon to Acquire Fidium",
+      "body": "Verizon is acquiring Fidium, a fiber-optic broadband operator [17, 18, 20]. The deal is valued at $6.5 billion [17, 18, 20]. Verizon is also acquiring mid-band spectrum from Array Digital for $1.5 billion [19]. The acquisition was first reported in November [21, 22, 23].",
       "found": [
         {
-          "n": 19,
-          "acquirer": "Hershey",
-          "target": "BUILT Brands",
+          "n": 17,
+          "acquirer": "Verizon",
+          "target": "Fidium",
+          "stage": "Completed"
+        },
+        {
+          "n": 18,
+          "acquirer": "Verizon",
+          "target": "Fidium",
           "stage": "Announced"
+        },
+        {
+          "n": 19,
+          "acquirer": "Verizon",
+          "target": "Fidium",
+          "stage": "Completed"
         },
         {
           "n": 20,
-          "acquirer": "HERSHEY",
-          "target": "BUILT Brands",
-          "stage": "Announced"
-        },
-        {
-          "n": 21,
-          "acquirer": "HERSHEY",
-          "target": "BUILT Brands",
+          "acquirer": "Verizon",
+          "target": "Fidium",
           "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Authentic Brands Group",
-      "target": "True Religion",
+      "acquirer": "Tesla",
+      "target": "SpaceX",
       "value": "",
       "pinned": false,
-      "stage": "Rumored",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-04T04:59:06+00:00",
+      "stage": "Terminated",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-07T22:55:00+00:00",
       "sources": [
+        24,
         25,
-        26
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
       ],
       "stripped": [],
-      "headline": "Authentic Brands Group to Buy True Religion",
-      "body": "Authentic Brands Group is in exclusive talks to buy True Religion [25, 26]. The deal is rumored to be Authentic Brands Group's latest acquisition [25, 26].",
+      "headline": "Tesla and SpaceX Deal Terminated",
+      "body": "Tesla and SpaceX have called off their merger deal over price disputes [24, 25, 26]. The deal was set to be the largest merger in history [25]. The future of the deal remains uncertain [26].",
       "found": [
         {
+          "n": 24,
+          "acquirer": "Tesla",
+          "target": "SpaceX",
+          "stage": "Completed"
+        },
+        {
           "n": 25,
-          "acquirer": "Authentic Brands Group",
-          "target": "True Religion",
-          "stage": "Announced"
+          "acquirer": "Tesla",
+          "target": "SpaceX",
+          "stage": "Completed"
         },
         {
           "n": 26,
-          "acquirer": "Authentic Brands Group",
-          "target": "True Religion",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "White Cap",
-      "target": "American Producers Supply Co.",
-      "value": "",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-04T04:16:06+00:00",
-      "sources": [
-        27,
-        28
-      ],
-      "stripped": [],
-      "headline": "White Cap Acquires American Producers Supply Co",
-      "body": "White Cap has acquired American Producers Supply Co [27, 28]. The deal adds 17 locations to White Cap's portfolio [28]. The acquisition was announced by White Cap [27].",
-      "found": [
-        {
-          "n": 27,
-          "acquirer": "White Cap",
-          "target": "American Producers Supply Co.",
-          "stage": "Completed"
-        },
-        {
-          "n": 28,
-          "acquirer": "White Cap",
-          "target": "American Producers Supply",
+          "acquirer": "Tesla",
+          "target": "SpaceX",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Balchem",
-      "target": "Everwell Health",
-      "value": "",
+      "acquirer": "Nvidia",
+      "target": "Mellanox",
+      "value": "$6.9 bn",
       "pinned": false,
       "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-04T15:53:58+00:00",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-07T21:45:26+00:00",
       "sources": [
-        29,
-        30,
-        31,
-        32,
-        33
-      ],
-      "stripped": [],
-      "headline": "Balchem to Acquire Everwell Health",
-      "body": "Balchem is acquiring Everwell Health [30, 31, 32]. The deal was announced and no further updates are available [29, 33]. The acquisition is expected to expand Balchem's portfolio of specialty nutrients [31, 32].",
-      "found": [
-        {
-          "n": 29,
-          "acquirer": "Balchem",
-          "target": "Everwell Health",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Millicom",
-      "target": "Entel Peru",
-      "value": "$1.714 billion",
-      "pinned": false,
-      "stage": "Completed",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-04T15:41:53+00:00",
-      "sources": [
+        33,
         34,
         35,
         36,
         37,
-        38
+        38,
+        39
       ],
       "stripped": [],
-      "headline": "Millicom and Entel Peru Deal",
-      "body": "Millicom has acquired Entel Peru for $1.7 billion, expanding its presence across 13 Latin American markets [35, 36, 37]. The deal has been completed, with Millicom strengthening its regional footprint across 13 markets [38]. The acquisition marks Millicom's expansion into 13 Latin American markets [34].",
+      "headline": "Nvidia to Keep Mellanox Tech Outside US",
+      "body": "Nvidia agreed to keep key Mellanox technology outside the US to secure China's approval for the deal [38, 39]. The move comes as part of a secret pledge made by Nvidia in 2020, reportedly involving Israeli technology [34]. The deal's terms have raised concerns about national security and the potential for Nvidia to prioritize Chinese interests over US ones [33, 37].",
       "found": [
         {
-          "n": 34,
-          "acquirer": "Millicom",
-          "target": "Entel Peru",
+          "n": 33,
+          "acquirer": "Nvidia",
+          "target": "Mellanox",
           "stage": "Completed"
+        },
+        {
+          "n": 34,
+          "acquirer": "Nvidia",
+          "target": "Mellanox",
+          "stage": "Completed"
+        },
+        {
+          "n": 35,
+          "acquirer": "Nvidia",
+          "target": "Mellanox",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "Ovintiv",
+      "target": "CSV Midstream",
+      "value": "$1.2 Billion",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-07T17:09:00+00:00",
+      "sources": [
+        40,
+        41,
+        42,
+        43
+      ],
+      "stripped": [],
+      "headline": "Ovintiv to Acquire CSV Midstream",
+      "body": "Ovintiv is acquiring CSV Midstream [40, 41, 42]. The deal is an all-cash acquisition [40, 41, 42]. The acquisition was announced on December 7 [40, 41, 42]. No further details are available [40, 41, 42].",
+      "found": [
+        {
+          "n": 40,
+          "acquirer": "Ovintiv",
+          "target": "CSV Midstream",
+          "stage": "Completed"
+        },
+        {
+          "n": 41,
+          "acquirer": "Ovintiv",
+          "target": "CSV Midstream",
+          "stage": "Announced"
+        },
+        {
+          "n": 42,
+          "acquirer": "Ovintiv",
+          "target": "CSV Midstream",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "New York Times",
+      "target": "Letterboxd",
+      "value": "$330M",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-07T15:23:07+00:00",
+      "sources": [
+        44,
+        45,
+        46
+      ],
+      "stripped": [],
+      "headline": "New York Times to Acquire Letterboxd",
+      "body": "The New York Times is acquiring Letterboxd [44, 45, 46]. The deal is worth $330 million [45, 46]. The acquisition is part of the New York Times' efforts to expand its media offerings [46].",
+      "found": [
+        {
+          "n": 44,
+          "acquirer": "The New York Times Company",
+          "target": "Letterboxd",
+          "stage": "Announced"
+        },
+        {
+          "n": 45,
+          "acquirer": "New York Times",
+          "target": "Letterboxd",
+          "stage": "Announced"
+        },
+        {
+          "n": 46,
+          "acquirer": "New York Times",
+          "target": "Letterboxd",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Samsung",
+      "target": "Modexus",
+      "value": "$15 Billion",
+      "pinned": false,
+      "stage": "Rumored",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-07T21:04:00+00:00",
+      "sources": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "stripped": [],
+      "headline": "Samsung to Acquire Modexus",
+      "body": "Samsung is reportedly acquiring Modexus for $15 billion [47, 48, 49]. The deal is still in the rumored stage [47, 48, 49]. The acquisition is seen as a strategic move to secure AI cooling technology [48, 52].",
+      "found": [
+        {
+          "n": 47,
+          "acquirer": "Samsung",
+          "target": "Modexus",
+          "stage": "Completed"
+        },
+        {
+          "n": 48,
+          "acquirer": "Samsung",
+          "target": "Modexus",
+          "stage": "Announced"
         }
       ]
     }
   ],
-  "also": [],
-  "brief": "Apollo and Capital Power are acquiring Capital Power in a $14 billion take-private transaction.\n\nApollo / Capital Power (Announced): Apollo and Capital Power Deal. Apollo and Capital Power are acquiring Capital Power in a $14 billion deal [2, 3, 6]. The deal is a take-private transaction [1, 6]. No new information is available [4, 5, 7].\nCouche-Tard / Cumberland Farms (Rumored): Couche-Tard to Buy Cumberland Farms. Couche-Tard is in exclusive talks to buy Cumberland Farms [11, 12, 13]. The deal is reportedly worth $8 Billion [11]. No further information is available at this time [14, 15].\nKinterra / Maronan Metals (Announced): Kinterra to Acquire Maronan Metals. Kinterra is acquiring Maronan Metals in an all-cash takeover bid [16, 17, 18]. The deal is valued at A$243 million [16, 17, 18]. The takeover bid has been recommended by Maronan Metals [18].\nHERSHEY / BUILT Brands (Announced): HERSHEY and BUILT Brands Deal. HERSHEY is acquiring BUILT Brands for $2.8 Billion [19, 20, 21]. The deal was announced by The Hershey Company [22, 23]. The next step is likely due diligence and integration planning [19, 20, 21].\nAuthentic Brands Group / True Religion (Rumored): Authentic Brands Group to Buy True Religion. Authentic Brands Group is in exclusive talks to buy True Religion [25, 26]. The deal is rumored to be Authentic Brands Group's latest acquisition [25, 26].\nWhite Cap / American Producers Supply Co. (Announced): White Cap Acquires American Producers Supply Co. White Cap has acquired American Producers Supply Co [27, 28]. The deal adds 17 locations to White Cap's portfolio [28]. The acquisition was announced by White Cap [27].\nBalchem / Everwell Health (Announced): Balchem to Acquire Everwell Health. Balchem is acquiring Everwell Health [30, 31, 32]. The deal was announced and no further updates are available [29, 33]. The acquisition is expected to expand Balchem's portfolio of specialty nutrients [31, 32].\nMillicom / Entel Peru (Completed): Millicom and Entel Peru Deal. Millicom has acquired Entel Peru for $1.7 billion, expanding its presence across 13 Latin American markets [35, 36, 37]. The deal has been completed, with Millicom strengthening its regional footprint across 13 markets [38]. The acquisition marks Millicom's expansion into 13 Latin American markets [34].",
+  "also": [
+    {
+      "n": 53,
+      "note": "Meet the top sponsors bankers in Europe [53]."
+    },
+    {
+      "n": 54,
+      "note": "MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid [54]."
+    },
+    {
+      "n": 55,
+      "note": "Silver Lake Beats Suit Over $1.7B Zuora Take-Private Deal [55]."
+    }
+  ],
+  "brief": "Northern Star Resources has rejected Gold Fields' A$42.3 billion takeover bid, ending the takeover bid.\n\nNorthern Star / Gold Fields (Announced): Northern Star Rejects Gold Fields' Takeover Bid. Northern Star Resources has rejected Gold Fields' takeover bid [1, 2, 3]. The deal was for A$42.3 billion or $25.9 billion [1, 5, 6]. The bid was revised after initial talks [1, 5, 6]. The board's unanimous rejection ends the takeover bid [4, 2, 3].\nTPG / ParetoHealth (Rumored): TPG and ParetoHealth Deal Rumors. TPG is reportedly nears a $6.5 billion deal for ParetoHealth [13, 14, 15]. The deal is said to be nearing completion [13, 14, 15]. No new information is available [16].\nVerizon / Fidium (Announced): Verizon to Acquire Fidium. Verizon is acquiring Fidium, a fiber-optic broadband operator [17, 18, 20]. The deal is valued at $6.5 billion [17, 18, 20]. Verizon is also acquiring mid-band spectrum from Array Digital for $1.5 billion [19]. The acquisition was first reported in November [21, 22, 23].\nTesla / SpaceX (Terminated): Tesla and SpaceX Deal Terminated. Tesla and SpaceX have called off their merger deal over price disputes [24, 25, 26]. The deal was set to be the largest merger in history [25]. The future of the deal remains uncertain [26].\nNvidia / Mellanox (Announced): Nvidia to Keep Mellanox Tech Outside US. Nvidia agreed to keep key Mellanox technology outside the US to secure China's approval for the deal [38, 39]. The move comes as part of a secret pledge made by Nvidia in 2020, reportedly involving Israeli technology [34]. The deal's terms have raised concerns about national security and the potential for Nvidia to prioritize Chinese interests over US ones [33, 37].\nOvintiv / CSV Midstream (Announced): Ovintiv to Acquire CSV Midstream. Ovintiv is acquiring CSV Midstream [40, 41, 42]. The deal is an all-cash acquisition [40, 41, 42]. The acquisition was announced on December 7 [40, 41, 42]. No further details are available [40, 41, 42].\nNew York Times / Letterboxd (Announced): New York Times to Acquire Letterboxd. The New York Times is acquiring Letterboxd [44, 45, 46]. The deal is worth $330 million [45, 46]. The acquisition is part of the New York Times' efforts to expand its media offerings [46].\nSamsung / Modexus (Rumored): Samsung to Acquire Modexus. Samsung is reportedly acquiring Modexus for $15 billion [47, 48, 49]. The deal is still in the rumored stage [47, 48, 49]. The acquisition is seen as a strategic move to secure AI cooling technology [48, 52].\n\nAlso worth knowing:\n- Meet the top sponsors bankers in Europe [53].\n- MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid [54].\n- Silver Lake Beats Suit Over $1.7B Zuora Take-Private Deal [55].",
   "sources": [
     {
       "n": 1,
-      "title": "Deal Roundup: Apollo, CPP Investments seal C$21bn Capital Power take-private deal; Bain agrees $2.05bn Harrington exit",
-      "source": "AltAssets Private Equity News",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPX3VieHJvR2sxS3NhOWZPamJUcHhRWEo3MzRhUmhueGhFYUFweGU4UjlpZTFUYlI4RWhrdFhmblNoeVNldmpyTjJwQUlCdjlrT3lGeXUzSkFMMndsektFOFJvNmJxVkdPOWdxRzhPZkV4WnlaMWhaZ1FERHZzMy1iR1gtV3dJbEJKWFhzVmJmQzFkOTRHaG9UY3VQVXNNTUQ3RFhPVXk4OC1VWUtTWkFmcE12eWpyNG5HQVhHSWg3NUxseFlYUWhYYWNxSHBNU1pMdTRxNlcybC15c2pSaHpwUzQwa3ZXMXVfRVdNdWNfTndTQjktNkdTMnZEbUR4ZXczVUROTHJScGNoSHRfRjN5a1o5T0lPVkhPeVVv?oc=5",
-      "snippet": "AltAssets Private Equity News",
-      "published": "2026-12-04T12:12:10+00:00"
+      "title": "Northern Star Rejects Gold Fields' A$42.3 Billion Revised Takeover Bid - News and Statistics",
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2ltWUN4eU5qTHNKV2dlNUJCeUtlMkIzOG1PcEFtZmhuckw0bkRnREtEMjN1cVl0TEhrZkFjTU9kVTdyYzdOSF9FMUQ0TWthVDhtYktPcFRvVF85bEVUd3hzMG5raTg5aEZPbndEVTJKY1owc0pyOEgwNHRDMXFTVHc3S3NOTEJLU2hXV3l0eVZQdjZfWHE3NEVEVnpwYmRKamZPNTA3dW1fZ3FLalZvMG5B?oc=5",
+      "snippet": "IndexBox",
+      "published": "2026-12-07T23:00:44+00:00"
     },
     {
       "n": 2,
-      "title": "Apollo and CPP Investments’ $14bn Capital Power Deal Targets Data Centre Power Demand",
-      "source": "Tekedia",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkpBbm12Q2tmTmNSa1ZtNXp5czV6dDA2dlNXdDhBNDhEaE1nOVpGeE8yN2hMVkhnamNYeFYzWnNlSGExaVkyS3B1SlQyM0QyeGV6M0VNakhCWjlUckk4Vk5HVTZFOFhNOG1kLXlQMUNzaDJVWDBza243d21jMFVTbVZ4elA3aE5nTHZreW93M3hLN2NaMldsTlJ6ZnI3X0pSeVpGRFZ6UzdZc1FV?oc=5",
-      "snippet": "Tekedia",
-      "published": "2026-12-04T11:43:03+00:00"
+      "title": "Northern Star Resources board unanimously rejects Gold Fields takeover bid",
+      "source": "Mining.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUGI3dENsTHBndkdEM2Q4b3J4emZSQlRaeERtNzJmMER2clp1eXkzQ2s0dlVSNWpJMzV0eHQ2aS1rTVVIamhiQ0JaYUx6andJYXdlVTM4OGpMM2x2NzRwQ0YtaTJzUmZ2SUVndkhVRWlIOHhlczc0UG1ZdWxtdUtLUTY3MXk3bFlLMGJMUC1DWnJUN2JqNFF1SGJjcEYyNTA?oc=5",
+      "snippet": "Mining.com",
+      "published": "2026-12-07T22:52:30+00:00"
     },
     {
       "n": 3,
-      "title": "Apollo and CPP Investments to acquire Capital Power for $14bn",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQnN1bG9uLVhfeGNPbDhrRWVDQlQya2lYSmZ0RHRhclNmbEtGZDJMdF9ldUxTQWhFd3I5VlRTZU14YWJKWFZqNlhFenh2M2JuamRGbTc4anhYZGhlT2ctaVpvalg0T2E1WXJVTE9ZQlhTanNLc3hfaWtaX3N6SG9Pd25rTGRGSTFhZkJIag?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-04T08:33:37+00:00"
+      "title": "Northern Star Rejects Latest Takeover Offer From Gold Fields",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZTdjSHM3dmZWVGpsMWtPYWFUUnk4RUdUbHhRUzVSb0Q4b0ZSak9RNHdvZ25QbTlOSDdrbi1RenJjdkJjdE82N0FVOHhkakkxNW5QWWtQS3JFaGhjMVIycjVoWk9kUkU2Q1FNQjc4SUIwTlU1Z1VsQVQ0T1JLQVlCOTdmQ3RINEw0QW95anFHTEFjNXRRbW9hRlNFdENuREZIOVF1ZmoyVTBxM1hKc05EUnZR?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-07T22:45:29+00:00"
     },
     {
       "n": 4,
-      "title": "Apollo and CPP Investments to Buy Capital Power in C$14 Billion Deal",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOemdxNHkzZmNxRE4zaDVpTWNjZmVGeFVlQ0pqRTVHN3dXaHJsUUliMTJBTTRBWEdiZF9NdlNWbnlTNGVTb0ZBTjB5N2I4aFkxaS1yVG1hc3JGaElYUmFvSzhHM0dFSWZsQVhveG9keFl0QzlHd1RJTHZsc1hSTnViZUR0X0x6b1hKWDU3VUFhbWQ4Q0JrekE?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-04T06:17:00+00:00"
+      "title": "Northern Star Board Unanimously Rejects Sweetened Gold Fields Takeover Bid",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFZzU2NRdkhxazdFbjFCUFRLdzh0a2tWanRDOW9kXzIyanJIbEZtTk4yWXNkdXZaNlB2RHZPR2dZX00xTHo3Ymg2b2RuUXVtUTd2UHRUdU1uOEVxemVTaVZFeng5YktwVXQ4NV9UZ0hISE5XSk5ManotM0swZ2VOX2ljM1pRZ2xNT2Q2YUg0VWVtcnp1WXV5aF9BRQ?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-07T22:32:07+00:00"
     },
     {
       "n": 5,
-      "title": "Apollo, CPPIB to Acquire Capital Power in $10 Billion Deal",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQampFSkNWNmc1T2gtTjFDSE1aVmk3Q3N4WjBwRzZjLXN0al9scUhOdV8wTWc4TjI4YWhBamlvZFhBZ01QQi02ZkllUER6SDRUYzF4MUtrYW00S0NPX3ctd1FfN2tCMENUckNhd1hONENEOV9ZeWwtNGNCWk5fVGNIa29HcXFIeGlEUjFmTTFDZlBmS24zOVdPNnZRTHhDLTRqLWJ3MUtoMWFTeFpEcm56cVFn?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-12-03T23:28:28+00:00"
+      "title": "Australia's Northern Star rejects revised $25.9 billion Gold Fields takeover bid",
+      "source": "Tacoma News Tribune",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YM3Bsa2JzaTFuSmJoNVhGMGhGd250OF9YWC1EZUREOWVTcVFoWUZpSFRmN0Z3Q1FNaDV3UHN2Z204YlRmM3lnU1lvYUhBaWtsZFdHdTNoR0p6WktWTXNjb1hIWHVEaXZDYkQ1cnRhZmNDam9M?oc=5",
+      "snippet": "Tacoma News Tribune",
+      "published": "2026-12-07T22:08:07+00:00"
     },
     {
       "n": 6,
-      "title": "Apollo and CPP Investments Take Capital Power Private in $14 Billion Deal",
-      "source": "Pension Pulse blog",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeHotSUI3ZENXUU1ndS1uazN4eTNJclZuR2szTUVYS1JVSUh4WjBRdVRHdEFJa05JU1pCTjRfcW9jV2lucDN4V1F2VkhjazJZdktIdElkb0dHSVZWNHNWMHp3NGxtQlNPamRNM0xEUmhBN09XRHlhUEtoQ1d3c3YwXzN4WWFpdzh5b0otUm1R?oc=5",
-      "snippet": "Pension Pulse blog",
-      "published": "2026-12-03T23:22:00+00:00"
+      "title": "Australia's Northern Star rebuffs revised $25.9 billion Gold Fields takeover bid",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWDNYTHNpcThveUpzSHBfQkhCUnBwS2t0STFhN0hmNDJpQ3VMc2JRaHAzRHpWVUdpUG15eTg3Ujh5SWF0WjlBR1d0cHFrWVZsSzRpSkM0RFJRRXdOZWJhSHpORFFXTkwyZTEwS2ZVQVo1QnlZWU9RSXVSVE1SQkduOXpoakNmNnhKUGxJTVdIa1M0SVhPUVFEZzN5Rm5aZ2xJRGY3c1JpQ0czM0FQTkhZVXhlTC1uR2JDREE1ckY5RU5hODduTkZqc2N4ZlE?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-07T22:03:34+00:00"
     },
     {
       "n": 7,
-      "title": "Apollo Funds, CPP Investments to buy Capital Power in $9.8 billion deal",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3Nsb2NaZVdDZDI0bnVtSXRFclV3TWEwX2FQVDgtak1JcmFCNnowUllONGx5cGFkV3NoVDBBcEVNUHljdWttcHhrM3ZPSEZwWFQyZ1Nhb1NoNC0xQXJYZFdlc3F1MkdXU2swVXlKei1nUHI1US04SlhMTG54cTFQSVRBbUNpZlJyUUdCYjZIbjRYWkFzMUI2aU8xVE0ydlFWZmRsZHN5QndITXNCbHAwazNOUjI?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-03T22:16:07+00:00"
+      "title": "Northern Star rejects revised A$39.33 billion Gold Fields takeover bid",
+      "source": "PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRUR0RDJzYmRqOWpaNHhCbHVlcHU2Z3QtOGZDVWRjbW1tdzVKRHI1T0VnSTljT3hqdnFvM1BNMEhKUkRXOVNPUmd2dTF2aS00X2w4UE9uU3dMX0VYQUY2LXpad1I0cWtmWS0yckdNMmg3emNXVUJQYkx4Z2dkM1ZYZUhKN2VFT3dBNGhSYWZXRnpNa3diZklYMkFEcTI?oc=5",
+      "snippet": "PrimeXBT",
+      "published": "2026-12-07T22:01:52+00:00"
     },
     {
       "n": 8,
-      "title": "Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjJwWGdOWkZjVDJPamh4NXRpOWxSTUhIX250OXJfZmhNODdMNl9SYk0zbndUMnlkLWtpbGJzb2QzQ1NFQUZsQi1jaHo4NldmSnpRUjB1Z052cC1RMFRicEd4S0t6MUhvekZ4bHJVdFB0eW1ES2JZLTZmRUJMVU5kU01VaDA0UlpocUxLSWstLTA1dUR0ajBpWUhkMVBPUUhYeG53bzdXSzM0QUEybGdWUUpHVVA?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-03T17:00:00+00:00"
+      "title": "Northern Star rejects Gold Fields’ $39.3b takeover bid",
+      "source": "AFR",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY1ZFdVBhRE5lQ3dISkZ5dG5BRUFIWGp1U201aHUwQ0Y4MXFnT3gwek1GMXhMVWhnTnVwdTV6djZKcjhYdlNxanh0aUVHQ3R6T212YzUwQmliU3ROVTRLS2JRQ3FUSmN3ZmRpOWg0RnlvYnFvUGRBQWlhUnR1Rm1kRlVZX01XdFM1amswTEROcWxKeVZIbTdwbUJiMGtWSHIzWFZEVV9mbzU?oc=5",
+      "snippet": "AFR",
+      "published": "2026-12-07T22:01:00+00:00"
     },
     {
       "n": 9,
-      "title": "Capital Power Announces Agreement to Be Acquired by Apollo Funds and CPP Investments in $14 Billion All-Cash Transaction",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3I2WEVWOEVPV1dYWTFfTl90OFI5cjdQMTl4X21NQzVRQVB6V3BaR2pCM1dZRUF2V3FnbUk1d0tWcFBKeldLbmVZRlc3WGQwMDdCck9JVE5wZDJIcG9VQ2s0b2JkaXh3NERqYlZFUFY4YWV3WVM3aHNWV0ROLUotWWp2ZnRkQWJNTm10ZElRZjdyODhSMVM1SkgyVnRYQ2hm?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-03T13:00:00+00:00"
+      "title": "Gold Fields sweetens Northern Star takeover bid by A$3.6bn",
+      "source": "MiningMX",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLWp2TGhfQk1Tb0ZpR1RBVkQxU2VCQS10a3hGYUZ4eEJyTy1fTG9GWHVXU2JPNVMyNWZMWWc3ZkpwZ3dhSmdtcklYNTctejlnU3hKWHRQaUxsTFFqbnNTX0IwM1VKRF9NTC1kQmE2NUJEZGVERU9VcHhId1gzbXNNRTlrRDRGQ25sRkE?oc=5",
+      "snippet": "MiningMX",
+      "published": "2026-12-02T07:12:51+00:00"
     },
     {
       "n": 10,
-      "title": "Apollo, CPP Investments to take Capital Power private in $9.81B deal",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOXhXeWhPT19PWVR0em9vQXVKMXd3bmNfS0dzOUJzaER1RUR6bkxNdmpMTU1qWmp3b3BlLXZ5am90a3I3S3I1dkY4WVBXS2JPNGhHZ2dGc2IzZjFMbC1nd1Zwa0w3UXp3NTBNQ1FjV2ZaSXRQYjBOdXFlZXpTN1VEWGdDM1RHa244SUdrRnFINC0tWER4UHliNWpocEhZdEMwcEE?oc=5",
-      "snippet": "Dealroom",
-      "published": "2026-12-03T13:47:51+00:00"
+      "title": "Gold Fields sweetens Northern Star takeover bid by A$3.6bn",
+      "source": "MiningMX",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcUk5aDhFRjh1WG5VbXBEaEpubXc2RHd5SDY0MzlCN0hmdlAtSndKX3Z1Q3o2cVRic1RpYXh6SHZJV243V05Mcmh5cC1saUNtUWNiRTl5c1Vma19CczYzYzFSX3B5NGktU25FOWhFMlFsM0hKcThKMjZPWjBiaEpIdlJhVnVrclhiUHhSNEFjMTM?oc=5",
+      "snippet": "MiningMX",
+      "published": "2026-12-02T07:12:51+00:00"
     },
     {
       "n": 11,
-      "title": "Couche-Tard in Exclusive Talks to Buy Cumberland Farms in $8 Billion Deal",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CZDRWRVlzZ1BaM2lIOUFNaFRtRGlEcEVUZkhJamFkUEFjSFc4WThFem1FWlp2TFJERm04b2luMDdseWVFZjNMNzRNSTBuc0pUR2I0UjFFYm5sWjhNcndEUlVKMkpNUjdxRkdVSXhtbldMejNDQUE?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-12-04T18:25:00+00:00"
+      "title": "Northern Star shares rally on revised $38.5 billion Gold Fields takeover bid",
+      "source": "Proactive financial news",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM29mS2RTOWUwekdUX0pHbHJ3d0RBWVNFRm9IYVRwTTNPYndwRVJhWFBWZ3JWeW9DbWxZWWZEZ1hhQm10UU1KU3psbDB5YUw4eDEyamIzMkltcXk3Qm9TV00zMHBKT1NySjNtNDdhcFgzRmJrR2Z4eE5OYjRwVUFYelFwcUEwcThwWEM4dmZ5UHJxd2RTZ0NwR0dkTGlla3ZSSGI2VzBseFdOaHlCN0NjV1RJeVlLdzVsejdMcVVGNjY3LUNKRHhuOVp4aC0wRDlpOGdmWHQ0dEJUdkVkM084?oc=5",
+      "snippet": "Proactive financial news",
+      "published": "2026-12-03T00:40:00+00:00"
     },
     {
       "n": 12,
-      "title": "Couche-Tard reportedly in exclusive talks to buy Cumberland Farms",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU3M0Z2Jnd1VDaTJOV1ptNHRfRFlYNW5vbFdHX1ZBWDVwb040bjlvMVFoZ2l1WHpxS2k4YU5oVldNeHFHT21LSW1Td3duRjJEeGxFalJwS2NFRjg3Z043RGxmSmlMX2RrZm5mWDVlSTQySFIzUXBGaUFEZVBhTGM4elpueVFLWFR3c1NYb2xJUQ?oc=5",
-      "snippet": "MLQ.ai",
-      "published": "2026-12-04T17:01:59+00:00"
+      "title": "Gold Fields adds $3.6b cash to Northern Star takeover",
+      "source": "The West Australian",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPckc5ZXhxZUpkcm9NblkzQXU4dkZ3RUJBRTNwLTMxazc5Qmk4elZqaTlHWDA3UE5ETVVFdFRIeElBT3Q1bVBqdS1wVU15RUR6aW5TTERXT0RuYUlqakpjZlZ0Q3BTaGVvZkFwN0dzVXY0RldDUHlKQmNXaWtHc0FzRldybkQtejFDN2tzeHZTdFRqVDZMOVFsa3RwMVpuc0xtcVBTOElGZEVJZmJZYUtLOC1sWFo1aVFjNG5JSklQektRc1ozU01aRXUxUWoyaTFLOEFHRFgyWE1ZaTZSYS1BMnhXTWpuN25IUkVIeGRR?oc=5",
+      "snippet": "The West Australian",
+      "published": "2026-12-02T07:01:00+00:00"
     },
     {
       "n": 13,
-      "title": "Exclusive-Couche-Tard in exclusive talks to buy Cumberland Farms",
-      "source": "KELO-AM",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZnVtWE95RFMwOXlJNGZVb2tCNHNrN2IwR3BaTjZ4Q2lVd3M0QnUtT0plTGNiVmRnR2hpWnVJVTNIRHhpbXJSN2l0OUhGR251OERkcVdtUHNVQVYwYjNnQXhzYjNVcVU2X25Wc3RNUTA1Sk1SYThsVEpPN3JCMHhsbTBxdFVjU3IxSE5lMVRLYjM0bVdxaDkyMQ?oc=5",
-      "snippet": "KELO-AM",
-      "published": "2026-12-04T16:50:32+00:00"
+      "title": "TPG reportedly nears $6.5 billion deal for health plan pooler ParetoHealth",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTFNrRmJLLUZrdm55M1BkVDk5NXlQeFVnWWMweEtWVlRCQUtrNFlkQTJoellVZFBJaWU4Q1p1Y3pFWEFqM3VBc01VU0RwcTU2M2pIZ1lzeHBJMjM5MExfTlRxWll6OENMcklySFF2di05QTFhWENFdXNYUlhSOHV3bE05a0lraTd2VWFXenhMQVd0dml2S0huWg?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-07T22:57:07+00:00"
     },
     {
       "n": 14,
-      "title": "Couche-Tard in exclusive talks to buy U.S. chain Cumberland Farms, sources say",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRHlibGtlZ2Z1NWEtZVlSUW5FcDNuNDZwYkprOS05ZnVMRDczTmR4Q0pvYW1tQUlFQjJZam5fY2didzY3NXQwWUtxMDZMMXJWaktrQWxQc0xlV0IxWjdvLThmSWFpenRkTjB3a2h1VS1JRERJM0FXN2VYWHFFMnB6dWVYVGtRMUhtcGhLRFc2M09CY25VaE9wYWF5b2x0ekQzOEpJUkVqdw?oc=5",
-      "snippet": "The Globe and Mail",
-      "published": "2026-12-04T16:38:14+00:00"
+      "title": "TPG in talks to buy ParetoHealth for $6.5 billion - Bloomberg",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ2p0bXhXMTNwX1NSZHNsLWRNV2tRMWxjX2tNUF9KT3dpU2VWVE1ZN1FBM1BZbGJ1alF2N3Y0TUdYSWNOZC1vRHdzZTl6Vm95dGlvcXA5d0RYUF8wLW5tT3Bpd2FLeDZVRzNqOUVKcW9OZlF3S1R5LWZPNmd4eFBSam5LbUdhOTRvYnkwX2hCZ3RILURHcTRvekhQQmxXYkpGYnFJU3RXN1g3MVpDQm5RLTVpTURuamg5Nm9yUg?oc=5",
+      "snippet": "Investing.com",
+      "published": "2026-12-07T19:53:10+00:00"
     },
     {
       "n": 15,
-      "title": "Alimentation Couche-Tard in talks to buy Cumberland Farms, Reuters reports",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzIwY2FncHpZUk9iaU9fTkFCRjR4ZUxFTUstbnQ3cVQxUnZwcF8yZEJGWkVGOEhveDROc2tqcHhLenJNcEp1ZG54dVlreUFhaFZMdEFQSUowMktocW1BQnBrdzZrTVRXdlJqR1Z6R1B6WXhoZWNxWEN5SG5oMHdON3dxcDZvXzN0bDZXbFY3eEp6OVBST0pqckFOc2FXWmZQelhjektsa2hHTTBVSkxUeWlkZU5lTjVlbUh4OGpKQVBjNmRhdHdaWVFB?oc=5",
-      "snippet": "StreetInsider",
-      "published": "2026-12-04T18:17:48+00:00"
+      "title": "TPG near deal to purchase ParetoHealth for $6.5B - Bloomberg",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlVfN1Z1OTZXbVlKbTNpS0U4Qk5OSW1nT0NNU2NFamNCcERKTmxYV3REd3h1T1FMaEQ2S3pOR3l0T0pMOXhvbnJGRDVJRWZoTEhINDJRbTJwRi1yMzZuQmhZbVd0SnQ3cmpfak1GTW1SMDhOaV9feVdUQ3RleUN0VEdiLVg5VE5CZ2JOSkFlVF9OdEtGYUZsWjYwYU51WkU4aXh6eWNXZnNCNHlNLXMtWXpSZGhNX2FLWFlGVQ?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-07T19:43:08+00:00"
     },
     {
       "n": 16,
-      "title": "Kinterra launches $243m Maronan Metals takeover bid",
-      "source": "Industry Queensland",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSVZxRzJweElUY2tkSXpFdm9OZW5QQjFZam1MQkNPVG81YWM4am5rQVJqT2w1YWYtQ1dJR1dQVjBHbWllWnpUUWZyUWFBR0ZwbXViYkxXeFZkaEZPQnZnNDM1TnQ4dm9aSkZOVTdNTGo3NDdaMzNjRUVqZFVPT1lQNFlUb20?oc=5",
-      "snippet": "Industry Queensland",
-      "published": "2026-12-04T17:00:00+00:00"
+      "title": "TPG Said to Near $6.5 Billion Deal for ParetoHealth",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUVOck16ckIyTGpNdTRiMElKLXR5WGdtQVl3RzJGXzc2Wk1yMTlmSDJDZ3NDVmt2a1ZWTzZacE40Y3c0VzlQV0t3RVNQRzc0VzlqalVteWs0ZlBtYW5KUDJheDcyZXVPOGpQT3VJbk1TNTdublpYVF9BbWNPWXRyYkRSamFCbWRKc2dUSG9DSHFOZURySWpGb2VEb3V5T1MxSzZv?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-07T18:47:11+00:00"
     },
     {
       "n": 17,
-      "title": "Maronan Metals backs $243 million Kinterra takeover bid",
-      "source": "Mining.com.au",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVmRkeTRJZkNGa3dhQlV3SzA5QW5qckZ1SHBqV0tFLUx0eFZRWnNkcWpubTdRdHlQT080RDZCakI0VEJKcVR1S0hPcHVzcnpFODJja0FaZmxNVDVTVk9JLVBUd1o3ZUx3TjZpQVZPRWhyU2p2dkIxTjEyUFhKb1JYbmxscw?oc=5",
-      "snippet": "Mining.com.au",
-      "published": "2026-12-04T04:46:47+00:00"
+      "title": "Verizon Agrees to Buy Fidium For About $6.5 Billion",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTVlyS1JnMkx6ODhUXzh2T3VONnVySjNmaXRCUWlvRXZJaC1TdUVZR2wwX1JLczRnYlBqZ3ZLZlJuaS13cm5jbjFldTdid1NlRTY1T2ZVUXk2dkJhSjVRamNKcnlTS1pfaHNtNnI4SlJaOWxHYzdUYncxS0ZFa1RRYk1yUWpZWDYyN2FyUGo2c3NkcHVidkozWjFKbi02ZmxDeWhv?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-07T20:58:55+00:00"
     },
     {
       "n": 18,
-      "title": "Maronan Metals Recommends A$0.63 All-Cash Takeover Offer from Kinterra, Implying A$243 Million Equity Value",
-      "source": "Kalkine",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdnhMNEVCbG1jc0ktZUNrbGtvZDFiakNTTXhaLWQ0LXVMNDVPY21SS0dCdjlDOGZhUVljR2w2cE1pSlFMS3NxNHNDMzhjQ3VMOWhsa1U1aUk1SlpSamh5ZUtzU3JQNzNCdEk4WW1TeUN4ZWdIbW00Q3hFd2VoZ29VNFlSVTRoMTBBN012bmZObEZnQkxIb3lPcUV5TUUwajVqNjd6RVFjRFU1R1N5Z0s1aWdQMDdfekpBX2RONXBjQ0FabEk2Vy0zRndFZ0NGWUFnUEZyY0ZnR0l2QnJXTFE?oc=5",
-      "snippet": "Kalkine",
-      "published": "2026-12-03T23:15:05+00:00"
+      "title": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc2dqNUhHdUdpREJyXy1xWnpaVUp6dEEwQ0ZwOTY2aTJMa2JmVkVpZXo0WndNMGZUWVhPc2F3aFBrcVpuaXNNSlJGWXJIV0ZwTFdhTDZoMVIyeFR0TzhNQmNySm1WX2h4QUFESllzMEU3OWZmYXBSbXd2U2pEekMycW9oRXAtU08zTnVRRElLY0pLdWhQN3g4bXYzd0VvQkJvNkpfV1JlTTZDUnAwNHV1eg?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-07T18:45:55+00:00"
     },
     {
       "n": 19,
-      "title": "Hershey Agrees to Acquire BUILT Brands for $2.8 Billion",
-      "source": "TechBuzz News",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQU2d2ZU8zQ3VSRng2YUZqcXFxWGJJaXdodTdiTVRiRlZmSllyRGVzWVRHZnBuczF0RWJJZk5vZE1yQ1c1d0NVdW96QkMzbzlMNmFIN0Y5a19rOHFhVnNFQUlsZE9VR3hJM2tDOUlXZ3BfTVRpOXc?oc=5",
-      "snippet": "TechBuzz News",
-      "published": "2026-12-04T00:17:50+00:00"
+      "title": "Verizon buys Fidium for $6.5B and mid-band spectrum from Array Digital for $1.5B",
+      "source": "Fierce Network",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWHVQRUU5dDYxbDhYVnY3UV9OY0hsQm5GbFl1MHhvV2YwM0VkQWp3Z2g1QnBILWJHOGxBcXhMVlU5X2V3TTVoSC1jdUdMendtNjU3MjRHalVwWWo5YVNxQnJoNTNlUzVqVE9CUS1OcDhwR05PamVlMzJDT1pjbFVpbU9KOFo4aUNpQ2FVdWV1YWZ4QTBqLXp0ODRnTkU1emVsaFlqYWNGOA?oc=5",
+      "snippet": "Fierce Network",
+      "published": "2026-12-07T17:34:39+00:00"
     },
     {
       "n": 20,
-      "title": "HERSHEY enters agreement to buy BUILT Brands",
-      "source": "FOX43",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnlUZWl4UWIyNDl3cVkwT2FKTTFhUXhzQ2xXUjRrX0JzY29VMC1lTGU4OVRHVWdKZnlZTXpQNnpuYjN2Y0FSdWg1bE9zQmdJYmtYQ052VlhlaFMwaHpVQ3luWE1fU2pUc1htMVc1OV9NT3ZwM2pyVXBkS1BKeUdSMlRTQkVZaXcwR0FsU2FGZEdjcU9FNEoxVmUzN3VVOTg5Nko3SnVfODVHMF9LdEtvYXpPRzNtT1RwM0QycGhxUkx5dGZia2x0YUlR?oc=5",
-      "snippet": "FOX43",
-      "published": "2026-12-03T19:09:00+00:00"
+      "title": "Verizon agrees to acquire fiber-optic broadband operator Fidium in a $6.5 billion deal",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRWt6aWg1aS15ekJwbU51dnRrME9qZ0otcWhaQU8xa1FCd3hsV040akZkeGc2VFNvWkgwWVdQRHBla3U0OHVaWE9qZXZjODVRZ2J3T1NTM3N4el9JTEV0ZWFVTFNtQ1I3ano4ZG5NQWpjcG9tcVJvN1JESkpqYzgzQ0dsd0lQMkFmNzF3THM0QXJjNGFKb2FjR19Lc2cxTmVYMWxIb2FJODNiZEhCb0NrMFRGcHQ5RC1FTUZWLTltMWhoclZFMGlqdUdjYnZQU0llSklHdw?oc=5",
+      "snippet": "marketscreener.com",
+      "published": "2026-12-07T14:04:03+00:00"
     },
     {
       "n": 21,
-      "title": "Hershey to Acquire BUILT Brands in $2.8 Billion Deal",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFJqbXBiSkU4a21scmRuWWh6Zjh3Zndmak5ic0J2el82ZXg0aEtFdy1TZ1k4cGd3UXZKczZIcV9RMGZxUDcyX0V1M2pKV0xxenQwbWtNV211ako5azY3YmYtUzk2S3BlWjRzMGliTFYzdjhBVFVodUowWGcyWEFvMjlyYWhjM1RFSW0zelBfVQ?oc=5",
-      "snippet": "grafa.com",
-      "published": "2026-12-03T18:09:00+00:00"
+      "title": "Verizon in Talks to Buy Fidium in $6 Billion Deal, FT Says",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORHNtd2RRTVpMZDFJS3Z1Qk5RZTlnS1NPSzJPUElZSzBZT2hHMXA0RjdzNjRjcnV1OThaeUxVc1pCdk1PYzB1cmFzRnI3c3ZLcnotNmpvS0lXQml1UHRzT0R6bGQwdmJ5bF9sYUFnUG1XZXNLVUUwQ0hjQXpWa2M0VnRXb1ZZYjRsMUF3OWdtOF8waEtnNUtzZ3J1SDJjaUVwVThCSWtWU3h6QmR3UmFBLV9Dc1BGOS1RTUhYMHZOT2ZSeHpVcGNj?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-11-27T18:12:57+00:00"
     },
     {
       "n": 22,
-      "title": "The Hershey Company Announces Intent to Acquire BUILT Brands",
-      "source": "PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbkUzeDNpWWRYT0h4cDAzanZabGUzZzh6Zlo5QW55Z1g3c2dDd0hCUk9aY0M3Q252UDZJYmZhcjVXbDdDbk1XUlVQRmNrT0NfeDlqcHhnTm5hRXpWWU9FMUo5U0VwanBJTUtpRVFkUm5QRnJXdzU4ZzV1UEFTMFlSbVE2bUpuUU5ZLXNpWTljcFVJZjVnTmRyTTk0WTdsOFQ4aVlxZkxKZ0tvaUtxeGpaNzFFVkhTb2c?oc=5",
-      "snippet": "PR Newswire",
-      "published": "2026-12-03T12:00:00+00:00"
+      "title": "Verizon reportedly in talks to acquire Fidium in $6B deal",
+      "source": "Telecompetitor",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNjA1VUIySENvaWY4ZWZUeW9JZDBBMkVaZ0tvaWJUdHlTYVFzZHNyTEFDWnctX2tsZU5tNmx1MU50YjFFY2I1dmhmN18zNFh5YlhTODdZbjd5Y0N5WFNYVWNWRFYwYndSMERqMENtdG9DZTZka1Qtc1pvMXgzUHVCc2tlUUpNLXk3eGxkZ1AtYzY5UQ?oc=5",
+      "snippet": "Telecompetitor",
+      "published": "2026-11-30T17:00:00+00:00"
     },
     {
       "n": 23,
-      "title": "Hershey agreed to buy protein-bar maker Built Brands in a $2.8 billion deal",
-      "source": "Quartz",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xTVVDdFdZOXhESUpkeGMtU09hZUVzS3pIbTlRMzUwa0dIdnpuR25na1F0Y1RRQ0FEZzBSM2plTXJkZkpkNm1QLUdQYlpiOTdGQUJ1bXNvUkh0akZhWHZqd092U2kyYW51bFdweWR0Nnc1STMzcXc?oc=5",
-      "snippet": "Quartz",
-      "published": "2026-12-03T12:34:06+00:00"
+      "title": "Verizon in talks to acquire Fidium for USD 6 billion - report",
+      "source": "Telecompaper",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzZSejlwWGljVmRTRDNfdTRNeDk4SHlIMEpnY09Sa2JmdGl4cWFPZnlUcVlBcnhQM1Uzb0taQm9pTWlnRVFTQ1FtSDlsZk5DaVJDWE9Cbi1HeWdRcDkzSzR3cWRnQ2pOcG5NZE8wWlB3dDF1SFF6TElKdGxFUHlzdW9QWUxHOHJHYTlOb2JlazllNDZHLVV5c3dJam1ONkFDUDVSSw?oc=5",
+      "snippet": "Telecompaper",
+      "published": "2026-11-30T07:34:14+00:00"
     },
     {
       "n": 24,
-      "title": "BUILT Brands: Inside Hershey's $2.8 Billion Protein-Bar Deal",
-      "source": "Global Brands Magazine",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4cXRucVBLZ05FX2tia290WFNoSnNRX2R5a1U0d2JSdXNnalJtdklsbUpFRi1kdkhYZS1LTVlMRENtU0s0akhPWXNTbHZyaEJiMXh2R0UxalBUNDBCdjYzYkVuVzJtcVJRejczQmdsV0c?oc=5",
-      "snippet": "Global Brands Magazine",
-      "published": "2026-12-04T10:35:00+00:00"
+      "title": "Tesla-SpaceX Deal Unravels in Matter of Days Over Price Disputes",
+      "source": "Bloomberg Law News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYnhsdXZlN1V2NnRSSm0yMG5OYnl3STMwdXdDYnk0M2lBRUhsMU9PVDRKdXVpc0VMdVJzMVBEakNiR1c4WXlIN1FGa19BLVAwMW8wNVByYUIydmpBd0tXUkl4bjE1MEJ3NzBzclBMaTRJcnEtU3JEZFlJU01kR0c4VURUOTI2VmhfZXBqNk9waXQ3dGtSbmU1TjR2TDB0WUtmZnA2cGpHLVdFcEd0bGpzNFNyYVJDYlM1Zkgw?oc=5",
+      "snippet": "Bloomberg Law News",
+      "published": "2026-12-07T22:55:00+00:00"
     },
     {
       "n": 25,
-      "title": "Authentic Brands Group in exclusive talks to buy True Religion, sources say | Business Information & News | FE",
-      "source": "Westlaw Today",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWE9nblYzWnpONnd0SURyVzZPMHZYQVVtbG9fMk55T0prX1NzN3h5c0c1dXdyOHloODhlVWJpdEhDdUlUd2V2UTJDdzduRm1oc18teHBkY3JnVUxQbEg3WjcwS25kcnpiZ1kxa0xBNmI3RTYyS0ZydWVudGVGZHR1dVBMN1c5bEQtVVpXNlBNRGFKdHRQcDFWaDgwdmNzZDRzeS1KdXA1N3FMNFVHV2ZUVnRodTNrRktsZmRBQjZkdUhrU08zN3ZYMF8wdTR4UFhkT1FwX3lLVml3SjIy?oc=5",
-      "snippet": "Westlaw Today",
-      "published": "2026-12-04T04:59:06+00:00"
+      "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWRGViZUcwZGl3b2lySVNRNGtlVVBWdTdIeDM2Y3ZRdlN0dUVpczZKR0F3YlA0S1B1Z2VZaHNXTWpMeTFFRFNlSEE1OTlZcWNsaU9zcWdTQThKZ2pja2ZPV0NCOGVYMGw2cFdkWWVqVm50VDVfcEdz?oc=5",
+      "snippet": "WSJ",
+      "published": "2026-12-07T22:53:00+00:00"
     },
     {
       "n": 26,
-      "title": "Authentic Brands Group in exclusive talks to buy True Religion, sources say",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcVBVc1IzaE9LcUJ4Z21nVGxVMHZkOGlnRnN3RnA3QWNmQURJakU5YWQ4WHFhMWF5TTRaNzFMWHJFY0ZibzR2bkR1bnVqZ1BmWHJnYW5VNHVNdUI5bFVoUXVsRzNVNWxJWVZ1Um5WbWw3dVJXNUhEb3JJQS0zNktIa3p6dnlXT01vbXJ2VzlLUXAtZ05CeXhWdV8yOFNQZUJPXzhtQk0wVzh4QXhCV1k4?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-03T21:36:40+00:00"
+      "title": "Tesla and SpaceX call off a merger — at least for now",
+      "source": "NPR",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkQzZVJiYXk2MmJhdVFvYS1BQ0xUTEd3SjI3OTVSX0VRZklyeGpMTzJoSDhsV2FvaUdrZmlNVjg2RmJ2VFE5U2ZUSHFidUswbTdNeGs0SGx2cVFOemJfemhqOHR1bk9EWHJWRHJWU012bFU4VEFkeE9iWXUxbTZJcA?oc=5",
+      "snippet": "NPR",
+      "published": "2026-12-07T15:38:23+00:00"
     },
     {
       "n": 27,
-      "title": "White Cap Acquires American Producers Supply Co.",
-      "source": "LBM Journal",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPT0NhaHlrY045cE1EZjBWRjFWVGtpNV9kczNDa3JVWC12WjcySDR0aFRTSlFJR3pYLUx6RjJTT0ZpeWt3Y2JpdU5QWkFtSmIyRTdNR0dMMmxMVG5PWG9qM29qYzkwaEI4WTIxZDRfcjdOeUhLYnB1ekhoQmZPM3JFaWw1UUUtdi1EV3FUamlscXdnMkRxN3RXTmZPS3JVM1FTQkRBVnpLaVFXX1ozWENvT2VNMTRCcmpCYjdxM0RCY0QxMUppWUJKcVpSb3o2Y3RPdHZQdzF0N3lBdw?oc=5",
-      "snippet": "LBM Journal",
-      "published": "2026-12-04T04:16:06+00:00"
+      "title": "SpaceX and Tesla near merger deal: WSJ",
+      "source": "Tech Xplore",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15eEdDeEJTd3M0Sktpcm9lVEJuZjhnT3RFNW80Y24xLTAtYndLZ0ZGa3ZweXVkTmVidlI4OGhFTXhlRzRhQjdLRVI2ZFZkaHotLUg1WndHSFdQeHViT1NyVldsb3J3Vkgzd3BFRlRNY2M4dw?oc=5",
+      "snippet": "Tech Xplore",
+      "published": "2026-11-30T15:20:03+00:00"
     },
     {
       "n": 28,
-      "title": "White Cap Adds 17 Locations with American Producers Supply Deal",
-      "source": "National Association of Wholesaler-Distributors",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcW83ZEk2d1c0THpZeENzQmhYWkhVbVVHVUVvRlhmd2tsM1NRN0lsdXE0Ry0zUHZCQ2RRX1J1V2hhcGxhaVZyZHF1RjF1Ymo0ZS1EbHdEejRiM1FLamZ0YmhOY1NTT1FGdWdoREpZWXBMS25xSnQ0QnF5ZXdya1o4RUdOYjczU0VIdDZENU02ZkJER2dDeS1ydg?oc=5",
-      "snippet": "National Association of Wholesaler-Distributors",
-      "published": "2026-12-03T15:48:22+00:00"
+      "title": "Tesla-SpaceX Merger: Five Directors Named to Negotiate $3.6T Deal",
+      "source": "BASENOR - Tesla Accessories",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONjdvOVNYMDBITm1aMFowb01hLWQzcndBRkxkYllTUUFRYVB1VlA5bUM1bWdxZHFLNEFJMHhOSjBVbFI3SklSTFhMU0tSc0JKdUoxckM4a0ZPc1Raamx4SnpLWmtGRDB1aXZtdks0dWtQQzFYNFlDYVNxWEFDZDlVbHpRbGFRcUhRdWJpVVJycVpnZjNsVG1TZjV6bHlPbjQ?oc=5",
+      "snippet": "BASENOR - Tesla Accessories",
+      "published": "2026-11-24T17:07:04+00:00"
     },
     {
       "n": 29,
-      "title": "Balchem to acquire Everwell Health following Innophos deal",
-      "source": "NutraIngredients.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaWN2UzA3SVRSWXdnZlBHU1Nya1ZadjFHeWMwcjNHYkZuRUNrNWpvTG84akE0NmZrQkNEYndqNmt3VmtZdmlsMVVfOHdscXRrZUtKOEs4ckV6UU9MT3lQNmdnN01rTE1xTVprV0diakVrZTNMVjJRWjV4NE1YUjYwZDNfYW5xZ2oxRDlnR2YzOW8?oc=5",
-      "snippet": "NutraIngredients.com",
-      "published": "2026-12-04T15:53:58+00:00"
+      "title": "Tesla: A SpaceX Merger Could Turn $5,000 Into $10,000",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2JzUElDUGJyN0MzOC0yV21iYzdfdFhQWmRIaGtWZjM0QkdRY3lzT1BlX1pjUGtZSGE0WFI4Nm9pSHZjM2J2Z2NiVFFsd2VuTEFnMDV1MVFwWVllcUcwYmRkTHVtVjI2Y3hzSEgxN1dJLTd2SUU1UXFlN2VYZWtLYnJLT0hUeWtJeWVQSlhRTUZicnZuQUtKSnBYNHNVRHVDdTZxalhYWS1TQ3Mwa0N3?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-11-26T17:46:06+00:00"
     },
     {
       "n": 30,
-      "title": "Everwell Health Announces Definitive Agreement To Be Acquired by Balchem Corporation",
-      "source": "Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcmthUXgwTm94YkhXMktoeWR2a2cyYk5EQmJ1WTBKMjJRakxQUGd5M2sxM0ozMHR3dzctRDU1LXY0aWkzMFpJbVNuY0VlT2ItRHNURGNLdklVVldRSzFLUlFDWndMM2FhR25hZ2kzMTBSeU44WGcySGczbmlnN3NlcjB0VXZpM2g5aW9kLXJ5ZGVGX2lkN1RLQ2dNakdFaGY1eFFrWEtmMVlNMU5QV2xiNWdfUTFfMjRyOHdfYnhjR0N2N1k1eDN1eEZfbHllSHg5TlR3dEViYi0?oc=5",
-      "snippet": "Business Wire",
-      "published": "2026-12-01T13:00:00+00:00"
+      "title": "Tesla and SpaceX Merger Talks Accelerate: Could a $3.47 Trillion Deal Be Announced in December 2026?",
+      "source": "KuCoin",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qWnJtaFRBNUM0V2RNeVdYZVR0WDQ5Z3h4UThncGJpRDAxdXdSVWREbEpqbkMyZ1hibEk0V2hDb2VheFZsRm9SU0MyaU1EVkVZOWlYQkp2bUdwZkp3VmtYMlpjVjRJQmNsTmg5UXpwZjdFV2lCbEJv?oc=5",
+      "snippet": "KuCoin",
+      "published": "2026-11-15T14:35:00+00:00"
     },
     {
       "n": 31,
-      "title": "Balchem Corporation Signs Definitive Agreement to Acquire Everwell Health and Completes Acquisition of the Nutraceutical Ingredients Business Segment of Innophos Holdings Inc., Expanding its Portfolio of Branded, Science-Backed Specialty Nutrients",
-      "source": "GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQcEl3NkdoNWdTbFNNWTh5YUtOeGIxdGRzeEJ2Nl9pbUNLSmhNaG1oQ0l5WWZoX3RBbW4zOUlVbkJDcFprRzl6UUg4SWo3MEJtTjRvckZDWFpoaHZteGJTbEYza0hhNTIxczNGOVdJTDY4S1FDQ2tIN2Q2Mk5RY01RMUxodTRjcXhEWTlqazhtSWowX3Z6dkpmYk5kcW1lLUV1ZHpESXVVZVhubmlvNHg1YjFjeTJ5c205THpEYWEwMWdFNHFvbjhVR1p1S3RrSGJDM1ZyYUhZeERPY1EtMllROU9DTmNncmxVVlF2V21VbXZBVi1OZExLLVZHT2FBa2pUWGlJUlR6aWl4eEtWZFJtSEFYaVNDVlV3Y3RDWmEzS3VwMUQ2aWFqVExlSG40ajJWaFRXWXdRWWUwTG1pbC0yZWFmQ1NzY09IWVlHdHhVUzY3X2xkVHJ5YU5QVm51OHpVUFlldGkxUEo0M2JfaUlhUg?oc=5",
-      "snippet": "GlobeNewswire",
-      "published": "2026-11-30T22:06:18+00:00"
+      "title": "Tesla and SpaceX Near $3.4T Merger as Elon Musk Says They’re Better Together",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSy1ZRjR6RVJGSVZIS3hKaVRreTh5aDUwRHdKdVVhQ0J1cGo3dXZGM19KcGRhTE00aHNOVTA2Q3RMM3dFMG9hNElMUGlRM2Y2aDBrN3dpM1N3dldNdzNvNEdyVU5lclZYXzJ0dDNWWlNHMVU0UGtIb21VZXliVEhCMnlzNnpXODFZd2VUOHdBd0V1MzdhU2FqUThIYloyYlVXWkZUcURzY3ZNX1JmV1RGWVdUTVp5RFhsNWdPZG40MkxVNEFwbHE5b3ZRTnhPejdy?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-02T10:20:05+00:00"
     },
     {
       "n": 32,
-      "title": "Balchem Corporation Signs Definitive Agreement to Acquire Everwell Health and Completes Acquisition of the Nutraceutical Ingredients Business Segment of Innophos Holdings Inc., Expanding its Portfolio of Branded, Science-Backed Specialty Nutrients",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxPYXBKdHYxMHJySGUyZGVRNHVRaEg3M0YtbVpzYUkxZDlLOFhvaDJYak51ODBpRFZiWEFKdE55NHZJNFZCVlJVc3dMNUEtNnRsbnNiVzQ5bW5jLUZBR254ankxUTJRVndYMzc5SGdqallHbXg0V3pDbm5Ba1pyZk5TMGpnWENtamVNX1RlUnAwZ19ZaTRHdFhveVFTV0F0ZjViSU5jRDBReVNPc2xTWkM1bjZoZndvV2w0UE9xRDRkVnZqaXRQd0hoQ2dQenFhd1VPMGcyYWlNWlRqeXM2OWNqY2FFb0RhdEprb3VfZWNxY3lybldEOV9tc0FoUE5ReFZ2bThDNjJRX056THUzTFRPMnlBc2hMRmFoZzhBaGs2b3FjVzM0eHhfTnk5Z3NlZm0xQlNZYlNkTU5fQ2lqdFJQOXFEMFVHRHpQTUlQRVF4c1JnRklHSlJlb0VuYUZ6dzdKUjJxTHl2VDNzbU1WQm9MRkNCWnpRb0VLSUFHb3ZadTQteXdvYnRVT3haX2hkVUI5dFNQWlNCWU90V0cwM3loTEgtekliZnZiNXZFVDE0a0QxRm94cHQtaFJZcDUwUGMyb2JtMNIBygNBVV95cUxNZE45eVVjcXdldTZTQmFmdGN1YlJPYVhuMGk5NGtaZ0w4TWdEMEN5d0x1SUxIc01YQ0NMd0xFTHJ2NXV5LXlXS0dxaUNGclZnRDc5b2dBNDd5d0JfRy0xM0ZtdDhCNTJfX0lCWVdETVcxLTdSSUJrWnZaWGFzSnh1WkRBLWdNSnhaaDlpa0JrWVVoR084YURaR1VaZ3lrZlpMLUhmSXRLaGNKcXE0ZVE3Vk5ha3dJVTlYY0FhUEhGc1pWRjdZMjhZYzB3NjlkSXBpUWFPbEt3UzllMkp3ZVFFRWZJTjNQVktPVzJVZXNHMGl4WXVBbHdnM3FjSFNUVkFTX0dPeDNsdy05OUFudG9tMm0xczlYVFFGLTNwMEM0TWJQdFpwWXRra0FfWUpER3hvckxyaDNKdHgzSGFFMVI2bGl3cmg3bGxwRDJlbHVCR2ltNU5aUWh1RW9tUlh0ZXRyMkJwVVBFWnJ5MW1pSFRueEdWTF9sZTQ5WHFxS0thUGhqMDVGLVNuVnlVUVlPT2xVNi15ODA2VFhrNlBHMEdXNlZ6YnlFdGxPVkQ3WXIyR3EtcElURng0dk5jOHJtU1o4Y0s2VGI2QWRKQQ?oc=5",
-      "snippet": "The Manila Times",
-      "published": "2026-11-30T22:14:22+00:00"
+      "title": "SpaceX could announce $1.5 trillion Tesla merger in December: report",
+      "source": "Electrek",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSDM0VnJpVWNzY1NFa0p0WVdYSS1HSndYejZLamRmd1d0ZlQ0cmtWMkFQeDVuLUJGcVR3TU9sS1pkQjRHdlRVZWRQaTFEQW1aejhybmtlUlVIX3BLNklQWnBqM1FPdExTTWxtQmJXdlk1N09pRk1RMmdCalpJOFBvcHFCY0dwVEU?oc=5",
+      "snippet": "Electrek",
+      "published": "2026-11-12T20:39:00+00:00"
     },
     {
       "n": 33,
-      "title": "Balchem Corporation Announces Conference Call on December 1, 2026 to discuss the signing of a definitive agreement to acquire Everwell Health, and the acquisition of the Nutraceutical Ingredients Segment of Innophos Holdings Inc.",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxPMTM5aWhGQjczV0tWZXdEbjBpQUJXVHVBVlQ3SXd2eHBUUVdYTF93M1dsOGZjSmxKb3BVT0xhYVV4dklvdEU2dzAtNTU3TEFNdHJ1cTdGUEE3dDRxU1JGdFgxY2JRNWp3a3JHM2VpaXFxRXpXSmQ2QXhVbnFDMmJtRG4tb2tQUGhCZ09CYld1Mi1ONlQwNWdHZHVXelNOaWd4SEkyQ2tPZm5tZDRGcmg5X3VsU002YjFleEN0cHZ0SU1SVk80Q01XMG03Z0xWaHo1R29oX0dVcXJhdzN4ZExYMFhocUxxeGN1b3BNdHBoOHQxT3dzSVVoNm83UDk0WTBrbWwtLW5ldDdWckxiTUl1X3k3RlZ6dGJvdWhQR0JrY2dYV2NFTEFqSWJCcXBDTWFWRkFVaGtZeWJZcHNWZENucFJ6eF94cUtCbEJaeWZxT1FUVWZMWkRfZ0dvWGtxclFKdzhFQTRFSHU1d3FXcjRNSHFQZXhwaVlzdU1pbVE5XzZ1MmpPNC04SDc0eEprMlVCUDBQSURDX3A5SEtRNEZYd0F1RFdlNW10QjUyTdIBsgNBVV95cUxNeEtJT1BDZGVkN0Q0Z29hakdQTENnWENIVkswX0p1LXJ1VEs4ZFpZcnpJejE3TWJVYnc3dWZSX1ZyUS0tdmNZZVNJaGJ5X2RCTklGT29sdFpaV1ZMLTdTWFRjYUhwU0pSc3BkZ1VYTmFsRDR3aGd2b0Q1QnVSU21obDJ1VXREQVV2djlmcVRxYjZ3Y1p1dUNCQjhaTVhYeC1hNDBvYVdvdWVNOWo5Q24yWjhmRVhhLU9PeTZxa0hkcDhoV0JvRnhQZjZGMTlET21lazhRT2tXbjZhU3NFX0d6Ym1PV0x6ZTFZV2MwZjVsbVFnV0J4LXBPLTl6aWtUbEZEUzVFQjBJX2IxZTlPYm5VU1V3akc5MFNBRHFHanlHYVVTaWx6d2l0S05PN3NROXc1S0pmWEc3YjF4YXJQUlRHc0JHZEpodnZTVDF0RVB2QkJMTEdKZ21JSGVEeW1IdV9VSE5QSjZQdkVrUVBROG0tQWNtSFpGM0FvbS05QW5VQ3d6bnQwVXRpM19UaTlJak5XRWFlcTJHbloyclFkcDJzR2JKVm9CcWMzNWNsRnJrOU1GQQ?oc=5",
-      "snippet": "The Manila Times",
-      "published": "2026-11-30T22:14:23+00:00"
+      "title": "Nvidia agreed to keep key Mellanox technology outside the U.S., report says",
+      "source": "Superpower Daily",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVBGblBOWjFqNEE0ekFlWU9odDhBNkl4dnA5c3JkWTNnbWtZS3duSFdVODlnQk9qaWpELTh2VXpWQ2lhMHo4cGhLSm9hek5QbUpBOXdta3Ayamx5cjBodTQzQkZxRERGNklDYnYxYmVXOUUyTUFoQnBGYUpRNUcxOGVHalBzay05dzhVSDBzREhfMlFkSDZlNFgxWGo3aUZjSjBfN01yM2Y0SkE?oc=5",
+      "snippet": "Superpower Daily",
+      "published": "2026-12-07T21:45:26+00:00"
     },
     {
       "n": 34,
-      "title": "Millicom expands to 13 Latin American markets after completing $1.714 billion Entel Peru deal",
-      "source": "Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlcyTGowR2UzdnJwMkhBQUhjN1BVbWg2R29BVklhR2dnYWEzSXZmdmd2YjZGNVRkVks2cDg4NEpkUlVWbVl3TWZheUdLaUY4aVY2b0l4VjRaU0w2dURTODFJTGgzREhHWWpRc08xaVpXMUpPVGNIY3ZzRGNSTS15RlVIa3NkWHNvNUJEaS1qZEFTbVZlLXFwNzlkdDJubVI1bFpGc0NqLUhZemFMZTJB?oc=5",
-      "snippet": "Latin Times",
-      "published": "2026-12-04T15:41:53+00:00"
+      "title": "Nvidia’s Mellanox acquisition came with a secret pledge to China involving Israeli technology",
+      "source": "CTech",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XUEJhVHVMb1ZUbnJES1lQeUJHWGdqYnEzTno3Y2RtOFktTjBDZG5qQU5TV2JaOXRjQWpXN1VncHNtOFBCWkZYTVNQLUE5R21BZUFQa243TUkwbTQ2ZjFoR1JuR0NrUWs?oc=5",
+      "snippet": "CTech",
+      "published": "2026-12-07T21:15:00+00:00"
     },
     {
       "n": 35,
-      "title": "Millicom agrees to acquire Entel Peru for $1.7 billion",
-      "source": "Developing Telecoms",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSjVPSEdJN0ROQTZMeEQ3Umo0aDcwclFYWkFNaFpYR0wxeEF2MFhXUTFfdW1HZ1N2Rks5bTl5TDdHa1NxWDllNFVtOTAyMVlGQlJ2dk5kLWZKX0V6bGlkYjY1MGhTVjBTRmxYbUpybHYxQ25ZMTVBbzhMekt1akRZT2RTcFFOUWN5VlpsWkZKb1hJQVlWVWg1dVNmeUE2ZGpFX3hUdGZTYTlQT1BaYnp1ZWxfUXJ6aWxOcG92MnJOazhoeDN6?oc=5",
-      "snippet": "Developing Telecoms",
-      "published": "2026-11-16T16:26:55+00:00"
+      "title": "Nvidia’s “secret” 2020 agreement with China over $6.9 bn Mellanox deal under scrutiny",
+      "source": "Beinsure",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuUjR4amtkY0tCTVE0UmxTYkRHNkRDUmdMWWtnbm9yVXY2UWs1c2JiTWFzNmc3UWFRWmRneDJGdS1HbE1SdGFEc2VLOUtZdl9BcS0yc3pfUmswaUZsdkJzV2FrTEVKcDh1d2pqUGk5Zw?oc=5",
+      "snippet": "Beinsure",
+      "published": "2026-12-07T19:30:00+00:00"
     },
     {
       "n": 36,
-      "title": "Millicom agrees to buy Entel Peru for about $1.7 billion",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMk1meUJ1NE9UZzhBSkxBOV9rQjJicnJ5Tk9YbzEzUThha1pSalNWVHhqb01HUFdzNHFkaEtCOE9Qb2ZldzJ0aGpSTUxqbW5BTXpCZkl5cVpia1FLQkZSckFBUk9RTkYxc2tRUG16Mzg5MDNDMWxudjFldlVKZnVVSA?oc=5",
-      "snippet": "MLQ.ai",
-      "published": "2026-11-16T15:56:59+00:00"
+      "title": "Nvidia chose China over US to secure approval for $7 billion Mellanox deal",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMU1ra2ZRVUVpSmdqS2RQVGZOMFE5Y292OVdCdDhnSHFueEx2MHp3QlNobTVQWTRHcnpic2s0ZWxvMEtIOG1HSS1mR0hYVDQ0MWdlaW5xUFdRZ0ZNU0F6VWgzQU1BekRIUkFzc1lHMlp1WGlMUHJfWXdGMnF4OWY0Qm5hSFI0U0dVWjk2TVd0Y3Z5RFZ2QlFFdm4wYlZxaURuNWxtY0RZczVSME5fcTQ2TzdaNmRZd3ZGWE1KeXNLbHZhbTRPVlZQSEFHZkdTVFk5aDRaaFpRUUQ3Z2pR0gHiAUFVX3lxTFBYVlVJOWxHWGMyLW1DUUFwb29qbUJvV2ZJeHZxVnhsZzJ1UzRqM2tMNS04NTdwRDJ0SS1IUHhOSW1vaGVRMFo0T2EwNzZEQ21mS095QVBxLTE5QUIxbzZpZmRrOW5tSjNBYm5LWnE2YVpRdlR2ajNtbl9hZlpDUHNtdlZxTlJ4MFl1aDBTVmtJdUdMeUdURWRwVXhtZ0ktUTJtaUlUbnlTTWI2OGk4QWJyQ1FkbVQya1RjbzZPRGFCRDNhYlFWRElJaDhFX2VhSENsN2RKbElUT2NXRTRsWHZrTmc?oc=5",
+      "snippet": "The Times of India",
+      "published": "2026-12-03T09:15:00+00:00"
     },
     {
       "n": 37,
-      "title": "Millicom (Tigo) signs agreement to acquire Entel Peru, expanding its presence across Latin America",
-      "source": "GlobeNewswire",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbUxfN0lfdk1YLUduYnJUU0dhRjl2QUZBZ1dVQThxVXlnMFZuVEVxRTVrcjJ2eWpiNkpfR2swWnYzeC1iTTNQOE5sR1NTMnZ5Qm0wYlV6dkFhUlRON3ZNbWJLN21hOUZDTkdlSE4yNUdMeTJEQzVmOUJsUTJIcE1JZ25FUUFVRUNzbVpLdzRORUZRUVlIN1dIbDA5akRPT0ZScUx6TGhDcElSdU1uMXh6RnQyNms4Q25jczRvNmNza05VcnVZc1FMZWt4dTdYRXhPYllDTHpDcDdUOFp5UE5qcXFZSjZBMHl4UUJpdmtIYzNyX284WHJZUlRMOA?oc=5",
-      "snippet": "GlobeNewswire",
-      "published": "2026-11-13T21:09:21+00:00"
+      "title": "Nvidia Accused of Secret China Deal Not to Transfer Core Technology to US in Mellanox Acquisition",
+      "source": "bloomingbit",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYTjQwTUtIdWpMVVZHVVJXVmYwcWxzbGtiU1RpTklMemctWkNrTUh4cEJPRk9RQUoyUE1kWVFVWnotMmMybmFzZjhpTWtBYngzZGVSZA?oc=5",
+      "snippet": "bloomingbit",
+      "published": "2026-12-07T20:33:40+00:00"
     },
     {
       "n": 38,
-      "title": "Millicom (Tigo) completes acquisition of Entel Peru, strengthening its regional footprint across 13 markets",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQlBBNVFkT2NpemMySkdNRnBTNFV6Y3pOY0dDTTZPQlM0V0poTkg2QVppLWFnbTQtVFZxWGt3OW85UnRHQzFyMklYZ2ZRVHhSTGxmQ00tUld3c1BXLXNPT0pIaWZhRks4ZHBwZjdjME9sdzNaUDFMQkM0VmgyQjMwZnFZS1JHRnNHOHpsVG5vUlZSbVdGMkFqM3ZaMWRpQ181M0dBTExJZVdsOTJLTDBrRG01WlVPMlgtSzFJ?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-01T19:26:45+00:00"
+      "title": "Nvidia Agreed to Keep Key Technology Outside US for China's Approval of Mellanox Deal, Says US Lawmaker",
+      "source": "Ratopati",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNzdoTFhmbEd2bzRDeFFiZjNScElGZzBEVkJGRnBlaWtHbmgtOXM3ekxyZXZEdzYwcG54NklDZFFJVl9QSWU3a2pLV3pWQThCaWJDRFpObExfWmprZ01Rb1FURF85OG5lUUVzSjM5ZkNSbGVEMXJ4cFM2NWtiUDNGci1qLThjN0VrS3pTdG41Q0RDQU1Hd3huT3JPOTRuUExGamZFRUNzdU1oVHZmNWROb19lUUMycXNqRlNvOHh3?oc=5",
+      "snippet": "Ratopati",
+      "published": "2026-12-03T08:31:43+00:00"
     },
     {
       "n": 39,
-      "title": "Montgomery County investment firm launches $75M biotech SPAC",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWDR3bGdIemxHQWZvS1c5eFJ5NHI0Ri12TFVtN09sX1hvNlVzNTVtZE40dXFXSEYyS0FhdDhEZjd4UHJ6SjF3TmpaNEFubVFRdEo3ZHZld2NkTHk4cDkyVVEtNHlLOFBKQXp3TDU5LTgzZDhKaFNUNkxudUlJUVIxZEZ5c0t0aGRxLVN1OUtUYl8tXzVVSGE1U2c5X1YyUlowRk55ZHF6MFh1Y19YRGc?oc=5",
-      "snippet": "The Business Journals",
-      "published": "2026-12-04T19:25:00+00:00"
+      "title": "Nvidia agreed to keep key tech outside US to secure China's approval of Mellanox deal, lawmaker says",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZUpoYXpqYVBJZnNHbmRqbzVDNFRPOXJWWElIZlh0UVFkbGg1V2hTbUY4WFBNUEhZLTk5bnQ2amhhSDR1dl9VZnlhQXVOZl8tV0FldlR5amRWTEtIU0lVZVBDdlZWU2F1eF9WOTAtWU1MWThwWmN3VlB2aWZxTlh4WTdJam95bkR4eWY5Zy1wUmhVM25CUUxZbmdldGhadXJ4cnJuYTRFNlR2N05GRzNmUWotdUZZazU5c1gyc1FDb3hwMFA0ZVI4?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-03T06:08:00+00:00"
     },
     {
       "n": 40,
-      "title": "Orbia selling Netafim, plans more investment in conduit business",
-      "source": "Plastics News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ2otZVZCb0NBSEFtODRVdUJOQ1ZZUFVuVlV1dDBxMVduNTdvOEpycGZ3SWZqU2tZTl9tUmoyaDRkbWxDdlZFQTBiNG9WckdrVXhzaVJxcENiZzlOdE1aMlZYN05STzVlMkx1ei1WS1VOYndCb0tKbHV3Tk1xcnNDVzBOSkk5cHZIQmszX1NQUDQyMmU4a2d6aXI2Y3d1ZjRuMm8yVzFB?oc=5",
-      "snippet": "Plastics News",
-      "published": "2026-12-04T19:11:00+00:00"
+      "title": "Ovintiv Agrees to $1.2 Billion CSV Midstream Acquisition",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkdCc3dkWlpRNm5zR0otSXQ1ZDdpdVdyTEpUU0o2LWdFNXlvRVlBTWRzZHN1Mnc3WXFWWXowRFc3WXpQVExvNU1vMFdQVzlFVHhoZTE1b1NmbkFCVTQxd2ZkZVhhMmpZZlJoTWdiTmp6Tk96OVk2TnQ4MHZzTS14UW5IVm1xVEtuZ0hUNFZmZkNhR2d2SlBR?oc=5",
+      "snippet": "grafa.com",
+      "published": "2026-12-07T17:09:00+00:00"
     },
     {
       "n": 41,
-      "title": "Inovalon Settles Private Equity Buyout Challenge for $44 Million",
-      "source": "Bloomberg Law News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVjdjZWJtTUhEX3dlaFc5elE3dkJxMmxSSWVFYVNPYlAzRnVZOUgwY2tna1E4T214cVFRSG14SmxoSXI4YjY0WXJITkRQd0xtRjFQQ0xDRTNxVXhnVm5lbzBBR0QyelVkbURxbmFWNDktMjUxbnpyRHRqekhiMnpfLVNLT2FEZTBfb09PVW8yTnBNSk1mekNodHlmbWlDQTBKdTIzN1RGejhZV3dEYVJTVV9HZHQ4dw?oc=5",
-      "snippet": "Bloomberg Law News",
-      "published": "2026-12-04T19:10:00+00:00"
+      "title": "Ovintiv strikes $1.2 billion deal for CSV Midstream assets",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd2FxLU9CbGMwdTNReUhnLTZaaVZ2cXdxMTFJT3pKejBPc2QyLU5lLUZ4N3FkLUVpekxjZ0Z4Q2VpcXBvZXUwMEQyY0JoRWNEbVhiRHB6OG5mazdMTjg0TExYYndiWmhnSEVMSjJDejdhUVlqSklVOFA2bm9HS0FwNHVPWDcxaC1tMnJzOUZnWWJCTndqMzM1aERVNFJTUmc?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-07T15:24:06+00:00"
     },
     {
       "n": 42,
-      "title": "Officials say Tama-Toledo police merger has been a success",
-      "source": "KCCI",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORVVDb1M1M184NlpvZ1NOTUw0MzlSYy1jeVMzRzltYVJiUVhjdVkxRDJfVW5ua3c4M0tBclBTeGFXTHRyN0RsNVpOU3lvXzVrMFlmcnptdkdla0dkQ0Q0NmFlQkVGU1BiSEF1MVNieVFfbWUwZjF6TEd2dnJCZTBwaTBxMERZTi01Wm5sVUx1R1NpNHg2ZXZselQ0Rlo?oc=5",
-      "snippet": "KCCI",
-      "published": "2026-12-04T18:40:00+00:00"
+      "title": "Ovintiv to acquire CSV Midstream in $1.2-billion all-cash deal",
+      "source": "World Oil",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWlNLTJDWmw4VEpsZzVtZUlzcHQyOFZRcDVIMXJWS3dpZkl1Vk9LaHJWSm1uVnlfenJUbTN5TzhuSlBSaDg3bXdkNGtJNnRHaklQcEJHeDV5OURpTHM1NU9oVmMwQTRUQWRpRHdPNWhEZlgzRDVNWUVEamdjZE9iVFlocUpkSXlXZWNuMVZUaWJBVHM5eHdnVmhYVXdhVE0?oc=5",
+      "snippet": "World Oil",
+      "published": "2026-12-07T14:39:08+00:00"
     },
     {
       "n": 43,
-      "title": "Will a Tesla Merger Eclipse SpaceX's Share Unlock?",
-      "source": "MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmtDRGlCd3RuRV9DQ0EzSzZJU1o5bmd0MkZ1a1NzMWQ5OV9NbzdiMmF4STUybi15X3M0VkpOWmpCU1BTR1A1dVZ4VmFuX1JYaXAza25GSVNLRENzVEo5ZTB0OTloTzJrT0dCQUgyRzJteGJiRGh3U2ZMUWYtUVY4WFZOajA4TTVyUlY1Ykp3?oc=5",
-      "snippet": "MarketBeat",
-      "published": "2026-12-04T18:18:38+00:00"
+      "title": "Ovintiv Announces Agreement to Acquire CSV Midstream Solutions Corp.",
+      "source": "BOE Report",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXFZWmloSFhiWUd0a29fSDVDSXMyYmpBU3M1WXg2UzFrSFNkdUw2ZzJBbHNielRZVHNXQ2NUc2xNbmszUzl5Z2MyZDdqRU5QSl9UZy04ZUVEUGUyd1pTY3FjeEpUQXhBaXU5SUhBVU1uN1Z1UEZuV0ZzcUhnRUE3OEFlMzFDMm5hOXh2V2VYaWdzaGRwV1V4cDMtSHBHeEVsOXB30gGoAUFVX3lxTE53aDFhZFE1R3plYVE4ZWFGcWhycFdhYWpGU2xoTEl1VVFvREJiQXdrdFY2cURBNUdGZ2RiLXpXME5WamtvNkRDQ0VVeml6LV9BY0dsOHNuUVpTel9WaHRucDRHT2xLOEEtU0I5MGtiaktsT2NOLUNmVmZJeGduczNDVENGS1pMMGxKMWZRWHVER2NzRks4ZE9Vek5zeGdZYmhqMnI4bDlKVg?oc=5",
+      "snippet": "BOE Report",
+      "published": "2026-12-07T11:30:00+00:00"
     },
     {
       "n": 44,
-      "title": "Cleveland company is largest in Medtronic’s 2026 deal spree",
-      "source": "Crain's Cleveland",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbm9zQ0VIRjhLNXlfQVlYc1pmUElwd0VRNzVnbWVvVHlmc3NRaFJMZXdlb0xsWXExSHp2MVMwTFB5dUplYnROMTlNcVJGN0Z2ak1pTU9fQ2ZLWUtsejlqd2ZqSkhJMDNXNHFpZWYzRnBIN0M4MDVYRXByLU4tRDMzeGtBczhfWjMxdE9RSlRCbmxDOTJJNm9HT2lJOGhIOFk?oc=5",
-      "snippet": "Crain's Cleveland",
-      "published": "2026-12-04T18:11:00+00:00"
+      "title": "The New York Times Company to Acquire Letterboxd",
+      "source": "NBC News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTk1EOFk2TzFSMWQwQ2x4aXFQQmwzZGJ3cHIzTkFSamttdUdTdFk4aHFKRFAzSUptaUZWeEhSM0ROUWRzV3YzcjJyTEVQTjhGYXl0d2piclVlM1Q1cEJ5YVRyRnZ6NmRaTE1FOWZKaVNlbFNlNTJ1bEE3Y0k0NmtaSlJkaDJrYmpHTDFDLWpB?oc=5",
+      "snippet": "NBC News",
+      "published": "2026-12-07T15:23:07+00:00"
     },
     {
       "n": 45,
-      "title": "Global Asset Management Group Pursues $60.5 Million Site Purchase and Completes Two Other Acquisitions",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNdlYwaTlrNEJScGZmUERMWkZuaHlTOTl0cGxoQTV5elhGMENqMDlMV2tReGFEbVdMM1g2OVVaVHI3TWNZUTN5RlY0c2d5LWl1bldEaWdiQVlXZXl5aExTVkJpR1ZEQWlMaVB4Y1l1a2JKMVNGck9lcC1qeDczVmhyVzg0RTdPRzhPM0dsdTBCdzZBS1RZdkw0ZUZMdWVqR1FaN2J5M0w0dVR0c0VsMG02ZEM2MmZqeGhodWQ3YmE5X1c2a0EyWmxTc3Q1RGhhS3BMVE9WYnZTRHdFODRlVThxUGZOcVdJdVF4QXQyam1RUUpMODc1b3c?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-04T18:03:04+00:00"
+      "title": "New York Times Buying Letterboxd In Deal Worth $330M",
+      "source": "Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZjh4ZE9SNTF5ai1XdXQtZGlxcm52a09DMll0M2tyMHZSV0dHN3NaOTNNbThzMEJObGdyTUxUSDBsSFh5UWViV0JSblppTHFHYVZvdy03aUM2TFdraVF4anZuVW9kbi1ZcDZaOXFkS09KUmRmZ0VzS1pqeVJYTjgyMXUwUEJpTzdHTV95S3V4ZjVBYjN1eERiSHVBOTRyQ2ZLMlVaMFJXblhpd3pKeS1F?oc=5",
+      "snippet": "Forbes Middle East",
+      "published": "2026-12-07T14:56:22+00:00"
     },
     {
       "n": 46,
-      "title": "AMPERA Advances Proposed SPAC Merger At $900 Million Pre-Money Valuation",
-      "source": "Pulse 2.0",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPXzhxbExZYXY1WVJuUTRwR0FoLVVBYzl5Y21wZ002UVNlY2x1OFQ1ZnVRYUEwY3hqWllZaDVPNmVzZlNwZXoyaElEWnNSV0FKNTNQR0pPNEdCYXA3aWdlcExVSmpEWUVBa195UE1vR3VidEJUNXVRcVdNckZDTXlya0Q2TTkwblhLcTI5eXFIb3N0cGt2WHc?oc=5",
-      "snippet": "Pulse 2.0",
-      "published": "2026-12-04T17:46:03+00:00"
+      "title": "New York Times Clinches Deal to Acquire Letterboxd For $330 Million",
+      "source": "Deadline",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkNkdW5OQks5WU1yZXQ1Nlhkb3psaFdNZTFlRy1UYUJ6NU1JUVAwem1RUkRpTXlXeHhRY0RYd2xnQXRXczRmdENvcjFFdEdFYjAydkl0SzgxTlZnN21TNkltYVVLQ3pJWDFYcWxZS08tMHN3YnRrbGRUX1E2b3g3VWowX0VESVBsUGFsbFZFM1VJUXhw?oc=5",
+      "snippet": "Deadline",
+      "published": "2026-12-07T13:30:00+00:00"
+    },
+    {
+      "n": 47,
+      "title": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars 38%",
+      "source": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG90NlNfeUFfaTM2ZVkzMDJrQzY5NUhVamJDa3NNWkdSQXdlREpxbnFrVnFtOUZPRC1SRWdaa1Vqa3h1R0R4UDF2YlJNM0pUOXkyR01Xc1FXUko0ZVNYaHZJS2pYMGdmWEZCdDgyR3ZjeFNvbl9WR284R2VibEE4SFBQWnJUUG1FODBj?oc=5",
+      "snippet": "Investor's Business Daily",
+      "published": "2026-12-07T21:04:00+00:00"
+    },
+    {
+      "n": 48,
+      "title": "Modexus Surges Nearly 46% Intraday: Why Is Samsung in Talks to Buy This Data Center Cooling Provider for $15 Billion?",
+      "source": "TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON3FCWnBEUG5KUWFmZ0paMlAtQm1pU3htaURtWEl5Qm5hRzIzd1huNGxzVXVhU0dYaVlEbFFWTFlsYjZJQ3VHcUcxVG9ITHVCZHNQejY1UE96WXVFR3k4a2dqTE9rOXhCTVJOemJsUmhwN2trMDMwYllCWkRRb0F3S29YYjQxLUgtMmNoYmJFMEZVcDc2NWJJMS1aWDBKMnVYWkFWUElnUVFNRHVVLVlLS1NxbEl3cTZSNGpvNElZQQ?oc=5",
+      "snippet": "TradingKey",
+      "published": "2026-12-07T19:32:37+00:00"
+    },
+    {
+      "n": 49,
+      "title": "Samsung Plans $15 Billion Acquisition of Modexus; Target Soars Over 60% After Hours",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tbWJRaEdRRjgtR1M0cDVqbF9WX3Rja1B4c04tWi1hQndGYTRSRklvVTBjZTlhWllVdVdLbDZXdDcyRUY4WThmUkdhRWlQdG1pN3FzaWhacDBLR2k2QTRyUEQwcExpb2pydWIwTDZ6eXRpblQ0blE?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-05T13:25:00+00:00"
+    },
+    {
+      "n": 50,
+      "title": "Modexus soars 50% on reported $15B Samsung deal",
+      "source": "Breakingthenews.net",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdEZWWVNFdW4tZDltZWdqbnQtaW1LYkl0aFVIZ1NEV0gySWlyOHN6dDBkclBVdHlqU19MR01CdzhxQWxuMkRPcTF5Z3E0b2RwQnBDcnctWUVLMldyZnJRbFg1R0ZXV0h6SXBHTl9vOTlvalhWMktqWEJjYXlrcmVDbUw2WDNaeXlMWFkyc2puaHFScERvLTlEQldWOWM?oc=5",
+      "snippet": "Breakingthenews.net",
+      "published": "2026-12-07T09:53:00+00:00"
+    },
+    {
+      "n": 51,
+      "title": "Samsung nears record $15b deal for US cooling firm Modexus: report",
+      "source": "The Korea Herald",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNZi1Ga2wwa3dJMVpVSkREdFNzWTJGSFpZUkluS3lOTWVOejVtVXVUWkEtemowaUpjbjg4RUVqNzYyOEYzYjFmQzRvdVp0LVZ3YWZZMjRrZw?oc=5",
+      "snippet": "The Korea Herald",
+      "published": "2026-12-06T05:44:42+00:00"
+    },
+    {
+      "n": 52,
+      "title": "Samsung’s Pricey Modexus Deal Shows Heated Race for AI Cooling",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0NrbHhQRHFzSU4xc2EzSk1jaVNpVjhVdVNkTlJxblpsSTNUdDBJYUhWWHItakxseVNaVXZUdjJ1WDlmVlNIRjFVeHAxSHgzRXRtcDFaV2t4UEtKZDdGRVNpbmhaOC1WcDU2MWFEbXJTRGxzVlF3U2U0MDkzTjJ4ZGdZdmY1WEhnTzBya3h0eVJUd2hYekx3OEFUVWdfNmRiTmxvSlMwb29SSDZQc2h6WGJyVQ?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-07T07:09:00+00:00"
+    },
+    {
+      "n": 53,
+      "title": "Meet the top sponsors bankers in Europe",
+      "source": "Financial News London",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQa25lOUp6bEpyVjJQbXJTandDUG5BaDc0ZWVNZ05uM2pfam9LN1Q0TlcwUHBYaTNuYW9aSWhJbUl3Tkw2WUtGTE1qNkFOMEMwX19kUWJySVZfYTVmYUp6OFlUeXR4VnFOYm1wQV9NNlhqV2dvLTVIb1BOYVY4SGw2cVNnanNpRmh4c3c?oc=5",
+      "snippet": "Financial News London",
+      "published": "2026-12-08T00:03:23+00:00"
+    },
+    {
+      "n": 54,
+      "title": "MAT Stock Jumps As Authentic Brands Weighs Zuru As Operating Partner In Barbie Bid",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQ1ZTbFJsM1g5Z09VcmNXMjZib3dYazA5elRZcjYwZlpRcEpWQ19RRndINEQ4dTk0Y214OFRRa3VvWFVzZFpFS20wX2VqRmd2NGNFM1hVM0Myby03NFNKaGRFSXhTSGhzU0dYYjNzVXFWNXhYb1lHMEtUdWJla0V1UGdVNm9FOVYyV2NlZ3Z0cGVoOGNoRlVlY3laY0RTWVlNWEFiMHFveUJvNzZfMUFsZzlhMWhJdlNyd3diOXcwa05qVEZBbUl4ZWdKRGlEaHJLTjJiQkxhMnFMNGc?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-07T21:54:50+00:00"
+    },
+    {
+      "n": 55,
+      "title": "Silver Lake Beats Suit Over $1.7B Zuora Take-Private Deal",
+      "source": "Law360",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdV85TmY0N3NmWS1rbFNWaFhSR3RxcEt6TzI5X094WDhPQ3hoU1oyTG90LTA0XzduNU5ZRWZ0bkxKLVRnT2lKOTZNV05fa0dRb1hRVG5tTXlLU3dsWm5LQlphaklBRzBhTW01cWRkRmpuSDF2bGUta2V1RFV0R3ZQTnZGRThLZDJ2Y1VEVk1YaGhaWUhMY2Y5U20tdzVzSGtReGhlUnVCSVc2N0lkendVN0RjMTNTdmlLN05YcXNqNjZoZ9IBVkFVX3lxTE9ubVVKOWxwWXJUOXpQTkQ5YlE3WDZRckRHZnNZLWFzR01xMU1aQ0dJZDdUSXdsWnM1cjNvSllFSWF1RnVEUUFHQnRaSDNDZEZJZEp5c2hB?oc=5",
+      "snippet": "Law360",
+      "published": "2026-12-07T21:44:27+00:00"
+    },
+    {
+      "n": 56,
+      "title": "Option Care Health Refiles Merger Notice; HSR Waiting Period Expected to Expire Jan. 6",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPd0VMdThVVVgzTGZibFhqSmFtX3pBSjRvX19YYjl3UlhvcnVQRDlTTWxnaG9vdkxkcnBFVDJDaFM0VVluM29wVUR0NzRlc3VkbS1qazlCT3lUUzBuX0h6cE4tMk5ZQmRqYkgtaXFJSlNTS21rTnBDOFc5V0p1X0IteGhhS09kSGRZSHRZY3lIX0QzNUpkWlZ4NHhKZmtDMFgxcnZaU0RvUHVpN3ZVZl9FUHZIT29CR18xU0hfaVd5c29hdGxNbi1VRUNOS0lsbDNxcGpjTHpQSS1BZ2d5ekJv?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-07T21:43:00+00:00"
+    },
+    {
+      "n": 57,
+      "title": "AES buyout raises rate fears as Indiana lawmaker pushes for more state oversight",
+      "source": "WRTV",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMTQ1WkFJb1RTMUxoNUZPdVgta3VOdWlaLWUwVFRXRFVacUtWVXl2SkoyMEh5eVBOMG9NczcySFNscU5vcll0cDFSQlFHSkZDZll5QUZVMkV4NzNhRmdXeXBZUTRtNG5jUFAxQXFLWnFEaV9ERDQyYWh4aEN6c3hxTzRFRXFPUldWcWN5NS1WY1ViaHdFNTVWNURvT0R5RDh5NlFaZEN6bXc1WmN2Z1E?oc=5",
+      "snippet": "WRTV",
+      "published": "2026-12-07T21:12:00+00:00"
+    },
+    {
+      "n": 58,
+      "title": "Coveo (TSX:CVO) Bets on AI Shopping With Its Acquisition of Startup Anglera",
+      "source": "Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR3hpRkgxTWVCOV9aeTJFSzF6Z2lvem9pR2lNa2hsaFlOS2djMkZWSlM5aGpjTjBlSldTNERfQXdGT3dIbF9mTHRVeXdSUzdTY3BiNnl5d2h5MVJsYnhjazJDeFRoVEdzX0ZCZVdFQWFOM3VKZjg2M1NCTzI0MTIwLWhCQ0FCUno0MklhR2pfbm80N3RhSThCNGVXMHJJR3IzVThodndiNmp5Q2VxQ1hqQVpHZTVhMlpUaElVcmpMR2Jid1A0Tmp2LUo3Yw?oc=5",
+      "snippet": "Kalkine Media",
+      "published": "2026-12-07T21:10:00+00:00"
+    },
+    {
+      "n": 59,
+      "title": "Dana Stockholders Approve Combination with Eaton's Mobility Business",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdGo2TWhOZ0lyeUtPTUxuVFlZeTJ3Nm1pc3Z5WE5aa21zQjNlNlUzVDV5eHFSWmFZSm9PdGx2NWZrSHZhSXVJazBIbi13blJseExTWk1LZXVWaG94WjV6NjZtaVpaZDZkdkwzM0h3QkxlZHYzU3g3Um5tRGRFdkRDMEFGVDVGcmNuUW5sbVNJaHZTaDFqRGFoallNaDZRQTZFdDVHeHh5WWhxTERoV3doRWlfM2E0cmw0eUxwX2tNM2taNHU0ZFhrVg?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-07T21:05:00+00:00"
+    },
+    {
+      "n": 60,
+      "title": "Carlyle’s $561MM Artis Deal Forges Duvernay’s Largest Private Producer",
+      "source": "Hart Energy",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNamZ2eXBHX1VQay1qOWxUMEE3NjlaQVUtbzFvODJrRGc3ZGh5bnJkOFFRMnVURzRFcHh3ek04RGoydE0ySWx3WnJsWmh3SjR4djdfMk5qb1d0QnFwTW1QaXlYM0F4SUJhXzljcElDRzhlMkdKaDJRM1lkN01CdVEteFRSclFQNDY4LTlOZ29LZDhNZzVhcVVVZUFjODFET0J5dmQwOS1DN2lWLTlqeDNaSWtRSmdlTG9lM2FvYjlWSmZhZHVwYXl0dVZZQWF0aTA?oc=5",
+      "snippet": "Hart Energy",
+      "published": "2026-12-07T20:51:12+00:00"
     }
   ],
   "cited": [
@@ -707,9 +873,6 @@
     4,
     5,
     6,
-    7,
-    11,
-    12,
     13,
     14,
     15,
@@ -721,214 +884,249 @@
     21,
     22,
     23,
+    24,
     25,
     26,
-    27,
-    28,
-    29,
-    30,
-    31,
-    32,
     33,
     34,
-    35,
-    36,
     37,
-    38
+    38,
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    52,
+    53,
+    54,
+    55
   ],
   "invalid_citations": [],
-  "example_prompt": "Deal: Apollo and Capital Power.\nStage: Announced.\n\nHeadlines:\n[1] AltAssets Private Equity News, Dec 04 07:12 AM ET: Deal Roundup: Apollo, CPP Investments seal C$21bn Capital Power take-private deal; Bain agrees $2.05bn Harrington exit\n    AltAssets Private Equity News\n[2] Tekedia, Dec 04 06:43 AM ET: Apollo and CPP Investments’ $14bn Capital Power Deal Targets Data Centre Power Demand\n    Tekedia\n[3] Yahoo Finance, Dec 04 03:33 AM ET: Apollo and CPP Investments to acquire Capital Power for $14bn\n    Yahoo Finance\n[4] Yahoo Finance, Dec 04 01:17 AM ET: Apollo and CPP Investments to Buy Capital Power in C$14 Billion Deal\n    Yahoo Finance\n[5] Bloomberg.com, Dec 03 06:28 PM ET: Apollo, CPPIB to Acquire Capital Power in $10 Billion Deal\n    Bloomberg.com\n[6] Pension Pulse blog, Dec 03 06:22 PM ET: Apollo and CPP Investments Take Capital Power Private in $14 Billion Deal\n    Pension Pulse blog\n[7] Reuters, Dec 03 05:16 PM ET: Apollo Funds, CPP Investments to buy Capital Power in $9.8 billion deal\n    Reuters\n[8] WSJ, Dec 03 12:00 PM ET: Capital Power Agrees to $9.8 Billion Takeover by Apollo, CPP Investments\n    WSJ\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: Northern Star and Gold Fields.\nStage: Announced.\n\nHeadlines:\n[1] IndexBox, Dec 07 06:00 PM ET: Northern Star Rejects Gold Fields' A$42.3 Billion Revised Takeover Bid - News and Statistics\n    IndexBox\n[2] Mining.com, Dec 07 05:52 PM ET: Northern Star Resources board unanimously rejects Gold Fields takeover bid\n    Mining.com\n[3] Bloomberg.com, Dec 07 05:45 PM ET: Northern Star Rejects Latest Takeover Offer From Gold Fields\n    Bloomberg.com\n[4] MLQ.ai, Dec 07 05:32 PM ET: Northern Star Board Unanimously Rejects Sweetened Gold Fields Takeover Bid\n    MLQ.ai\n[5] Tacoma News Tribune, Dec 07 05:08 PM ET: Australia's Northern Star rejects revised $25.9 billion Gold Fields takeover bid\n    Tacoma News Tribune\n[6] Reuters, Dec 07 05:03 PM ET: Australia's Northern Star rebuffs revised $25.9 billion Gold Fields takeover bid\n    Reuters\n[7] PrimeXBT, Dec 07 05:01 PM ET: Northern Star rejects revised A$39.33 billion Gold Fields takeover bid\n    PrimeXBT\n[8] AFR, Dec 07 05:01 PM ET: Northern Star rejects Gold Fields’ $39.3b takeover bid\n    AFR\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "Apollo / Capital Power",
-      "query": "Apollo Capital Power acquisition merger deal",
+      "deal": "Northern Star / Gold Fields",
+      "query": "Northern Star Gold Fields acquisition merger deal",
       "hits": [
         {
-          "n": 8,
-          "similarity": 0.816
-        },
-        {
           "n": 9,
-          "similarity": 0.813
-        },
-        {
-          "n": 7,
-          "similarity": 0.811
-        },
-        {
-          "n": 4,
-          "similarity": 0.808
-        },
-        {
-          "n": 5,
-          "similarity": 0.797
+          "similarity": 0.814
         },
         {
           "n": 10,
-          "similarity": 0.791
-        }
-      ]
-    },
-    {
-      "deal": "Couche-Tard / Cumberland Farms",
-      "query": "Couche-Tard Cumberland Farms acquisition merger deal",
-      "hits": [
-        {
-          "n": 11,
-          "similarity": 0.863
+          "similarity": 0.814
         },
         {
-          "n": 12,
-          "similarity": 0.85
+          "n": 1,
+          "similarity": 0.798
         },
         {
-          "n": 14,
-          "similarity": 0.827
-        },
-        {
-          "n": 15,
-          "similarity": 0.807
-        },
-        {
-          "n": 13,
-          "similarity": 0.768
-        }
-      ]
-    },
-    {
-      "deal": "Kinterra / Maronan Metals",
-      "query": "Kinterra Maronan Metals acquisition merger deal",
-      "hits": [
-        {
-          "n": 17,
-          "similarity": 0.847
-        },
-        {
-          "n": 18,
-          "similarity": 0.828
-        },
-        {
-          "n": 16,
-          "similarity": 0.828
-        }
-      ]
-    },
-    {
-      "deal": "HERSHEY / BUILT Brands",
-      "query": "HERSHEY BUILT Brands acquisition merger deal",
-      "hits": [
-        {
-          "n": 19,
-          "similarity": 0.867
-        },
-        {
-          "n": 21,
-          "similarity": 0.85
-        },
-        {
-          "n": 22,
-          "similarity": 0.808
-        },
-        {
-          "n": 20,
+          "n": 8,
           "similarity": 0.795
         },
         {
-          "n": 23,
-          "similarity": 0.753
+          "n": 11,
+          "similarity": 0.792
         },
         {
-          "n": 24,
-          "similarity": 0.741
+          "n": 12,
+          "similarity": 0.787
         }
       ]
     },
     {
-      "deal": "Authentic Brands Group / True Religion",
-      "query": "Authentic Brands Group True Religion acquisition merger deal",
+      "deal": "TPG / ParetoHealth",
+      "query": "TPG ParetoHealth acquisition merger deal",
       "hits": [
         {
-          "n": 26,
-          "similarity": 0.791
+          "n": 14,
+          "similarity": 0.833
         },
         {
-          "n": 25,
-          "similarity": 0.775
+          "n": 16,
+          "similarity": 0.83
+        },
+        {
+          "n": 15,
+          "similarity": 0.824
+        },
+        {
+          "n": 13,
+          "similarity": 0.789
         }
       ]
     },
     {
-      "deal": "White Cap / American Producers Supply Co.",
-      "query": "White Cap American Producers Supply Co. acquisition merger deal",
+      "deal": "Verizon / Fidium",
+      "query": "Verizon Fidium acquisition merger deal",
       "hits": [
         {
-          "n": 27,
-          "similarity": 0.82
+          "n": 21,
+          "similarity": 0.835
         },
         {
-          "n": 28,
-          "similarity": 0.733
-        }
-      ]
-    },
-    {
-      "deal": "Balchem / Everwell Health",
-      "query": "Balchem Everwell Health acquisition merger deal",
-      "hits": [
-        {
-          "n": 30,
-          "similarity": 0.852
-        },
-        {
-          "n": 29,
-          "similarity": 0.838
-        },
-        {
-          "n": 31,
-          "similarity": 0.837
-        },
-        {
-          "n": 32,
+          "n": 22,
           "similarity": 0.834
         },
         {
-          "n": 33,
-          "similarity": 0.833
+          "n": 18,
+          "similarity": 0.829
+        },
+        {
+          "n": 20,
+          "similarity": 0.828
+        },
+        {
+          "n": 17,
+          "similarity": 0.822
+        },
+        {
+          "n": 23,
+          "similarity": 0.819
         }
       ]
     },
     {
-      "deal": "Millicom / Entel Peru",
-      "query": "Millicom Entel Peru acquisition merger deal",
+      "deal": "Tesla / SpaceX",
+      "query": "Tesla SpaceX acquisition merger deal",
       "hits": [
         {
-          "n": 35,
-          "similarity": 0.872
+          "n": 27,
+          "similarity": 0.846
+        },
+        {
+          "n": 28,
+          "similarity": 0.842
+        },
+        {
+          "n": 29,
+          "similarity": 0.832
+        },
+        {
+          "n": 30,
+          "similarity": 0.827
+        },
+        {
+          "n": 31,
+          "similarity": 0.826
+        },
+        {
+          "n": 32,
+          "similarity": 0.826
+        }
+      ]
+    },
+    {
+      "deal": "Nvidia / Mellanox",
+      "query": "Nvidia Mellanox acquisition merger deal",
+      "hits": [
+        {
+          "n": 34,
+          "similarity": 0.802
         },
         {
           "n": 36,
-          "similarity": 0.855
+          "similarity": 0.777
+        },
+        {
+          "n": 35,
+          "similarity": 0.757
         },
         {
           "n": 37,
-          "similarity": 0.828
+          "similarity": 0.746
         },
         {
           "n": 38,
-          "similarity": 0.82
+          "similarity": 0.732
         },
         {
-          "n": 34,
-          "similarity": 0.788
+          "n": 39,
+          "similarity": 0.728
+        }
+      ]
+    },
+    {
+      "deal": "Ovintiv / CSV Midstream",
+      "query": "Ovintiv CSV Midstream acquisition merger deal",
+      "hits": [
+        {
+          "n": 43,
+          "similarity": 0.861
+        },
+        {
+          "n": 40,
+          "similarity": 0.859
+        },
+        {
+          "n": 42,
+          "similarity": 0.85
+        },
+        {
+          "n": 41,
+          "similarity": 0.827
+        }
+      ]
+    },
+    {
+      "deal": "New York Times / Letterboxd",
+      "query": "New York Times Letterboxd acquisition merger deal",
+      "hits": [
+        {
+          "n": 46,
+          "similarity": 0.849
+        },
+        {
+          "n": 44,
+          "similarity": 0.802
+        },
+        {
+          "n": 45,
+          "similarity": 0.794
+        }
+      ]
+    },
+    {
+      "deal": "Samsung / Modexus",
+      "query": "Samsung Modexus acquisition merger deal",
+      "hits": [
+        {
+          "n": 49,
+          "similarity": 0.828
+        },
+        {
+          "n": 47,
+          "similarity": 0.825
+        },
+        {
+          "n": 50,
+          "similarity": 0.784
+        },
+        {
+          "n": 51,
+          "similarity": 0.762
+        },
+        {
+          "n": 48,
+          "similarity": 0.722
+        },
+        {
+          "n": 52,
+          "similarity": 0.711
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 200,
-    "headlines_new": 130,
-    "index_size": 2417,
-    "deals_found": 31,
+    "headlines_fetched": 168,
+    "headlines_new": 165,
+    "index_size": 2360,
+    "deals_found": 23,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19
