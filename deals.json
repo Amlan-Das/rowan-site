@@ -1,361 +1,493 @@
 {
-  "date": "Wednesday, December 09",
-  "generated_at": "2026-12-10T01:36:49.344316+00:00",
+  "date": "Thursday, December 10",
+  "generated_at": "2026-12-11T04:31:54.631287+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Samsung is acquiring Modexus Solutions in a $14.5 billion deal, while Zeta Global has acquired Tealium for up to $725 million.",
+  "lede": "TKO and Formula 1 are in takeover talks, while Bausch Health is making a hostile takeover bid for Vanda.",
   "deals": [
     {
-      "acquirer": "Samsung",
-      "target": "Modexus Solutions",
-      "value": "$14.5B",
+      "acquirer": "TKO",
+      "target": "Formula 1",
+      "value": "",
       "pinned": false,
-      "stage": "Announced",
-      "articles": 9,
-      "outlets": 9,
-      "latest": "2026-12-09T21:52:19+00:00",
+      "stage": "Rumored",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-10T21:47:00+00:00",
       "sources": [
         1,
         2,
         3,
         4,
-        5,
-        6,
-        7,
-        8
+        5
       ],
       "stripped": [],
-      "headline": "Samsung to Acquire Modexus Solutions",
-      "body": "Samsung is acquiring Modexus Solutions in a strategic deal [1, 2, 3]. The acquisition is valued at $14.5 billion [3, 4, 5]. The deal was announced on December 8 [4, 5, 6]. No further updates are available [7, 8].",
+      "headline": "TKO and Formula 1 Takeover Talks",
+      "body": "TKO and Formula 1 have held takeover talks [1, 2, 5]. TKO has denied talks to acquire Formula 1 [3, 4]. Formula 1 is rumored to be in talks with TKO [5].",
       "found": [
         {
           "n": 1,
-          "acquirer": "Samsung Electronics",
-          "target": "Modexus Solutions",
-          "stage": "Announced"
+          "acquirer": "TKO",
+          "target": "Formula 1",
+          "stage": "Rumored"
         },
         {
           "n": 2,
-          "acquirer": "Samsung",
-          "target": "Modexus Solutions",
-          "stage": "Completed"
+          "acquirer": "TKO",
+          "target": "Formula 1",
+          "stage": "Rumored"
         },
         {
           "n": 3,
-          "acquirer": "Samsung",
-          "target": "Modexus",
-          "stage": "Announced"
+          "acquirer": "TKO",
+          "target": "Formula 1",
+          "stage": "Rumored"
         },
         {
           "n": 4,
-          "acquirer": "Samsung",
-          "target": "Modexus Solutions",
-          "stage": "Announced"
-        },
-        {
-          "n": 5,
-          "acquirer": "Samsung",
-          "target": "Modexus Solutions",
-          "stage": "Announced"
-        },
-        {
-          "n": 6,
-          "acquirer": "Samsung Electronics",
-          "target": "Modexus Solutions",
-          "stage": "Announced"
-        },
-        {
-          "n": 7,
-          "acquirer": "Samsung",
-          "target": "Modexus Solutions",
-          "stage": "Announced"
-        },
-        {
-          "n": 8,
-          "acquirer": "Samsung Electronics",
-          "target": "Modexus",
-          "stage": "Announced"
+          "acquirer": "TKO",
+          "target": "Formula 1",
+          "stage": "Rumored"
         }
       ]
     },
     {
-      "acquirer": "Sandlot Partners",
-      "target": "Nu Skin",
-      "value": "$320M",
+      "acquirer": "Bausch Health",
+      "target": "Vanda",
+      "value": "$7",
       "pinned": false,
       "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-09T23:45:03+00:00",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-10T21:31:00+00:00",
       "sources": [
+        6,
+        7,
+        8,
         9,
         10,
         11
       ],
-      "stripped": [],
-      "headline": "Nu Skin to go private",
-      "body": "Nu Skin is going private in a $320M deal led by Sandlot Partners [9, 10, 11]. The deal was announced and no further information is available [9, 10, 11].",
+      "stripped": [
+        1,
+        2,
+        3
+      ],
+      "headline": "Bausch Health and Vanda",
+      "body": "Bausch Health is making a hostile takeover bid for Vanda [11, 7, 9]. Vanda has rejected Bausch Health's $7 per-share takeover offer [6, 10].",
       "found": [
         {
-          "n": 9,
-          "acquirer": "Sandlot Partners",
-          "target": "Nu Skin",
+          "n": 6,
+          "acquirer": "Bausch Health",
+          "target": "Vanda",
           "stage": "Announced"
         },
         {
-          "n": 10,
-          "acquirer": "Sandlot Partners",
-          "target": "Nu Skin",
+          "n": 7,
+          "acquirer": "Bausch Health",
+          "target": "Vanda Pharmaceuticals",
           "stage": "Completed"
         },
         {
-          "n": 11,
-          "acquirer": "Sandlot Partners",
-          "target": "Nu Skin",
+          "n": 8,
+          "acquirer": "Bausch Health",
+          "target": "Vanda Pharmaceuticals",
+          "stage": "Completed"
+        },
+        {
+          "n": 9,
+          "acquirer": "Bausch Health",
+          "target": "Vanda",
           "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Zeta Global",
-      "target": "Tealium",
-      "value": "$725 Million",
+      "acquirer": "Bristol Myers Squibb",
+      "target": "Halia",
+      "value": "$1.8 billion",
       "pinned": false,
-      "stage": "Completed",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-09T11:09:43+00:00",
+      "stage": "Announced",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-10T16:28:00+00:00",
       "sources": [
         12,
         13,
-        14
+        14,
+        15
       ],
       "stripped": [],
-      "headline": "Zeta Global Acquires Tealium",
-      "body": "Zeta Global acquired Tealium [12, 13, 14]. The deal was completed [12, 13, 14]. The acquisition was worth up to $725 million [12].",
+      "headline": "Bristol Myers Squibb to Acquire Halia",
+      "body": "Bristol Myers Squibb is acquiring Halia [12, 13, 14]. The deal is worth $1.8 billion [12, 13, 15]. No further information is available [12, 13, 14].",
       "found": [
         {
           "n": 12,
-          "acquirer": "Zeta Global",
-          "target": "Tealium",
+          "acquirer": "Bristol Myers Squibb",
+          "target": "Halia",
           "stage": "Completed"
         },
         {
           "n": 13,
-          "acquirer": "Zeta Global",
-          "target": "Tealium",
-          "stage": "Announced"
+          "acquirer": "Bristol Myers",
+          "target": "Halia",
+          "stage": "Completed"
         },
         {
           "n": 14,
-          "acquirer": "Zeta Global Holdings Corp.",
-          "target": "Tealium Inc.",
-          "stage": "Completed"
+          "acquirer": "Bristol Myers Squibb",
+          "target": "Halia Therapeutics",
+          "stage": "Announced"
+        },
+        {
+          "n": 15,
+          "acquirer": "Bristol Myers Squibb",
+          "target": "Halia Therapeutics",
+          "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Simple Tech",
-      "target": "Hype",
-      "value": "$200 million",
+      "acquirer": "Samsung",
+      "target": "Modexus",
+      "value": "$14.5 billion",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-10T16:15:10+00:00",
+      "sources": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "stripped": [],
+      "headline": "Samsung to Acquire Modexus",
+      "body": "Samsung is acquiring Modexus Solutions for $14.5 billion in cash [16, 17, 18]. The deal is subject to a U.S. security review, with a $525 million breakup fee [19]. The acquisition is part of Samsung's cooling push [18]. The deal was announced and no further updates are available [20].",
+      "found": [
+        {
+          "n": 16,
+          "acquirer": "Samsung Electronics",
+          "target": "Modexus Solutions",
+          "stage": "Announced"
+        },
+        {
+          "n": 17,
+          "acquirer": "Samsung",
+          "target": "Modexus",
+          "stage": "Announced"
+        },
+        {
+          "n": 18,
+          "acquirer": "Samsung",
+          "target": "Modexus",
+          "stage": "Completed"
+        },
+        {
+          "n": 19,
+          "acquirer": "Samsung",
+          "target": "Modexus",
+          "stage": "Pending approval"
+        }
+      ]
+    },
+    {
+      "acquirer": "Burtech Acquisition II",
+      "target": "Lia Invest",
+      "value": "$1.555 Billion",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 4,
+      "outlets": 3,
+      "latest": "2026-12-11T01:57:14+00:00",
+      "sources": [
+        26,
+        27,
+        28,
+        29
+      ],
+      "stripped": [],
+      "headline": "Burtech Acquisition II and Lia Invest Merger",
+      "body": "Burtech Acquisition II and Lia Invest have announced a $1.555 billion merger agreement [26, 27, 28]. The deal will form Power Upp Inc. after the merger is completed [28, 29]. No further updates are available at this time [26, 27, 28].",
+      "found": [
+        {
+          "n": 26,
+          "acquirer": "Burtech Acquisition II",
+          "target": "Lia Invest",
+          "stage": "Announced"
+        },
+        {
+          "n": 27,
+          "acquirer": "Burtech Acquisition",
+          "target": "Lia Invest",
+          "stage": "Announced"
+        },
+        {
+          "n": 28,
+          "acquirer": "Burtech Acquisition Corp II",
+          "target": "Lia Invest",
+          "stage": "Announced"
+        },
+        {
+          "n": 29,
+          "acquirer": "Burtech Acquisition Corp. Ii (Nasdaq Brkh)",
+          "target": "Lia Invest, Llc (To Be Renamed Power Upp Holdings, Llc)",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Sandlot Partners, Nu Skin Founder Blake Roney, and Others",
+      "target": "Nu Skin",
+      "value": "$320 Million",
       "pinned": false,
       "stage": "Announced",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-09T08:01:12+00:00",
+      "latest": "2026-12-10T17:10:22+00:00",
       "sources": [
-        15,
-        16
+        30,
+        31,
+        32,
+        33
       ],
       "stripped": [],
-      "headline": "Simple Tech to Acquire Hype",
-      "body": "Simple Tech is acquiring Hype in an eight-figure deal [15, 16]. The deal is under $200 million [15, 16]. The acquisition plan has been advanced [16].",
+      "headline": "Nu Skin to Go Private",
+      "body": "Nu Skin is going private in a $320 million deal led by Sandlot Partners [31, 32, 33]. The deal is the latest in a series of private equity takeovers of Utah-based companies [30]. Nu Skin's founder, Blake Roney, is among the investors in the deal [30].",
       "found": [
         {
-          "n": 15,
-          "acquirer": "Simple Tech",
-          "target": "Hype",
-          "stage": "Rumored"
+          "n": 30,
+          "acquirer": "Sandlot Partners, Nu Skin Founder Blake Roney, and Others",
+          "target": "Nu Skin",
+          "stage": "Completed"
         },
         {
-          "n": 16,
-          "acquirer": "Simple Tech Advances",
-          "target": "Hype",
+          "n": 31,
+          "acquirer": "Sandlot Partners",
+          "target": "Nu Skin",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Traders Union",
-      "target": "Fadel",
-      "value": "£10.7 million",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-10T00:25:34+00:00",
-      "sources": [
-        17,
-        18
-      ],
-      "stripped": [
-        1,
-        2
-      ],
-      "headline": "Traders Union and Fadel Deal",
-      "body": "The headlines gathered for this deal are listed in the sources, but none of the model's sentences could be traced to them.",
-      "found": [
-        {
-          "n": 17,
-          "acquirer": "Traders Union",
-          "target": "Fadel",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "David Hoffmann",
-      "target": "Townsquare Media",
-      "value": "$2.03",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-10T00:12:00+00:00",
-      "sources": [
-        19,
-        20,
-        21,
-        22
-      ],
-      "stripped": [],
-      "headline": "Townsquare Media Rejects David Hoffmann's Bid",
-      "body": "Townsquare Media has rejected David Hoffmann's $2.03-per-share takeover bid [21, 20, 22]. The deal was announced, but the board has rejected the offer [19, 20, 21]. The company has also rejected a $37 million takeover bid from the Hoffmann family [20, 22].",
-      "found": [
-        {
-          "n": 19,
-          "acquirer": "David Hoffmann",
-          "target": "Townsquare Media",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Saverys",
-      "target": "Exmar",
-      "value": "",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-10T00:00:00+00:00",
-      "sources": [
-        23
-      ],
-      "stripped": [],
-      "headline": "Saverys Makes Latest Bid for Exmar",
-      "body": "Saverys is making a €12.50 per share bid to take Exmar private [23]. The deal is subject to approval by Exmar's shareholders [23]. No further information is available at this time [23].",
-      "found": [
-        {
-          "n": 23,
-          "acquirer": "Saverys",
-          "target": "Exmar",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Vitol",
-      "target": "SK Incheon Petrochem",
-      "value": "",
+      "acquirer": "TF1",
+      "target": "M6",
+      "value": "$2.1 Billion",
       "pinned": false,
       "stage": "Rumored",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-09T22:45:00+00:00",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-10T14:56:07+00:00",
       "sources": [
-        24,
-        25
+        34,
+        35,
+        36
       ],
       "stripped": [],
-      "headline": "Vitol and SK Incheon Petrochem Deal Rumors",
-      "body": "Vitol is in talks to buy a stake in SK Incheon Petrochem [24, 25]. The deal is rumored to be worth around $1.1 billion [24]. No further information is available at this time [25].",
+      "headline": "TF1 and M6 Deal Rumors",
+      "body": "TF1 is in talks to acquire M6 for $2.1 billion [34, 35, 36]. The deal aims to help TF1 compete with global tech platforms [35]. TF1 has made a new €1.9 billion merger bid for M6 [36].",
       "found": [
         {
-          "n": 24,
-          "acquirer": "Vitol",
-          "target": "SK Incheon Petrochem",
-          "stage": "Rumored"
+          "n": 34,
+          "acquirer": "TF1",
+          "target": "M6",
+          "stage": "Announced"
+        },
+        {
+          "n": 35,
+          "acquirer": "TF1",
+          "target": "M6",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Global-E Online Ltd.",
+      "target": "Starlinks Global",
+      "value": "£52.7 million",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2026-12-11T01:38:00+00:00",
+      "sources": [
+        37
+      ],
+      "stripped": [],
+      "headline": "Global-E Online Ltd. Acquires Starlinks Global",
+      "body": "Global-E Online Ltd. is acquiring Starlinks Global [37]. The deal was announced on December 10 [37]. The acquisition value is £52.7 million [37].",
+      "found": [
+        {
+          "n": 37,
+          "acquirer": "Global-E Online Ltd.",
+          "target": "Starlinks Global",
+          "stage": "Announced"
         }
       ]
     }
   ],
-  "also": [
-    {
-      "n": 26,
-      "note": "UMB Financial to acquire El Dorado Savings Bank in a cash and stock deal [26]."
-    },
-    {
-      "n": 30,
-      "note": "Shell is in talks with buyers looking to restart its idled Louisiana refinery [30]."
-    },
-    {
-      "n": 33,
-      "note": "A court has rejected Humm founder's bid to overturn a takeover ruling [33]."
-    }
-  ],
-  "brief": "Samsung is acquiring Modexus Solutions in a $14.5 billion deal, while Zeta Global has acquired Tealium for up to $725 million.\n\nSamsung / Modexus Solutions (Announced): Samsung to Acquire Modexus Solutions. Samsung is acquiring Modexus Solutions in a strategic deal [1, 2, 3]. The acquisition is valued at $14.5 billion [3, 4, 5]. The deal was announced on December 8 [4, 5, 6]. No further updates are available [7, 8].\nSandlot Partners / Nu Skin (Announced): Nu Skin to go private. Nu Skin is going private in a $320M deal led by Sandlot Partners [9, 10, 11]. The deal was announced and no further information is available [9, 10, 11].\nZeta Global / Tealium (Completed): Zeta Global Acquires Tealium. Zeta Global acquired Tealium [12, 13, 14]. The deal was completed [12, 13, 14]. The acquisition was worth up to $725 million [12].\nSimple Tech / Hype (Announced): Simple Tech to Acquire Hype. Simple Tech is acquiring Hype in an eight-figure deal [15, 16]. The deal is under $200 million [15, 16]. The acquisition plan has been advanced [16].\nTraders Union / Fadel (Announced): Traders Union and Fadel Deal. The headlines gathered for this deal are listed in the sources, but none of the model's sentences could be traced to them.\nDavid Hoffmann / Townsquare Media (Announced): Townsquare Media Rejects David Hoffmann's Bid. Townsquare Media has rejected David Hoffmann's $2.03-per-share takeover bid [21, 20, 22]. The deal was announced, but the board has rejected the offer [19, 20, 21]. The company has also rejected a $37 million takeover bid from the Hoffmann family [20, 22].\nSaverys / Exmar (Announced): Saverys Makes Latest Bid for Exmar. Saverys is making a €12.50 per share bid to take Exmar private [23]. The deal is subject to approval by Exmar's shareholders [23]. No further information is available at this time [23].\nVitol / SK Incheon Petrochem (Rumored): Vitol and SK Incheon Petrochem Deal Rumors. Vitol is in talks to buy a stake in SK Incheon Petrochem [24, 25]. The deal is rumored to be worth around $1.1 billion [24]. No further information is available at this time [25].\n\nAlso worth knowing:\n- UMB Financial to acquire El Dorado Savings Bank in a cash and stock deal [26].\n- Shell is in talks with buyers looking to restart its idled Louisiana refinery [30].\n- A court has rejected Humm founder's bid to overturn a takeover ruling [33].",
+  "also": [],
+  "brief": "TKO and Formula 1 are in takeover talks, while Bausch Health is making a hostile takeover bid for Vanda.\n\nTKO / Formula 1 (Rumored): TKO and Formula 1 Takeover Talks. TKO and Formula 1 have held takeover talks [1, 2, 5]. TKO has denied talks to acquire Formula 1 [3, 4]. Formula 1 is rumored to be in talks with TKO [5].\nBausch Health / Vanda (Announced): Bausch Health and Vanda. Bausch Health is making a hostile takeover bid for Vanda [11, 7, 9]. Vanda has rejected Bausch Health's $7 per-share takeover offer [6, 10].\nBristol Myers Squibb / Halia (Announced): Bristol Myers Squibb to Acquire Halia. Bristol Myers Squibb is acquiring Halia [12, 13, 14]. The deal is worth $1.8 billion [12, 13, 15]. No further information is available [12, 13, 14].\nSamsung / Modexus (Announced): Samsung to Acquire Modexus. Samsung is acquiring Modexus Solutions for $14.5 billion in cash [16, 17, 18]. The deal is subject to a U.S. security review, with a $525 million breakup fee [19]. The acquisition is part of Samsung's cooling push [18]. The deal was announced and no further updates are available [20].\nBurtech Acquisition II / Lia Invest (Announced): Burtech Acquisition II and Lia Invest Merger. Burtech Acquisition II and Lia Invest have announced a $1.555 billion merger agreement [26, 27, 28]. The deal will form Power Upp Inc. after the merger is completed [28, 29]. No further updates are available at this time [26, 27, 28].\nSandlot Partners, Nu Skin Founder Blake Roney, and Others / Nu Skin (Announced): Nu Skin to Go Private. Nu Skin is going private in a $320 million deal led by Sandlot Partners [31, 32, 33]. The deal is the latest in a series of private equity takeovers of Utah-based companies [30]. Nu Skin's founder, Blake Roney, is among the investors in the deal [30].\nTF1 / M6 (Rumored): TF1 and M6 Deal Rumors. TF1 is in talks to acquire M6 for $2.1 billion [34, 35, 36]. The deal aims to help TF1 compete with global tech platforms [35]. TF1 has made a new €1.9 billion merger bid for M6 [36].\nGlobal-E Online Ltd. / Starlinks Global (Announced): Global-E Online Ltd. Acquires Starlinks Global. Global-E Online Ltd. is acquiring Starlinks Global [37]. The deal was announced on December 10 [37]. The acquisition value is £52.7 million [37].",
   "sources": [
     {
       "n": 1,
-      "title": "Samsung Electronics to Acquire Modexus Solutions in Strategic Deal",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVhZRGZCTWtfbE1pUzhUcmFDYlNoNnc2TU92NFZOcWR0N0NidTRsb2NEYVBXS2hmVW5pVUN6RnF3cEVnSmF2VjZvZ21fdGJmQVd6cEtrbnFydGdlbDAtUWhudWhNa0NCVldoMEpxWDJ2cVBQajNRSzNjcGxxdlZfM2R5ZDFDZ05qV3czZmRWenZKVE5jZnFabm5ZczdNVmFFZWFERTNqa1FRY0N0UUlJd1hOdw?oc=5",
-      "snippet": "Kalkine Media",
-      "published": "2026-12-09T21:52:19+00:00"
+      "title": "Exclusive / TKO, Formula 1 have held takeover talks",
+      "source": "Semafor",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV1hsSWFVOTNlQktpQmM2cHNSRDJKSHlEZTFJZTAwZGRKMVotS1dkLXV6UkxfYi1SZ1Ewbk1VcFdralhCTk9zb2FKS0FTRXduczhQSks1Z05pcnZ3SnlWTTNtamlZbHlfLUp2YmZ2bE5VeU5hRk1jbDhpVkk2dDNaYmJMZnBxQ1JO?oc=5",
+      "snippet": "Semafor",
+      "published": "2026-12-10T21:47:00+00:00"
     },
     {
       "n": 2,
-      "title": "Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXRMc0VKV3BWRFRXY0hpMjNiS3lzVEhGUk9QQnE1VTRnNjE4TkthVkxFX2JIZWs5ZUZxRlc2dk1laFp5Q1d1YTNTYWpvQzZhTWNFelkySGtlQlpuTERSRm40TzZFZjRra3NfVmhHVHUzSDEzc2NhV1E0YlRta3FsVWp3WVMtX2dZaUtadXkzWE1mV2xGdUhqN1dmeTZra1prMTBsaDc1TWZKam05RlBxNnN0SklqTlZjd0QzMURB?oc=5",
-      "snippet": "Nasdaq",
-      "published": "2026-12-09T15:38:00+00:00"
+      "title": "TKO, Formula 1 have held takeover talks, Semafor reports (TKO:NYSE)",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOamtUUDh3SVYtUU83WUFIZ3hUVlZvNjllbHFWeUtVdDI3YW5PSDZFSlIyR1VmeVFOMGtlUFJ3QVU3UDVkMldSam9YWVdpbFFPajBWNWE0UmZ0Y21iSW5RSU1OQ1RqSzhKX0ducVdYdVRPNHNkbFNEWU90Y2NTREVTcUxYaVBmMUxrVDN0NnZYRUlDa0o1SG1n?oc=5",
+      "snippet": "Seeking Alpha",
+      "published": "2026-12-10T19:33:31+00:00"
     },
     {
       "n": 3,
-      "title": "Samsung Agrees to $14.5bn Modexus Acquisition in Biggest Overseas Deal by South Korean Company",
-      "source": "Tekedia",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2xTU1JralhTenhmWmJjcDdyQmd4eXdFRWNKMU1NNG5SclNwbTdzTmV5VEtnUXRYMjJ1WVJ1cE9vQmRzUk4tTW5NODlzNGtfdGtHZndvUDdKSGVRTFg3UUcwNnZTTTIxRGttT18zVGVvVkp0ZVl4cWF6UU5BY1hZbS1sUGxiWjFvNGk2LWlSNm9rdUEyRjBrbFFwMHpYMUJocTRhdUZSb3RHY2VCUi1LVGx4QnlDYmZWY2c?oc=5",
-      "snippet": "Tekedia",
-      "published": "2026-12-09T13:51:42+00:00"
+      "title": "TKO denies talks to acquire Formula 1",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1dJZzJCWnB4VzRuQVhzODQtUkxOdnc4Tkc5bGZ2OUZFV1Q5NHVhSXhyNlo4alVWbTc2akt1OFg2alRoTjBIUFpWdWk1NEt0WUdNblQ5YVMtdEhUamVwTkpvX2huaFViX3pMMTF4X0g3MzhGQl9XYzJiWDA4RFduM0J1Q0RQXzRHXzNLM05fWHYyZUVhSzNwT2gzYkxyeVNtUWZXbThnQ1gxZmh3LWc4ME1mYk1NVjA?oc=5",
+      "snippet": "Investing.com",
+      "published": "2026-12-10T19:04:40+00:00"
     },
     {
       "n": 4,
-      "title": "Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition",
-      "source": "SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRnFMV1dpSUJOVzdtNE1hbWt2MU5hVG5QOXgwZUkyZjNBTm1Id0thdjhGMXl2WEZDck9lLXB4VGNyeTBSMXByXzZFclpxc2Z6c19abGZrYmFscnlxQUZfc041Vkh4dDN6UU5FaXhpanNXMndXYlFyX3lHdldIVE15ZlV6cXFhVDJDRk9zNVVaVW1vd280V1pHT2VZMnpzal9oTXpHcGJ5ZElsdFZHR0hweTV2bGNmNl9mNWtFUkJxRkV5U0VkS01BWEljODZJT0thZUxseW9VVk5qUVduWVE?oc=5",
-      "snippet": "SiliconANGLE",
-      "published": "2026-12-09T03:13:00+00:00"
+      "title": "TKO Rejects Report of $28 Billion Formula 1 Takeover Talks",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WbC0tNEp3eUNVemtaWXVoaFpZZEF1ZVBCbGFQNEhYenVxODhKdVdLQjdVaHdpQTdheEhjWVhuNWNDa2xGVGc1M1lQeFVRdGoxUWM2UDVfeFFjWng4eVlXUGlqVDlyTmlmX28xcG9rWlR0Nm9QQmc?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-10T18:55:00+00:00"
     },
     {
       "n": 5,
-      "title": "Samsung agrees to acquire Modexus Solutions in $14.5B deal",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjBaRGc0dnVsM19NVXlWRVlSRGpwQVBsWWRFdzQ1SERMeFpnWFFERzlNbUFLeDVoUDV6WkNSUndocWh3bGppd1EtSFRNeTlrY29CNFhWQmw0ank3WU9Td2JmeWhWNkpJTFlDWEZ1a2EteGhrWmRZTXhKaU50OFN1VHZWS3BqOWltLVFYSUJXX1JtRHBMdzdQNXVyVjlrTnlp?oc=5",
-      "snippet": "The Business Journals",
-      "published": "2026-12-09T00:59:00+00:00"
+      "title": "Formula 1 Rumor: TKO reportedly held early F1 takeover talks, but denies it",
+      "source": "AutoRacing1.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRHVKV1V3TTQ2MzZ3WnBlM09URlI0NnJhQ2VMaTNrb2dONVhNdkc1VGVNX0hpbHE1QV9oYUxXSG50UVJsNDR3SUh2ckNZaHRuMVBPWkhLTlM1UVc0ZWhNSzF0bzVJelVJVVNsRmxQV09VWjh4TlZpOGNWbUtOTC10bmZJa2doVE9tWW5ZRWdmcDFYWlBEN2hvS1NWLU1IQ1VHdmZNZHJsQWU1bU8wZXU5MHlR?oc=5",
+      "snippet": "AutoRacing1.com",
+      "published": "2026-12-10T21:35:33+00:00"
     },
     {
       "n": 6,
-      "title": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
-      "source": "Belleville News-Democrat",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93dTRQUTFQYm1IZml1OVB1ZmdLS1J5UVR6VTFveXVrVmgxenUySGp5LTZOVi1MdEpNUE1fY3R4YUt2THVGZEh1cngtX3pKUnpwMnppNXVSRkRURmR2ZGtJRmhPcXROUQ?oc=5",
-      "snippet": "Belleville News-Democrat",
-      "published": "2026-12-08T23:58:06+00:00"
+      "title": "Vanda rejects Bausch Health's $7 per-share takeover offer",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOExrdjZyZWZtX3piYk9qcFZZQzBwTTJkQkVpaUxrX2NRdGRiQ1EtWTc3Y0ZjNEkyQnQ1bTdueXBOSUdWS2tVTmd0TEU4a0J1Y3NxU3JzeGxzSFZPMUJyMVlnVlhBS1RLWnNTZ0FhWlB0R2htN2pLZ2lNU1BVN29aZVZKLUczODkzSzFiVTBqNHFxaExHMjB1ZHRZd08wSVRhVTUxdC0yQ05QSUE?oc=5",
+      "snippet": "grafa.com",
+      "published": "2026-12-10T21:31:00+00:00"
     },
     {
       "n": 7,
+      "title": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health",
+      "source": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUpzcnVOZlFFaU53R1NwU3RCN2p1VmtBems4OTRDZ0ZPWkkwNWhsWnowSVNvd3RkTjRkYUlua20xQkh2LUt1c19KbXVHdTBxZHRvWTUzdnp4WHNLTUZQaWc5MFFndVRKRXRfMVdRXzBwWE0yZDRrQThHNnV2NUFwbC1DZFBsdVRLeVIwTHRzNUVsVzZTSmp6VnN2WVdVQ08yOThRaEc5ZGExS3FHWjVLNTJycDRNbklQU1F6dnFNbGwtRk9NZGo4eVhBTW40azhZbUxhaQ?oc=5",
+      "snippet": "citybiz",
+      "published": "2026-12-10T17:18:35+00:00"
+    },
+    {
+      "n": 8,
+      "title": "Vanda Pharmaceuticals jumps after hostile bid from Bausch Health (update)",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVKM3pqTTc3aXhpWmgwN1B5NE1remdDYjdHdW9YekhFTlB2U1dPUXFDVzl2d0g0dVBkZnk1TzdiaWlhNFpUamdXYnZCaDEzZjFmVVpfYjhVazZ2RkltcV9KM0w1cVhGaVZmQWdsM2lid0hKcktkdlhPUjR0azNtZTZ0YnBVTmdQLWJqd3pCbHJtZ1oyN240c0pFc0owUWY0LUdlZV80ZlE2cmpnbUxnU0RYN1ZhSEU2dTZYZ2NxeG1zUkc2T0hTVDF1R3dYN1k?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-10T16:26:04+00:00"
+    },
+    {
+      "n": 9,
+      "title": "UPDATE: Vanda turns nose as Bausch Health launches $455M takeover bid",
+      "source": "Fierce Pharma",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFFZkZDeUhaa2ZKeHBtUUNSeEJaVDAyVDFwNjlMc0ctWHowLTFaYXVXS0VWOXkxTUZkQlR3ekZFeUl5Ml9wWDl0RElxRVFTZWYteHhfdEF2bEQzOGFEQUhzN0E5X1k1MnUybGpxZC0tU2JDMkYxUG9SNDVuSVVVcmFCTVBVc3FiMXBLaHRXbHBvYWFZZzM2UjAzTFljTkdjQ3NRWjdLZndDYVYzSVR5SA?oc=5",
+      "snippet": "Fierce Pharma",
+      "published": "2026-12-10T16:16:41+00:00"
+    },
+    {
+      "n": 10,
+      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
+      "snippet": "WSJ",
+      "published": "2026-12-10T16:43:00+00:00"
+    },
+    {
+      "n": 11,
+      "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-10T17:36:48+00:00"
+    },
+    {
+      "n": 12,
+      "title": "Bristol Myers Squibb to acquire Halia for $1.8 billion",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmZOQ2YyODBuNnY3ZThSU1c5Rk1FRXF5VEYzSVVSSG16TS1Pc2RhaEdTWUh2Q1hYam5PbUNNdXFGSnp1ZW9xRFZIeVh0Z09JS2hPbm1vVlB4UzBQMDRBWFo0Ql9TUi0zMENlSnJqdTFJQ2hhTzhYUzZUWU1pcGtzRmY5QUpTRHY0M2xYY19kSG94clFTZlJKdk92YmtQTmJvSVE?oc=5",
+      "snippet": "grafa.com",
+      "published": "2026-12-10T16:28:00+00:00"
+    },
+    {
+      "n": 13,
+      "title": "Bristol Myers agrees $1.8bn Halia acquisition",
+      "source": "CASRAI",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdF9fdFluR3Y1bk01TTJEb21vbk5yVEZ4em1qNTB0MzFHNjNMRXE2dWJ3aGk2Q1RDcjFOODJVWjBpWlpDektUREIwMnFXS0FYQVJtMDN5ck1DWEEwc25pWTBudmpaUy1WWkRhSGFybk9RNnRpVDkzQkRlcEoybVIwY1dkX1o?oc=5",
+      "snippet": "CASRAI",
+      "published": "2026-12-10T14:08:48+00:00"
+    },
+    {
+      "n": 14,
+      "title": "Bristol Myers Squibb to Acquire Halia Therapeutics",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdHFwVVE3d3N1MVlfQ3ZteUdxcm5XVGQ4RS12bVZJakxfS291b1o4X0gtbGJnemU3U0dmdVZuQVZ5NFREdWMxZU5zcnJrTmNlZnEtSWtQc2pzbWRuQ0M3SFE0SU15V24tRHhTTVdXMkxERDFfV2dnUW1KdGsyLTFLRXBhbVN0NDFIRFN3VUJyQkpEMmZxQl9wRA?oc=5",
+      "snippet": "Quantisnow",
+      "published": "2026-12-10T11:40:02+00:00"
+    },
+    {
+      "n": 15,
+      "title": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHdPZWN1NU52ejdaUEhlYW00RGZyNFFmNklkYjFZOXJGWjI0clZXdVg2Mm9UVzdTV2RZNTZqblllbXN4NFZYdlpLR1JvaGs4Z3hBQ0NCbGs3dnplQlhpemg3eEFnQnd4NFR2RTFxT2dlVlhvRzdQNWhSbGFZTXNfbWJ1T2VQd0J0Z2s0TUwwYlItS2VRRjNMSEgzQUx5dUk5cXdYODBQTlVZc2pQZ21SdFpDdw?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-10T11:22:26+00:00"
+    },
+    {
+      "n": 16,
+      "title": "Samsung Electronics has proposed acquiring Modexus Solutions for $14.5 billion in cash.",
+      "source": "Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmMtdXJIdW05b0p4N3gxdjJCZmh1Uk1GRnFqcTZYaWxmNDN6UHhpc09ERlpmUFFVUlRKQVFNS0dvRWJIV3Z5LTVheW9oTUhnR0VlakoyZDc1OVltazJpeExiSE9sOEQ4NVRkZW9FVFNEbXFoV1NFNVFYZ012VzR6T3Nrb0lmb0VhS1FKMDc1QmhLak9LV0hZQjYyVkd2dEdieFRYc09uQmxNTDRGYTNySUZSMA?oc=5",
+      "snippet": "Vietnam.vn",
+      "published": "2026-12-10T16:15:10+00:00"
+    },
+    {
+      "n": 17,
+      "title": "Samsung to buy US-based Modexus for $14.5 billion: 5 things to know about the acquisition that is biggest",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNakVxRjQ0ajFzN25QSXdydl9yaEV1bExmdGFxbmh5SG5BaThZS3Y0TDQ1ZFZmN0FnVVh5dC1tVUxaTktFVkFQVm5SQ0prU2U2bFkxUEhfRlMyTzBVYnljb0ZoUVlmSHhTTDJYZ1JKdWpNOEdnclJXOVBORDUxMU5iSDJzTl9SQTlxSERMeDFWNWlRa2xJQkFHdUhfdTFacXFyTEQ4MU41bkZuanhBTFhUQXpiVEF1LTlYWHZkU2dLSXF3V3hJSFEyZ00wbnN2MF90djVSNG05SmlRTXFuZURmUXRzdjNzVGlFbFVRckMwaXY3WDgxVUlxQXNHZG9xRzdfUXRsaE5HQXNnVFlmU1poVUJYS1FVVFZKMG1BaXVwYmVwaXctZnN2SWUwcEFER05NSU04NTJPYWgzVnJQUlHSAcMCQVVfeXFMUDlNbDZtOHFCbVVXOE5vX2JoREJiVENfa1FfRVhheXpxZUx3d3JZVi1fb3l6OWtBdWFQZGVWdlNFS0ozaHVwTU5rLVc3cUwxTG9CTWFURGRmekdXOURoX1BvbmcwNkZkY0dXRWNaakxxbk9UXzh2NXZUa01NUnUtTDc1QWR4SlJsMkdBbmkwVTRidW9kN2dneGFxTE5hQ0R4ZHdlcExUdExHVXIxTW04elBNVjI4N3NLWkEyeXFqRmRQLWFPZHBPZUtDZlhVbS1QLUYxbFU3NlQ4TTBhRkNNWldIN1h6NERmRlNGVFRVM0E1UVNoaDNzTktrR2JiV2R5cWJyd3NMY3BJQV9jd0gtTmEzd0doT04tbkFKUVZHYkE3MWhvX1YyNlFhMklSQ2dWOFZHNEItWkhXNUlaMXdEaVpSX1E?oc=5",
+      "snippet": "The Times of India",
+      "published": "2026-12-10T08:27:00+00:00"
+    },
+    {
+      "n": 18,
+      "title": "Samsung agrees to acquire Modexus for $14.5 billion in cooling push",
+      "source": "ET Datacenters",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQSFNYV1lWY3lFM3BPZHJHeV9QOWlVV1F0MVpSQTZNZmhIUm9Lck1LQ0dLSFQwR1d3WVZMb01Bb2l4eUVsSDFhV2xIc05VS3AxZFAzY3ZjY05TNEwyVFpfOFFqc0hfc1c1cVNFSXVxZnZiZUJjNEpYRWVvWXYxS2NpSlZFTHBfNnk2TGsxSXFCLVI1VGRKLURNQVFKNFM5ZDVLUG5uZlBPaDZXS0ZNeHRzV19jVTIzQU44QTJiLTgwcFJxZXRwa1NNREdwVXBhMjJuUXI5XzRvckExV0JnUFVBRFlhUmRuX3JGb1VXSGZGLXJsMXN3TlFnZHdSeExQMjBRU3JXd1BMYjJUaW5WUXBVWWt6Q2RsNC0tR0poX2haWHNUU0M1c2oyWW9tNnZ5UdIB9wFBVV95cUxQeHRaY0dpOG5WQmZLS054NHZ6UmNWT3pDWDdRbW00WkZHZXA2VFh5MlZyTkg1X0t3bVJKTklzVE1DRG1MdkFQeUJuNmNDYUFhbUh2QWI1SFBwUHk5RXZ2TGFfNTFBd0dmOFhSV3RfVG40dXFQRDVmUjNVQWdUVHFpUVJlQ181bjBJdWlNd0s1dVpHemV0Y0xkeWY0RHFMdjFPeXpKTzhNbkZkZlk3SEJwbUZtWWIxNm9qN0haUDc1X0RsMmM5U0pWLXE5NmlPWWZEWmF2QUtUMC1JRzl3V015Z2p6NU9GaHlHX1QzRHBOZ0laQ0tLYnNZ?oc=5",
+      "snippet": "ET Datacenters",
+      "published": "2026-12-10T02:50:34+00:00"
+    },
+    {
+      "n": 19,
+      "title": "Samsung's Modexus Deal Hinges on U.S. Security Review, With $525 Million Breakup Fee",
+      "source": "Seoul Economic Daily",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVphVWNPMFQ2ckFiT3d5SDFmQS1vM3c5Y2RtTjRVbHpGWktLVzJxV2trZHNWWEhZYXBGbWZYc1VKekRmTktlcGp5TndEYkwtSzN0MXlGNEdfWnhSVWd1b2dPRGtxeVM3YVFPN0w5WmtwVVkyR2VTbkJHMHhsS21yWnAyN1c1WkJyTllkMUlaR1I3cVZZdXE2V2V3VndKdVlRc0pZbw?oc=5",
+      "snippet": "Seoul Economic Daily",
+      "published": "2026-12-09T23:40:23+00:00"
+    },
+    {
+      "n": 20,
       "title": "Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion",
       "source": "BizTimes - Milwaukee Business News",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR0d3ME1PVjlRY29JdTFGOG5vSV95cVJQZUtMd0tzZXpaQThLQlpCbExQZm94TVFnQ1B2bDhza3JvVXh6QVN3a2tCc09xVGdlZkxNOVk2eEhKTF9TVTJIeU4wajh3WjhhRTc1WmE4T1N0SndqTGhEaUpPWDdYcG9QS3NGamExM18tck1pZUVDZEpYU0lRdHpySQ?oc=5",
@@ -363,15 +495,87 @@
       "published": "2026-12-08T23:51:35+00:00"
     },
     {
-      "n": 8,
-      "title": "Samsung Electronics Announces Modexus Acquisition Agreement",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdHdiVzlNeXY4aE05a2hTWE1ZVmhXMHFycmRDdndjamMwdzgzSkJZcEkxbE8yU3l4Um9qd09UZ0R1ZjVTVXltRmlEV0dleC1KX05NMkVwS3BYNXZwTDNmazRHLUZiZ080RlFQdWNSd1dOYUxqT1A1d29HVVRlZVozNzlack0tUUFyUHVkcGdUTk9DSVFUNHN0VFF1TDFzWmViWmJNN1Bta1NRdC1rTHl2Xw?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-08T23:12:53+00:00"
+      "n": 21,
+      "title": "Samsung Plans $15 Billion Acquisition of Modexus; Target Soars Over 60% After Hours",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tbWJRaEdRRjgtR1M0cDVqbF9WX3Rja1B4c04tWi1hQndGYTRSRklvVTBjZTlhWllVdVdLbDZXdDcyRUY4WThmUkdhRWlQdG1pN3FzaWhacDBLR2k2QTRyUEQwcExpb2pydWIwTDZ6eXRpblQ0blE?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-05T13:25:00+00:00"
     },
     {
-      "n": 9,
+      "n": 22,
+      "title": "Samsung agrees to acquire Modexus Solutions in $14.5B deal",
+      "source": "The Business Journals",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTjBaRGc0dnVsM19NVXlWRVlSRGpwQVBsWWRFdzQ1SERMeFpnWFFERzlNbUFLeDVoUDV6WkNSUndocWh3bGppd1EtSFRNeTlrY29CNFhWQmw0ank3WU9Td2JmeWhWNkpJTFlDWEZ1a2EteGhrWmRZTXhKaU50OFN1VHZWS3BqOWltLVFYSUJXX1JtRHBMdzdQNXVyVjlrTnlp?oc=5",
+      "snippet": "The Business Journals",
+      "published": "2026-12-09T00:59:00+00:00"
+    },
+    {
+      "n": 23,
+      "title": "Samsung Nears $15 Billion Acquisition Of Modexus; Stock Soars 38%",
+      "source": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbG90NlNfeUFfaTM2ZVkzMDJrQzY5NUhVamJDa3NNWkdSQXdlREpxbnFrVnFtOUZPRC1SRWdaa1Vqa3h1R0R4UDF2YlJNM0pUOXkyR01Xc1FXUko0ZVNYaHZJS2pYMGdmWEZCdDgyR3ZjeFNvbl9WR284R2VibEE4SFBQWnJUUG1FODBj?oc=5",
+      "snippet": "Investor's Business Daily",
+      "published": "2026-12-07T21:04:00+00:00"
+    },
+    {
+      "n": 24,
+      "title": "Samsung Agrees to $14.5bn Modexus Acquisition in Biggest Overseas Deal by South Korean Company",
+      "source": "Tekedia",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2xTU1JralhTenhmWmJjcDdyQmd4eXdFRWNKMU1NNG5SclNwbTdzTmV5VEtnUXRYMjJ1WVJ1cE9vQmRzUk4tTW5NODlzNGtfdGtHZndvUDdKSGVRTFg3UUcwNnZTTTIxRGttT18zVGVvVkp0ZVl4cWF6UU5BY1hZbS1sUGxiWjFvNGk2LWlSNm9rdUEyRjBrbFFwMHpYMUJocTRhdUZSb3RHY2VCUi1LVGx4QnlDYmZWY2c?oc=5",
+      "snippet": "Tekedia",
+      "published": "2026-12-09T13:51:42+00:00"
+    },
+    {
+      "n": 25,
+      "title": "Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition",
+      "source": "Belleville News-Democrat",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93dTRQUTFQYm1IZml1OVB1ZmdLS1J5UVR6VTFveXVrVmgxenUySGp5LTZOVi1MdEpNUE1fY3R4YUt2THVGZEh1cngtX3pKUnpwMnppNXVSRkRURmR2ZGtJRmhPcXROUQ?oc=5",
+      "snippet": "Belleville News-Democrat",
+      "published": "2026-12-08T23:58:06+00:00"
+    },
+    {
+      "n": 26,
+      "title": "Burtech Acquisition II Announces $1.555 Billion Merger Agreement with Lia Invest",
+      "source": "Kalkine Media",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDhlSFdKbFpwYkNPVHZaSGNiQ2s5TVk5N19rT19Bb3JYdVRqUTNxNk9rLTNabG5wUVRDVjNzRC0wWmIyWFpaRXBLNkxpUGd1UUJJeVRzekpWSGZkYXpCREZLX3JXQUhnNXNTa1JmOHI1a3h0X2JfWXZzVjVlYzktQUkzWFBiRnhKNldJZXBqbjVNYzlNZ3RsUjQ0VkE1V2J4eHJ6T2ZyMHVrdGNhVHI0cmYzenRFMXJfOVRldkxyb2Y1b0k?oc=5",
+      "snippet": "Kalkine Media",
+      "published": "2026-12-11T01:57:14+00:00"
+    },
+    {
+      "n": 27,
+      "title": "Burtech Acquisition Agrees to Buy Lia Invest for $1.56 Billion in Stock",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnRRZUtfZS1KT0FEbTZ6U19ZeHRUbi1MMUU3QTlqWERwSi1nZHFEQ0tkTXR5MG9rcUsxeEFoYzc3N0VaYnlPVldaZ3d3MmxGUC04SElfRlhSckgweUJWbGNicFVNNUNlMnhWbWVVRzdMekwtVWctM0p6Tmd5MXhjMm9Gc2pLRlFGcjBjWmk5dDFiWTJiVk16c1VKalEwV2YycGtydV9WZkhwRUpYeTRjNE5OUGxIUEsxM2N3NDFpNndLUzdOLTRYbWN3cUM?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-10T22:03:01+00:00"
+    },
+    {
+      "n": 28,
+      "title": "Burtech Acquisition Corp II and Lia Invest Announce Definitive Merger Agreement to Form Power Upp Inc.",
+      "source": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTGxhSHpOR1ZYSklmSlFvUDY4T3JEeXhuYlE5TzJOdERKRzA0alVVcWQ1TDlGZFNZYXBRcTdzR3BYSUFZZVVOVXc5ajRvVGRXTTJPaUxGTEZrZUVNMjhnalppNEpjV1JicmsyRGx5eXJzRnN5Z3MwWVBsRHhYUG1TYU9aODlCYTZ6TlRUQlIxa3pjbEd5TjB0QVZ1R0t6TFJiUHRfVVNUUTY3S0ZuU25FdnQwazkwaEtfU0JwWDBxbFh0NUFyMWNndEsycGcxOVZs?oc=5",
+      "snippet": "Quiver Quantitative",
+      "published": "2026-12-10T22:00:00+00:00"
+    },
+    {
+      "n": 29,
+      "title": "Burtech Acquisition Corp. Ii (Nasdaq Brkh) And Lia Invest, Llc (To Be Renamed Power Upp Holdings, Llc) Announce A Definitive Merger Agreement To Create Power Upp Inc.",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNdlJCTGs2LWp5MWZfZUVQcTYzcWNfUEphSHRrSmt0X1h6bXE4MjRCcGhLMENYVENkd1NRRkJTcy1RYW9aRGJTOHEtRDg2SG8xQnVLYk8wSDF1aXRVZUxqSGxVQjBaU2c3YWdZZ1VTNTR0dHVFWHVTR1pndFZsaU5sRlh0UGJEcGFqTzJDMG1DS1JCUW9Sdmp1NWZFMVJ3ZlFoTjQ4emV4YWp2cGFGblZzaGljSTVIYTY0YXBRbXBwQXZ3T0MwSEE0NkpnbkMyNHd5REVaaFkwQXdqQk9TN2VkRlo5eU5FcFpEMi0zRlBHcnZBb0U4YjhPSDhLaXdhUnN4OG9xdk5SQUItRU5DMW93U1Y3dll1NEVSNzJNdUdPd0Z1NE5aSFRQRHpkeHFpc09iUy0xSG9JSkhiTGpUVno1OTZLWS1FaVBBQXJmVw?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-10T12:16:28+00:00"
+    },
+    {
+      "n": 30,
+      "title": "With FY26 Revenue Projected at ~$1.9 Billion Below its 2013 Peak, Utah's Nu Skin Agrees to a $320 Million \"Take Private\" Buyout Led by Sandlot Partners, Nu Skin Founder Blake Roney, and Others",
+      "source": "Utah Money Watch",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPc19OVDJCUms0SnRQRjk2LUtLaVNmWllXX0d3c09nek5MbVhwdzl1X2ZzOXZXeGZzWF9GVG5wMTNQejFDNnI2VDV4NnRfaDZubGFBdFZ6bzdQOWtfLWhWRGxFaEQyRFBfemtoV1lZQjJTeVlUZUtUMDlYeVdMd0k0anNtWWZqMGdMRUx1U1JGN3p5dXpnZjZlT2Uzc01TdzJ2YllvVGh2aHExOVE2eE05TGFzTmxfaG9lQUVKN09ReWUzZTUwMWk0dEJMdEdYM29FN2FsdWl4UjFzd1NHNFZ3Vk05UWpBc0I2ekhlTE9JVDd3ckFheXFWM0hjSThXaEtOX0UyVF9FXzNzcGNQcHdDdnZ0MDJNdDl6cDB3cTBfMDhCcmhoaVQwWW1XX1VHRlNjcEZiZXg4OFJqeHM?oc=5",
+      "snippet": "Utah Money Watch",
+      "published": "2026-12-10T17:10:22+00:00"
+    },
+    {
+      "n": 31,
       "title": "Nu Skin to go private in $320M deal led by Sandlot Partners",
       "source": "Utah Business",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM2pfWFVLYmJqVWFnUFNsU0NTemlBZTdpZnpUTFVXdkl1UUpQbTNjZjlBZ2pReUNZMlpsMFB6MXBUV2JCNTgweFBGaklnUkhlenZkTVlCZjVDQUtVWFlrMTFjVEpnbndOV0poSFlrTjcyUnRUTHgyT0hLN3Fmdm03QjN2ckdqcTBQVFFjNVktM2Y0SENUWGwza0dpdE5hc0xDcWJySEZYRmo4c0lS?oc=5",
@@ -379,15 +583,7 @@
       "published": "2026-12-09T23:45:03+00:00"
     },
     {
-      "n": 10,
-      "title": "Nu Skin to go private in $320M buyout led by Sandlot Partners",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnRfMHotVklTZEIyQTNScUlrcWZfc3VBclBGd1NGT3UxSTJ2bURrV2lvZWVwaENKeUdwQVdzMkVkT3hPR1pOOEJjdnJCX3dpYzJScnZrS2VxM3VrSkZyWkV4Vmp5SE1zRTBQQVJvckVYWkt3VGtKY3RBX3AtM0F0WFQ4R0d4V3JiOWtFREdHU25NQVFSYUt0Vjl3?oc=5",
-      "snippet": "Dealroom",
-      "published": "2026-12-09T18:20:16+00:00"
-    },
-    {
-      "n": 11,
+      "n": 32,
       "title": "Nu Skin Agrees to Go Private in $320 Million Deal Led by Sandlot Partners",
       "source": "Direct Selling News",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm81Z1JoVWh6RDhaZmRDZEFQaFJoNUxLVXR0ZWF5YWlVbHhmcDlvMnJrSmtpVWRUTnUwZGNpTGpsYVQ2QXU3eFdDWDdEV1JlSV9JT3lMam5oNUhWdDhKaG1ybFdQMHRaTVFGZkcycG1HZ2ZuaTZQMWhKczRrdE84TWpremlhVDF2RXRZb05PNFlpbG9JSHBYT2RB?oc=5",
@@ -395,180 +591,108 @@
       "published": "2026-12-09T16:56:31+00:00"
     },
     {
-      "n": 12,
-      "title": "Zeta Global Completes Tealium Acquisition in Deal Worth Up to $725 Million",
-      "source": "CEOWORLD magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ1Q0di0wZVhDdXBNZlR6TVQzRkU2ak05b2FEVmVUVERTYnE4RkRRRnUtQWtRczBiV1J4dDBpNDZtZHhycHNOa3dmWEM1THpudzFraG5CbWZwdEtaREZldmN2b2ZpeEc1bkF0dE9zd0tQdzhXMXVTU1cyTE5LNHFtQ3ZzZWlWZVFySHpUTjItWXFCTFBrS3hycTlET25aeE50aFZMbl9ucU4tQQ?oc=5",
-      "snippet": "CEOWORLD magazine",
-      "published": "2026-12-09T11:09:43+00:00"
-    },
-    {
-      "n": 13,
-      "title": "Zeta Global acquires Tealium for $175m cash and 10.2 million new shares",
-      "source": "PPC Land",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRTBpTVZ1aC1GRUJ4TmRFNXZxc3pCWnNFTVdxMklPX3ZhYjMyRUI3X2dXS2FxSE8tVHJGQXhzOGhmOWI4MmYxd3A0Z2dKOEU3dUh4em9GeG1iNU5vclROZHhiN3VCLXE3bG9Cc2oxaEZtNmNBaUJGMW5mOTJLRkZ0RGlVdm10RVB4b01oeGJtMFdhQQ?oc=5",
-      "snippet": "PPC Land",
-      "published": "2026-12-09T08:02:15+00:00"
-    },
-    {
-      "n": 14,
-      "title": "Zeta Global Holdings Corp. Completes Acquisition of Tealium Inc.",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN3BXSnRscklWaDRwYXlEMnZELVI1MlpsNGZKSGxzN3plVXdPX0RCZ3JyWmltSWhMQ1VSQ3R2U0lSMkd6dURGZ0dSVlpfWGFBT3NGT3gyLXBwSk8zcjZzMUpodXJYTWdhUWFVUzRGV2IzVXFVeDNQUWxydzA3eDVXWHpEWDJiR0pmalNRMHVPR29CQ01iVGc?oc=5",
-      "snippet": "Nasdaq",
-      "published": "2026-12-08T23:30:00+00:00"
-    },
-    {
-      "n": 15,
-      "title": "Simple Tech to acquire Hype in eight-figure deal under $200 million acquisition plan",
-      "source": "CryptoRank",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hNUJ5bVdBZllSelozV0dLY2ZOTTFvWFFuYlFQSW1zUG5mNzdSM3hoM25SWk1GZEpnR0gyQVhjSXJSaTNPZnBUc2t0Z1JsRllCdkYyMTVDWktPS1phamI2Rmh0eVhKN05BWE5pYzdubHRUZ1U?oc=5",
-      "snippet": "CryptoRank",
-      "published": "2026-12-09T08:01:12+00:00"
-    },
-    {
-      "n": 16,
-      "title": "Simple Tech Advances $200 Million Acquisition Plan With Eight-Figure Deal for Hype",
-      "source": "Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOby1ocUllakZNZVpWODEyTlNiS3RFa292ckc4T2plVUFPZkxheXJFcEVGenpjM3BxWFZJZVcwQ0R4ZUxnbkkyZUQ5bXh5aDZmMEh3TnNNYUJTaC1Wbnh5T1dfVm16QzI5WlRXNEIwWjg2NDVIX0xoR0RiT1ZoaHNMTlBJbWt2c0IwTHZDZUdNWmNJQzVCMDFVb1dDeGYzSExiRWs4?oc=5",
-      "snippet": "Fortune",
-      "published": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "n": 17,
-      "title": "Fadel increased acquisition offer values company at about £10.7 million",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjczQ1JyVndKQmFoakl6WnlpZDZQQXJQOHlkNEEyTWtlM3hCVHVfS2lLZ1U1WHQ4aXpYWU94VzlMSGFVMmlhWnI4TlpiYkFuQkI5MDEtVlF1SUZpdXRHS2RMR1luUEp4M2x1b0J1cHFwS0UwY1RoTmJNaFRSS0tjMWdaUVBNWkJJU0NubWNn?oc=5",
-      "snippet": "Traders Union",
-      "published": "2026-12-10T00:25:34+00:00"
-    },
-    {
-      "n": 18,
-      "title": "AkzoNobel, Axalta merger faces UK antitrust test in refinish coatings market",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdmN2OUJYT2RsaVhqZ3hoZVVBWjgxcXBCak9ydkJkOXJaZ2lJS0gxbmExTExOZ0hncXBvdUV5Wmo5dk5PM0txMzBLNHp0WHVmSHBFQ0VUU295eFY0dElxNloxWDV5dXhkTk5Rb3dZcWZMMU95OEtDQks3czZsNWcyS1FaNHBnaU1uOG4yNWROTFBUS2tkZXc?oc=5",
-      "snippet": "Traders Union",
-      "published": "2026-11-11T08:54:25+00:00"
-    },
-    {
-      "n": 19,
-      "title": "Townsquare Media Board Rejects David Hoffmann's $2.03-Per-Share Takeover Bid",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVDlYTkhFWmhXaWNGeGNsUVktSkJDdDA2NndHb1lPelVuVkxTSXBXXzdzX2Fka1ZRemJpNmk4bHhkTGt6QWhjODF6MUE5R3h5X2ltMWZNN2d4cGh5U2lRNUl4VUU0ZUJMekpUbWZFVnF6U0tONTJJWkV0aGNOUmM4WmtMdXhteTRwc09NX25aLVo4UQ?oc=5",
-      "snippet": "Wisevoter",
-      "published": "2026-12-10T00:12:00+00:00"
-    },
-    {
-      "n": 20,
-      "title": "Townsquare Media rejects Hoffmann family’s $37 million takeover bid",
-      "source": "Crain's Chicago Business",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLW9EOHJJZ1c1MWxFS2syeG0wOTJaZ1RXNE9IMzF4UENicW9HMnM3TVdsaWc4Y3BiNEFBRWNhZjVuaEZMQXc3bVBjeWpjbXZMOGJVY0FfbVZ0QTFvUXFjZVkxalA5U1FiYWRUS2t2U1N2ZHJvcTdMU0ZaQ1Vub3RHVnRHUUZpdmZnLS1LUmxyYjM2WmttbDB0ejMyRGtWZE1vc0g0RFRPYw?oc=5",
-      "snippet": "Crain's Chicago Business",
-      "published": "2026-11-24T18:24:12+00:00"
-    },
-    {
-      "n": 21,
-      "title": "Townsquare Media board rejects $2.03-per-share takeover bid",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdFNIdEJndy0wQXdmRG5tX2VzWlJiTzdRSlVha3R0Q1NDLTBpZUlUYzF3MkhiMUtZZGlsTHg4ejZJRkZfTkQ0N3U5a19Na1MyUmxGLUVsSk90bnpNeGhGVjhVNHJLdm5uUkUxYVEtZEMxSDBmbC1NQ2l0elg3WUM1NGpzYUVFRTdPdnZtT0RCcGJ6TE5XRXF6OEUyRHVQeUlPUXJFV3N5c3hMR3JSUUFoc0JmdUJNMHZyZzRaYw?oc=5",
-      "snippet": "StreetInsider",
-      "published": "2026-11-23T21:31:59+00:00"
-    },
-    {
-      "n": 22,
-      "title": "Townsquare Media rejects Mackinac Island ferries owner’s $37M takeover bid",
-      "source": "Crain's Grand Rapids Business",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY042aUhjaXA3RjQzYXRpRF85Tm0zVkNxRk55cWgyMFVxV0F0LXVEUk8ybU9qY2RGaldiUlVNdERwZXVOdWdfZXJZeXM5VGxEX2hucWZnaGE0cE1WLXFwTHFWbU5fUFJpZmhJNFo4RXRIejZlamU3V3k1ZWd6MlNPeUNDWnhmSHVTM19YSUxBdmcxR3ZfU3NKTEJnR1FWcWRBVVZqcERyc3RWdw?oc=5",
-      "snippet": "Crain's Grand Rapids Business",
-      "published": "2026-11-24T20:31:00+00:00"
-    },
-    {
-      "n": 23,
-      "title": "Saverys offers €12.50 per share in latest bid to take Exmar private",
-      "source": "Riviera Maritime Media",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORE8yY0V1Nzl3eDFBT2t2cTF6aG5BTnFMYVk2cG5Eb3FCd3hDYzJVVVJYYUg5a2M2UGpqZGs3Y3FVdEtrRy1aUHg2MThFRnBybXlCcTJTanl5OEt2X3FvdlRFNG9GYXZOaTdwejBlSVpKZ3pycGp2T21yZjZ1ZUs2Um5qQjNoYUtnM2k0cGxUaUhDdUFJR2wyT0ozM21fMUJxVERGU1hZYnFTcFJKdzlhV3NLczA?oc=5",
-      "snippet": "Riviera Maritime Media",
-      "published": "2026-12-10T00:00:00+00:00"
-    },
-    {
-      "n": 24,
-      "title": "Vitol Nears 50% Stake in SK Incheon Petrochem",
-      "source": "Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUVVdFpQbFNqeF9qZ0dfWDdVbl9BVWh6M2Q0MkVadlY2bVo2OUFZVGxyQ1hkcmc5NXBpN2VfaVlHSmZWbkxPUEs1X3Q3Z2xQVjdZZEVIMzZheFFVRGdneUNueTNyNHhQT20tQTNjLWRoWFZONWZJbmhNbGRZcXU0NWQ4elRYdTFoMXc?oc=5",
-      "snippet": "Briefs Finance",
-      "published": "2026-12-09T22:45:00+00:00"
-    },
-    {
-      "n": 25,
-      "title": "Vitol in Talks With SK Innovation Over Buying Oil Refinery Stake",
-      "source": "Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX1N0MUFSR2k4dDNJbDFQNG1ndTI5elFlVGM2WVlINE1JSWJFeEVSRE5sZC1KTGx2NXp0cGdiYVBrYlN0eThXTWhoQV9QcklacDNyR0FCSks1OC10Y24ydHVwazJWcWVYMHU1VTlOblJMNGVqYXZsNnFxWGlJNXp5N3dfOE5RTExqbE1QbHc1QVVQZGZYSFhEMUhrMW5IS3gwcGRCNEZNb1oyZ2phbmdNbHdCYzc0dw?oc=5",
-      "snippet": "Bloomberg",
-      "published": "2026-12-09T12:28:26+00:00"
-    },
-    {
-      "n": 26,
-      "title": "UMB Financial (UMBF): UMB to acquire El Dorado Savings Bank in cash and stock deal",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaUFnMFlyVmNjM1BoTW5qbm5kWXhOYlQtSU9wLUs5eDdFZnlxX2FqbnhzNmFPYUZhelVFUWJQaVN3RDNrYjFpdFdLM3R6TzItQ013S3B2Y0NEWTBmbjNvRnRuZGtYRnJaUXBzRXkwSDl1ZDBFdzNvQ3lCM0xjRVd0TTZhSnZTY0JuamJiQzVhdGFpSVY4UFhR?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-09T22:29:46+00:00"
-    },
-    {
-      "n": 27,
-      "title": "FBI Director Kash Patel made recent surprise trip to Russia: report",
-      "source": "New York Post",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQXBWMDB3bE1IQ2IyRC1pZjJ5RFZTN3luaXk5Mk80MkE5RjZrVjBQbk1nbzFHQVJDaUVqWEgzOWE2UG5XcW9CS25pNU95enkyRWdoVHFUcklmWjdHRjdlVFFfeXY4aW1ydDYtcUlDMFJTdXBXSWZLUE5MVVBqaVlHOWY3NzBCZHBtNUpfejdKOUtIbkpWcnBqM2hHdFpVOE0?oc=5",
-      "snippet": "New York Post",
-      "published": "2026-12-09T21:57:00+00:00"
-    },
-    {
-      "n": 28,
-      "title": "FBI Director Kash Patel made unannounced visit to Russia, insiders say",
-      "source": "South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1hxa1E1MUxzUWRCWnRidHFnNmNiLTRZR0xXNHhmbUhhcEdOOEo1ZC1mVHJDX2pZY3ZQcTl1QXJtOGJ3ZFBjcm9zcGFqaVRTX3hnUDMtVHJoNDJrUUhsMVpyQk4ybzNJNG1rWTRGOUNqQ1hWbzNjWnhxei1vcUpyRlZwUFc2MHlweWtXNF9QUG9PVjFSNWlxTkdwVkhfWWVoUWdUMW1KNHMta0hIWnFPbEVIa2o4Nms2RWZGMHEyWHRqVkJoNmg3NklyRWw0VjIx0gHQAUFVX3lxTE95eXZnN3kzM1A1dmwzLUR2QWZhLWxpeHRzVlJsU2swb08zRkRNM2JlVzZud3RtemFaT01WaThJd1dNRXhZZW8wQ291X2ZtTjVOQ2NGaWF0cm1wYkIyS0FXcUllZ3JYYzBVRS1GVUlIRVZYWVU0eUZ0emtPSkM3ZW1ZUHZuQ2kweVNQWF85NGdNckpwYjBuMmt0VzU0cWJnMGFXZkxmdXJXdnFJSUEyVXY3OUhSeXlUTy1kQWpOSXQ1QnZjcFc0TXdTWVBSTFNQbHE?oc=5",
-      "snippet": "South China Morning Post",
-      "published": "2026-12-09T21:38:48+00:00"
-    },
-    {
-      "n": 29,
-      "title": "Same Law, Different Playbooks: Regulatory Evaluation of the Competitive Effects of Bank Mergers",
-      "source": "Bank Policy Institute",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaFR2RGZWM1FoWEhVVEtZUTRCdEFSdTJKTks0VGtFZGZ2bnNaaFBXWU1TeFlOMzJfYnFsd2QxaWJwSzFLSE9KLVNYcW4zV0VjTXI1SDFISjVrU01fNFpYNThZRldUVWM4YTBKLVF3Z0Q1cjZXNkxmaUVLTFBQa25ielRuT1lGc2p2TV93MGxrR2paXzJSdHUyaVJDOEthRDF6RzlRWkV2MEktNW5hc2ZZ?oc=5",
-      "snippet": "Bank Policy Institute",
-      "published": "2026-12-09T21:23:19+00:00"
-    },
-    {
-      "n": 30,
-      "title": "EXCLUSIVE: Shell in talks with buyers looking to restart idled Louisiana refinery, sources say",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTNVbG9fOHEwY2ZWbGhldFNZVkxVTm5TMHJtdUhvcmdjc2hPZUlsbFpkeUpNR3FucTkxMlBLeW1CODl5XzRfNGVwZHVQamhaOXNza1kxV2FwVU5DVmdSTFBTV2xmQmxLOGtESzE4a0hoV0YwZHU2OVVleDhleU83b1FkakVwUXoyMVV3di1BYXd0Tk5xYXJiZzlKTldYWklJb3JtSjFYcXlBdmVBU1BIUFpfVzN3aVBOTXI5V1diaWIzUzdRNmhUUWU0SQ?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-09T21:14:48+00:00"
-    },
-    {
-      "n": 31,
-      "title": "Modine Manufacturing Co Stock (MOD) Moved Up by 23.20% on Dec 9: Facts Behind the Movement",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVnJGOEJxd3NFa0pYOUoxV1VEekdTenJRdVB4WnFhT1dGTHZTT0Fka29RclhHZHlLcGJncTFYSE9QYV9OTTUxVFFXUHNiZzkxcGR0S3pULXp4Nkl2T19fQVMzSEVQcnhRbmJEVEN4dFVxeEZBdzZ3djNmOEJJSDR2Q0pFMVExX1Rsemc?oc=5",
-      "snippet": "TradingKey",
-      "published": "2026-12-09T20:16:57+00:00"
-    },
-    {
-      "n": 32,
-      "title": "Power Dealmaking Has Room to Run After Nearly $55B Spending Spree, Analysts Say",
-      "source": "Hart Energy",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQTJKLU41ZXNpZ2toWWZ1ZV9SR0FUVEQ1WnIzUlVtaHFmOFU1T3BpejF6azItRDFQTWFuRGdoNDBCeWN1TmcxWWlHb2M1WHktcVFrbWVkMW53MlRQcmVSOWRVSm5YcXlFYjk1dXphR2xmcXVkOUVobDJLT3FZYmdSUnE1NUJTbk44ZEREY0tGSQ?oc=5",
-      "snippet": "Hart Energy",
-      "published": "2026-12-09T20:12:49+00:00"
-    },
-    {
       "n": 33,
-      "title": "Court rejects Humm founder’s bid to overturn takeover ruling",
-      "source": "Accountants Daily",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObDRlS1ZhS1BHbld4d1ppNGtwNV9LTWFyQVFTVmpBX1ZJODZYSHlhQnFGeXdNV09yWXd1UlVJN2xyX3lnNXZhNmY1azg3SlltcFlFV2dhMGVvTVJRSWU1T3d0LVNId1lfRW1HbTFiUHBDRVFtMDQ5SmZzMzEtMXBoQ24xanhrNV9mTW4zVXF3MlBpYXk2UlZ2UUhiSDl4cEhMZmdTQlY4OWFoOVZyY1ltUg?oc=5",
-      "snippet": "Accountants Daily",
-      "published": "2026-12-09T19:53:39+00:00"
+      "title": "Nu Skin to go private in $320M buyout led by Sandlot Partners",
+      "source": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnRfMHotVklTZEIyQTNScUlrcWZfc3VBclBGd1NGT3UxSTJ2bURrV2lvZWVwaENKeUdwQVdzMkVkT3hPR1pOOEJjdnJCX3dpYzJScnZrS2VxM3VrSkZyWkV4Vmp5SE1zRTBQQVJvckVYWkt3VGtKY3RBX3AtM0F0WFQ4R0d4V3JiOWtFREdHU25NQVFSYUt0Vjl3?oc=5",
+      "snippet": "Dealroom",
+      "published": "2026-12-09T18:20:16+00:00"
+    },
+    {
+      "n": 34,
+      "title": "French Broadcaster TF1 in Talks to Acquire M6 For $2.1 Billion",
+      "source": "TheWrap",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CXy16MXc5V19Sa3VscFZ2djJodGlzLV9TUUV1aU1OVjduaHdvTjFGYW1ZbFVNeVhBYWxLYTE0T282UllVMl9GRUJwWmY4c3VnUTN1cmlpdVl0WXJteE9EaVFBWGQxbDVwRmlkaWgzMU1laUNCUHc?oc=5",
+      "snippet": "TheWrap",
+      "published": "2026-12-10T14:56:07+00:00"
+    },
+    {
+      "n": 35,
+      "title": "France’s TF1 Moves to Acquire M6 in $2.1 Billion Deal: ‘To Compete With Global Tech Platforms, We Also Need Scale’",
+      "source": "Variety",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTZfRWRqNm45X0d0bFFmejNMSFFBamJfTkM0Qm1uZ3ZDd1d3MVJRVVRpTVJ4dV9mZnlURXJOcTQ4dFVjMGRNSHFYWWZrVS1DZW9BVGtLa1FMcXE1Ny1UOEM0eUpnZ0xlNXBCcV90c08yTHJUU1V4dnYyRUxheFptMWRyUFFyRC01YjRXTTRSMW9KSmNqVktvZzN4enlROGhj?oc=5",
+      "snippet": "Variety",
+      "published": "2026-12-09T23:16:00+00:00"
+    },
+    {
+      "n": 36,
+      "title": "TF1 Makes New €1.9B M6 Merger Bid Amid Regulatory Changes",
+      "source": "Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGJrUzQwQmpWdm1QSjEwZ01oRmJ3MlVVQlhGNkJ6Rnlza1ZHVlA2MUZubjk5NDJfcGFTRXFXcmN6MEthSTFwamcwVm1JdEw0eG5Cb3FkWHU3cC0wUVMta0pWTHNnT1FyaF9sS0ZtRGNnXzlBeWNxVHVjeGlZLTNoVFdTUGZmNTRWQ2JBaU1uTW1id3ZwaUhTX2RxMW11OGc?oc=5",
+      "snippet": "Global Banking & Finance Review",
+      "published": "2026-12-10T09:24:15+00:00"
+    },
+    {
+      "n": 37,
+      "title": "Global-E Online Ltd. Announces Agreement to Acquire Starlinks Global for £52.7 million",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1FHNkhvNldrUkVnWDFCN2JPMWM4OGtEcG52eUE0Ujc5bEM0R3E5bGJSZU8zTlVLSnQ5aTJqcnZvamhlVklmRVNkUWE4R0Eycld1VzAyai1zSzZvbGNhZFU2YTdpWENsNVlWU0c2R0ZHcFI1dk5QRjVlYjAxQWpHZk9VOGxMRHR0UDBhLU0ydlg0RjY5MkpDcXF1OS1DdHZIOVlmbTBSc0l6R2thMzRV?oc=5",
+      "snippet": "Nasdaq",
+      "published": "2026-12-11T01:38:00+00:00"
+    },
+    {
+      "n": 38,
+      "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbFkxRHc4cEdiRV9BUHg4OVhhbng0aHBEZEFyZnMybnd6UTgtUWNZektUZDMtbWdodTVkTjlrQVU5SjJCSnhnMGNOTktIc2JSUDM5bmZNX0VnbnV1endOOXE5a3BzUmNwYnFlNjVWUkVRWFA5a0ExQmQxVzB2YnZpa0NEVkFIVUhuLUpOWWdYVkNBcW1MRXZkV1k0aVNSaDdqVzVBbE8xeXZzbHVXVUpoNU52TXk4UnBsZ1FQZUdMejY?oc=5",
+      "snippet": "The Motley Fool",
+      "published": "2026-12-11T03:00:00+00:00"
+    },
+    {
+      "n": 39,
+      "title": "Ravita Engineering Services Ltd Approves ₹90.40 Crore Warrant Issue",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYTZ1bjNHc2pFNWdTWG9hV1ZkRjhIUDBkNlF3ZF8yblltdlA4REltNFZncWotMzNLQ2NRZTIydXBwc2hLeTVqYkYyc0RRbmpqdWctMEFpNENpaGxXcjdMRDNweTJoR2xuTVRUVWs4dURpZUE4ekdpUzVpNXYxWkFlZFF0aXJfLVBDM2tSOVgxUWx4ZHRYUENOX2lGLXJsbXlNbmI5Sw?oc=5",
+      "snippet": "Multibagg AI",
+      "published": "2026-12-10T22:47:36+00:00"
+    },
+    {
+      "n": 40,
+      "title": "Ravita Engineering Services proposes Rs 90.40 crore issue",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWJGTElUaW1URWxxUUl4cWpyYWd5MEpuVXVBRXZRV19UMXJqUFdlcWstUlhvclVPTmhRNlRneE15REplNkpkMzAtRjd3U09QQmM0UkNhRW5jaHhWdmJiS3pPM0JjM1VESUpYVEoxbFRoSEVSTVdYaUlGR19RaHlhRWhsS3RaYVRHa1lpTUE3X1ozb2dWQ0NyMk1fdUZNTVRQTmpqVHJzcUowc1dlanVfbnZhem1vX1lnVVkwOTNncWpxUDV1V2c?oc=5",
+      "snippet": "Multibagg AI",
+      "published": "2026-12-10T22:47:35+00:00"
+    },
+    {
+      "n": 41,
+      "title": "State steel deal can help build SA",
+      "source": "Mail & Guardian",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNlJGRVp0Qk0xZGVQRzc5ZFNpR2g4TndKcEFSNmdGX2lBYndiWHExY2g1WjE2dHhKUEREUVo1MjAwaS02SWhsenVVSnNXYk1BVXNITjVLUTByQ0NqSm1rVlczakljTXo5aVN6Z3MyeHU5dGVKMFZ4OWtHMllvWUdGNXFZbXI?oc=5",
+      "snippet": "Mail & Guardian",
+      "published": "2026-12-10T22:41:08+00:00"
+    },
+    {
+      "n": 42,
+      "title": "PRTH: SEC Form DEFM14A filed by Priority Technology Holdings Inc.",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVlR2VzRwRUczaTRXWDByM2xKUUt3c1BVMURvbk9hM3lkem9tLV84ZG1IRFNWY2hsc1NrY29lblA5dEtjTEJxQVJhY2c1VWdzSGl1R2EyVUM0cUZud1JDOW0wZFUxY1dOWTZFSjlvbldueGZGNEdOdkFxMHBlNHpTaVFMa01CdXB3NXFudGpndTR3V0N2SnNBRHNzWGMtMXlQMVBZ?oc=5",
+      "snippet": "Quantisnow",
+      "published": "2026-12-10T21:56:54+00:00"
+    },
+    {
+      "n": 43,
+      "title": "Chartwell Retirement Residences to Acquire Portfolio of 27",
+      "source": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOMHk5MFNUWnl3R2RCUGFDS09xcGlObmpNakR0ZDhvTmNBZ2VMZnFoWW9Mc0ZybkhMaFQwa3B3cEJTN3dZMGpNUzlqRjdLdXVLaWJVVmhhRHVabGxGRUVxVjloNkFReEJjb0psbDYtR2I1TkZheVhjb1JoT2t2NTY0cng1dzZ4WXk1bl9Xa3I2UWpDT3h1Sm03T2FpMXNHS0ttdDNnbXcyRUIxWTJUTkxjVWxlRm1SdzRWbEkwTFoxZmJkbG1raXdmc1Q2eFVXRTZIZERaSHVMOXJfdzZfM0EzYVVHVjJWdVFGSDdDdEx6REFFTVJwejcycEV5Y1ZnMlpPY21ESXhsaDkzZWh1Tm9Ia0VpNkJOSnNULVYzUVlUVE5aMkhlOHJELW1CTG5fX3ZULV9IQWZqaHhrT2dzaWQwbEJZeG0tTVI5WUZvMmNMMDFNMUJHN2pWNENNeTd1RXAzdkRMTmF2SmZ6a2lt?oc=5",
+      "snippet": "GlobeNewswire",
+      "published": "2026-12-10T21:15:50+00:00"
+    },
+    {
+      "n": 44,
+      "title": "Future Standard Announces Proposed Merger of FS Credit Opportunities Corp. and FS Specialty Lending Fund",
+      "source": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVmZqaERUZk5rR2trRmlyTVplY09BT1lXZDhXX2FWcHRVYm91NE9SbjJvNDRUb3FPdXBfM0QyblNzdGk3SDRNMU5VVUJVTGk0enBzZHFkQTJ2UDRMZlJOQU54cHBybm1NUUZ3V3h5ZHlsdml5aU1uejFuanY2MHZBdUZaSWV6aC1tQVkybjlGcy1IdEpjcldCS3FKalZKZ0RCR3BtS2FwckV5XzIwWmRpbzNybHNuUS1sQ1RaRGZHaUp2RE9OZ1EySnJDYmRaLXpmTnF6ekxPdVR5VDYxUU5qTGtmMUU0U0NFTF8tX0dMWFc?oc=5",
+      "snippet": "PR Newswire",
+      "published": "2026-12-10T21:15:00+00:00"
+    },
+    {
+      "n": 45,
+      "title": "Texas Pacific Land agrees to buy EagleRock in an all-stock deal worth about $3 billion, Reuters reports",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPamhWaFpYNE00RUxDNE1BQU5nWExvRG5vbWNWZk9IR3BYdDN3c1FIMVl1eENYUlFnblNLM2VYY0hNS0h2b1o1SkJ2dXVmbGJ5Smc?oc=5",
+      "snippet": "Digg",
+      "published": "2026-12-10T20:36:09+00:00"
     }
   ],
   "cited": [
@@ -579,7 +703,6 @@
     5,
     6,
     7,
-    8,
     9,
     10,
     11,
@@ -588,165 +711,216 @@
     14,
     15,
     16,
+    17,
+    18,
     19,
     20,
-    21,
-    22,
-    23,
-    24,
-    25,
     26,
+    27,
+    28,
+    29,
     30,
-    33
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
   ],
   "invalid_citations": [
     1,
-    2
+    2,
+    3
   ],
-  "example_prompt": "Deal: Samsung and Modexus Solutions.\nStage: Announced.\n\nHeadlines:\n[1] Kalkine Media, Dec 09 04:52 PM ET: Samsung Electronics to Acquire Modexus Solutions in Strategic Deal\n    Kalkine Media\n[2] Nasdaq, Dec 09 10:38 AM ET: Modexus Solutions and Samsung Announce Definitive Agreement for Samsung to Acquire Modexus for $267.35 Per Share in Cash\n    Nasdaq\n[3] Tekedia, Dec 09 08:51 AM ET: Samsung Agrees to $14.5bn Modexus Acquisition in Biggest Overseas Deal by South Korean Company\n    Tekedia\n[4] SiliconANGLE, Dec 08 10:13 PM ET: Samsung to buy cooling tech firm Modexus Solutions for $14.5B in its largest-ever acquisition\n    SiliconANGLE\n[5] The Business Journals, Dec 08 07:59 PM ET: Samsung agrees to acquire Modexus Solutions in $14.5B deal\n    The Business Journals\n[6] Belleville News-Democrat, Dec 08 06:58 PM ET: Samsung Electronics to buy Modexus Solutions for $14.5 billion in its biggest acquisition\n    Belleville News-Democrat\n[7] BizTimes - Milwaukee Business News, Dec 08 06:51 PM ET: Samsung reaches agreement to acquire Modexus Solutions for $14.5 billion\n    BizTimes - Milwaukee Business News\n[8] TipRanks, Dec 08 06:12 PM ET: Samsung Electronics Announces Modexus Acquisition Agreement\n    TipRanks\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: TKO and Formula 1.\nStage: Rumored.\n\nHeadlines:\n[1] Semafor, Dec 10 04:47 PM ET: Exclusive / TKO, Formula 1 have held takeover talks\n    Semafor\n[2] Seeking Alpha, Dec 10 02:33 PM ET: TKO, Formula 1 have held takeover talks, Semafor reports (TKO:NYSE)\n    Seeking Alpha\n[3] Investing.com, Dec 10 02:04 PM ET: TKO denies talks to acquire Formula 1\n    Investing.com\n[4] BigGo Finance, Dec 10 01:55 PM ET: TKO Rejects Report of $28 Billion Formula 1 Takeover Talks\n    BigGo Finance\n[5] AutoRacing1.com, Dec 10 04:35 PM ET: Formula 1 Rumor: TKO reportedly held early F1 takeover talks, but denies it\n    AutoRacing1.com\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "Samsung / Modexus Solutions",
-      "query": "Samsung Modexus Solutions acquisition merger deal",
+      "deal": "TKO / Formula 1",
+      "query": "TKO Formula 1 acquisition merger deal",
       "hits": [
         {
-          "n": 5,
-          "similarity": 0.852
-        },
-        {
-          "n": 7,
-          "similarity": 0.852
-        },
-        {
-          "n": 6,
-          "similarity": 0.837
+          "n": 4,
+          "similarity": 0.775
         },
         {
           "n": 2,
-          "similarity": 0.831
+          "similarity": 0.769
+        },
+        {
+          "n": 3,
+          "similarity": 0.76
+        },
+        {
+          "n": 5,
+          "similarity": 0.75
         },
         {
           "n": 1,
-          "similarity": 0.817
+          "similarity": 0.744
         }
       ]
     },
     {
-      "deal": "Sandlot Partners / Nu Skin",
-      "query": "Sandlot Partners Nu Skin acquisition merger deal",
+      "deal": "Bausch Health / Vanda",
+      "query": "Bausch Health Vanda acquisition merger deal",
       "hits": [
         {
-          "n": 11,
-          "similarity": 0.826
-        },
-        {
           "n": 10,
-          "similarity": 0.824
+          "similarity": 0.838
         },
         {
           "n": 9,
+          "similarity": 0.827
+        },
+        {
+          "n": 6,
+          "similarity": 0.823
+        },
+        {
+          "n": 7,
+          "similarity": 0.798
+        },
+        {
+          "n": 11,
+          "similarity": 0.794
+        },
+        {
+          "n": 8,
+          "similarity": 0.774
+        }
+      ]
+    },
+    {
+      "deal": "Bristol Myers Squibb / Halia",
+      "query": "Bristol Myers Squibb Halia acquisition merger deal",
+      "hits": [
+        {
+          "n": 12,
+          "similarity": 0.89
+        },
+        {
+          "n": 13,
+          "similarity": 0.861
+        },
+        {
+          "n": 15,
+          "similarity": 0.847
+        },
+        {
+          "n": 14,
+          "similarity": 0.818
+        }
+      ]
+    },
+    {
+      "deal": "Samsung / Modexus",
+      "query": "Samsung Modexus acquisition merger deal",
+      "hits": [
+        {
+          "n": 20,
+          "similarity": 0.831
+        },
+        {
+          "n": 21,
+          "similarity": 0.828
+        },
+        {
+          "n": 22,
+          "similarity": 0.828
+        },
+        {
+          "n": 23,
+          "similarity": 0.825
+        },
+        {
+          "n": 24,
+          "similarity": 0.823
+        },
+        {
+          "n": 25,
           "similarity": 0.821
         }
       ]
     },
     {
-      "deal": "Zeta Global / Tealium",
-      "query": "Zeta Global Tealium acquisition merger deal",
+      "deal": "Burtech Acquisition II / Lia Invest",
+      "query": "Burtech Acquisition II Lia Invest acquisition merger deal",
       "hits": [
         {
-          "n": 12,
-          "similarity": 0.886
+          "n": 26,
+          "similarity": 0.892
         },
         {
-          "n": 13,
-          "similarity": 0.864
+          "n": 27,
+          "similarity": 0.856
         },
         {
-          "n": 14,
-          "similarity": 0.855
+          "n": 28,
+          "similarity": 0.801
+        },
+        {
+          "n": 29,
+          "similarity": 0.797
         }
       ]
     },
     {
-      "deal": "Simple Tech / Hype",
-      "query": "Simple Tech Hype acquisition merger deal",
+      "deal": "Sandlot Partners, Nu Skin Founder Blake Roney, and Others / Nu Skin",
+      "query": "Sandlot Partners, Nu Skin Founder Blake Roney, and Others Nu Skin acquisition merger deal",
       "hits": [
         {
-          "n": 16,
-          "similarity": 0.806
+          "n": 32,
+          "similarity": 0.826
         },
         {
-          "n": 15,
-          "similarity": 0.76
-        }
-      ]
-    },
-    {
-      "deal": "Traders Union / Fadel",
-      "query": "Traders Union Fadel acquisition merger deal",
-      "hits": [
-        {
-          "n": 17,
-          "similarity": 0.833
+          "n": 31,
+          "similarity": 0.819
         },
         {
-          "n": 18,
-          "similarity": 0.654
-        }
-      ]
-    },
-    {
-      "deal": "David Hoffmann / Townsquare Media",
-      "query": "David Hoffmann Townsquare Media acquisition merger deal",
-      "hits": [
-        {
-          "n": 19,
-          "similarity": 0.807
+          "n": 33,
+          "similarity": 0.817
         },
         {
-          "n": 20,
+          "n": 30,
           "similarity": 0.774
-        },
-        {
-          "n": 21,
-          "similarity": 0.669
-        },
-        {
-          "n": 22,
-          "similarity": 0.655
         }
       ]
     },
     {
-      "deal": "Saverys / Exmar",
-      "query": "Saverys Exmar acquisition merger deal",
+      "deal": "TF1 / M6",
+      "query": "TF1 M6 acquisition merger deal",
       "hits": [
         {
-          "n": 23,
-          "similarity": 0.776
+          "n": 34,
+          "similarity": 0.813
+        },
+        {
+          "n": 35,
+          "similarity": 0.809
+        },
+        {
+          "n": 36,
+          "similarity": 0.788
         }
       ]
     },
     {
-      "deal": "Vitol / SK Incheon Petrochem",
-      "query": "Vitol SK Incheon Petrochem acquisition merger deal",
+      "deal": "Global-E Online Ltd. / Starlinks Global",
+      "query": "Global-E Online Ltd. Starlinks Global acquisition merger deal",
       "hits": [
         {
-          "n": 24,
-          "similarity": 0.799
-        },
-        {
-          "n": 25,
-          "similarity": 0.722
+          "n": 37,
+          "similarity": 0.898
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 197,
-    "headlines_new": 137,
-    "index_size": 2313,
-    "deals_found": 42,
+    "headlines_fetched": 202,
+    "headlines_new": 126,
+    "index_size": 2308,
+    "deals_found": 40,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19
