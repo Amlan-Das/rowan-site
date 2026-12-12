@@ -322,6 +322,13 @@
    "found": 40,
    "new": 7,
    "cumulative": 252
+  },
+  {
+   "date": "2026-12-12",
+   "shown": 8,
+   "found": 40,
+   "new": 5,
+   "cumulative": 255
   }
  ],
  "deals": {
@@ -2587,7 +2594,7 @@
    "acquirer": "Bausch Health",
    "target": "Vanda",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "stage": "Announced",
    "value": "$7",
    "usd": null
@@ -2596,16 +2603,16 @@
    "acquirer": "Bristol Myers Squibb",
    "target": "Halia",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "stage": "Announced",
-   "value": "$1.8 billion",
+   "value": "$1.8 Billion",
    "usd": 1800000000.0
   },
   "burtech acquisition ii|lia invest": {
    "acquirer": "Burtech Acquisition II",
    "target": "Lia Invest",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "stage": "Announced",
    "value": "$1.555 Billion",
    "usd": 1555000000.0
@@ -2636,11 +2643,52 @@
    "stage": "Announced",
    "value": "\u00a352.7 million",
    "usd": null
+  },
+  "sun pharma|organon": {
+   "acquirer": "Sun Pharma",
+   "target": "Organon",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "stage": "Completed",
+   "value": "$11.75 Bn",
+   "usd": 11750000000.0
+  },
+  "payward|falconx": {
+   "acquirer": "Payward",
+   "target": "FalconX",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "stage": "Terminated",
+   "value": "$2 Billion",
+   "usd": 2000000000.0
+  },
+  "singer industrial|southern hose gasket": {
+   "acquirer": "Singer Industrial",
+   "target": "Southern Hose & Gasket",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "stage": "Announced"
+  },
+  "bird construction|kel gor": {
+   "acquirer": "Bird Construction",
+   "target": "Kel-Gor",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "stage": "Completed"
+  },
+  "zscaler|crowdstrike": {
+   "acquirer": "Zscaler",
+   "target": "CrowdStrike",
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "stage": "Announced",
+   "value": "$43.9 billion",
+   "usd": 43900000000.0
   }
  },
  "totals": {
-  "deals": 252,
-  "with_usd_value": 129,
-  "usd": 1048936700000.0
+  "deals": 255,
+  "with_usd_value": 131,
+  "usd": 1062686700000.0
  }
 }
