@@ -1,706 +1,662 @@
 {
-  "date": "Friday, December 11",
-  "generated_at": "2026-12-12T04:20:25.426952+00:00",
+  "date": "Tuesday, December 15",
+  "generated_at": "2026-12-15T08:43:40.069627+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Sun Pharma completes $11.75 billion acquisition of Organon, creating a top 25 global pharmaceutical company.",
+  "lede": "AstraZeneca is acquiring Rhythm, an obesity drugmaker, for $11.2 billion, expanding its rare disease platform.",
   "deals": [
     {
-      "acquirer": "Sun Pharma",
-      "target": "Organon",
-      "value": "$11.75 Bn",
+      "acquirer": "AstraZeneca",
+      "target": "Rhythm",
+      "value": "$11.2 billion",
       "pinned": false,
-      "stage": "Completed",
-      "articles": 6,
-      "outlets": 6,
-      "latest": "2026-12-11T23:21:36+00:00",
+      "stage": "Announced",
+      "articles": 8,
+      "outlets": 8,
+      "latest": "2026-12-15T07:50:07+00:00",
       "sources": [
         1,
         2,
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8
       ],
       "stripped": [],
-      "headline": "Sun Pharma and Organon Deal",
-      "body": "Sun Pharma has completed its $11.75 billion acquisition of Organon [1, 2, 3]. The deal has created a top 25 global pharmaceutical company [4, 5, 6].",
+      "headline": "AstraZeneca to Acquire Rhythm",
+      "body": "AstraZeneca is acquiring Rhythm, an obesity drugmaker [1, 2, 3]. The deal is worth $11.2 billion [1, 2, 3]. The deal is worth $10.1 billion in cash plus CVR [4]. The deal is for Rhythm Pharmaceuticals, expanding AstraZeneca's rare disease platform [5].",
       "found": [
         {
           "n": 1,
-          "acquirer": "Sun Pharma",
-          "target": "Organon",
-          "stage": "Completed"
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
         },
         {
           "n": 2,
-          "acquirer": "Sun Pharma",
-          "target": "Organon",
-          "stage": "Completed"
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
         },
         {
           "n": 3,
-          "acquirer": "Sun Pharma",
-          "target": "Organon",
-          "stage": "Completed"
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
         },
         {
           "n": 4,
-          "acquirer": "Sun Pharma",
-          "target": "Organon",
-          "stage": "Completed"
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
         },
         {
           "n": 5,
-          "acquirer": "Sun Pharma",
-          "target": "Organon",
-          "stage": "Completed"
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
         },
         {
           "n": 6,
-          "acquirer": "Sun Pharma",
-          "target": "Organon",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Payward",
-      "target": "FalconX",
-      "value": "$2 Billion",
-      "pinned": false,
-      "stage": "Terminated",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-11T19:35:00+00:00",
-      "sources": [
-        7,
-        8,
-        9
-      ],
-      "stripped": [],
-      "headline": "Payward and FalconX Deal Terminated",
-      "body": "Payward and FalconX deal has been terminated [7, 8, 9]. The $2 billion offer was rejected [7, 8, 9].",
-      "found": [
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
+        },
         {
           "n": 7,
-          "acquirer": "Payward",
-          "target": "FalconX",
-          "stage": "Terminated"
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
         },
         {
           "n": 8,
-          "acquirer": "Payward",
-          "target": "FalconX",
-          "stage": "Terminated"
-        },
-        {
-          "n": 9,
-          "acquirer": "Payward",
-          "target": "FalconX",
-          "stage": "Completed"
+          "acquirer": "AstraZeneca",
+          "target": "Rhythm",
+          "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Burtech Acquisition II",
-      "target": "Lia Invest",
-      "value": "$1.555 Billion",
+      "acquirer": "Apollo",
+      "target": "easyJet",
+      "value": "£5.7bn",
       "pinned": false,
-      "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-10T22:25:13+00:00",
+      "stage": "Pending approval",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-15T06:12:00+00:00",
       "sources": [
-        10,
         11,
         12,
-        13
+        13,
+        14,
+        15,
+        16
       ],
       "stripped": [],
-      "headline": "Burtech Acquisition II and Lia Invest Merger",
-      "body": "Burtech Acquisition II and Lia Invest have announced a merger agreement [10, 11, 12]. The deal will form Power Upp Inc. and has been approved by both companies [10, 11, 12]. No further information is available at this time [10, 11, 12].",
+      "headline": "Apollo and easyJet Deal",
+      "body": "Apollo is set to acquire easyJet for £5.7 billion [15, 16]. The deal is expected to receive EU antitrust approval [11, 12, 13]. EasyJet shareholders have already approved the takeover [15].",
       "found": [
         {
-          "n": 10,
-          "acquirer": "Burtech Acquisition II",
-          "target": "Lia Invest",
-          "stage": "Completed"
-        },
-        {
           "n": 11,
-          "acquirer": "Burtech Acquisition",
-          "target": "Lia Invest",
-          "stage": "Completed"
+          "acquirer": "Apollo",
+          "target": "easyJet",
+          "stage": "Pending approval"
         },
         {
           "n": 12,
-          "acquirer": "Burtech Acquisition Corp II",
-          "target": "Lia Invest",
-          "stage": "Completed"
+          "acquirer": "Apollo",
+          "target": "EasyJet",
+          "stage": "Announced"
+        },
+        {
+          "n": 13,
+          "acquirer": "Apollo",
+          "target": "easyJet",
+          "stage": "Announced"
+        },
+        {
+          "n": 14,
+          "acquirer": "Apollo",
+          "target": "easyJet",
+          "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Bausch Health",
-      "target": "Vanda",
-      "value": "$7",
+      "acquirer": "Britoil",
+      "target": "SEACOR Marine",
+      "value": "$502 Million",
       "pinned": false,
       "stage": "Announced",
       "articles": 3,
       "outlets": 3,
-      "latest": "2026-12-10T21:31:00+00:00",
+      "latest": "2026-12-14T22:03:10+00:00",
       "sources": [
-        14,
-        15,
-        16,
         17,
         18,
-        19,
-        20
+        19
       ],
       "stripped": [],
-      "headline": "Bausch Health and Vanda",
-      "body": "Bausch Health made a $7 per-share takeover offer to Vanda [20, 18, 16]. Vanda rejected the offer and adopted a poison pill to protect itself [15, 17, 19]. The deal stands at the announced stage [14, 15, 16].",
+      "headline": "Britoil to Acquire SEACOR Marine",
+      "body": "Britoil is acquiring SEACOR Marine for $9.50 per share in cash [17, 18, 19]. The deal is valued at $502 million [18]. The acquisition is expected to be completed soon [17].",
       "found": [
         {
-          "n": 14,
-          "acquirer": "Bausch Health",
-          "target": "Vanda",
+          "n": 17,
+          "acquirer": "Britoil",
+          "target": "SEACOR Marine",
           "stage": "Announced"
         },
         {
-          "n": 15,
-          "acquirer": "Bausch Health",
-          "target": "Vanda",
+          "n": 18,
+          "acquirer": "Britoil",
+          "target": "SEACOR Marine",
           "stage": "Completed"
         },
         {
-          "n": 16,
-          "acquirer": "Bausch Health",
-          "target": "Vanda Pharmaceuticals",
+          "n": 19,
+          "acquirer": "Britoil Offshore Services",
+          "target": "SEACOR Marine",
           "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Bristol Myers Squibb",
-      "target": "Halia",
-      "value": "$1.8 Billion",
+      "acquirer": "ixigo",
+      "target": "Yatra",
+      "value": "",
       "pinned": false,
       "stage": "Announced",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-12T02:15:00+00:00",
+      "latest": "2026-12-15T05:36:59+00:00",
       "sources": [
-        21,
-        22,
-        23,
-        24,
-        25,
-        26
+        20,
+        21
       ],
       "stripped": [],
-      "headline": "Bristol Myers Squibb Acquires Halia",
-      "body": "Bristol Myers Squibb is acquiring Halia [21, 22, 23]. The deal is valued at $1.8 billion [21, 22, 23]. No further details are available [24, 25, 26].",
+      "headline": "ixigo to Acquire Yatra",
+      "body": "ixigo is acquiring a majority stake in Yatra [21, 20]. The deal was announced on December 14 [21]. No further updates are available [20].",
       "found": [
+        {
+          "n": 20,
+          "acquirer": "ixigo",
+          "target": "Yatra",
+          "stage": "Announced"
+        },
         {
           "n": 21,
-          "acquirer": "Bristol Myers Squibb",
-          "target": "Halia",
+          "acquirer": "ixigo",
+          "target": "Yatra",
           "stage": "Announced"
-        },
-        {
-          "n": 22,
-          "acquirer": "Bristol Myers Squibb",
-          "target": "Halia Therapeutics",
-          "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Singer Industrial",
-      "target": "Southern Hose & Gasket",
+      "acquirer": "Ionic Digital",
+      "target": "Nscale",
       "value": "",
+      "pinned": false,
+      "stage": "Rumored",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-15T00:01:08+00:00",
+      "sources": [
+        22,
+        23
+      ],
+      "stripped": [],
+      "headline": "Ionic Digital and Nscale merger rumors",
+      "body": "Ionic Digital and Nscale are reportedly exploring a merger [22, 23]. The talks between the two companies collapsed before a potential reverse merger was discussed [23]. The deal is still in the rumored stage [22].",
+      "found": [
+        {
+          "n": 22,
+          "acquirer": "Ionic Digital",
+          "target": "Nscale",
+          "stage": "Rumored"
+        },
+        {
+          "n": 23,
+          "acquirer": "Ionic Digital",
+          "target": "Nscale",
+          "stage": "Rumored"
+        }
+      ]
+    },
+    {
+      "acquirer": "Expro",
+      "target": "Baker Hughes",
+      "value": "$3.5 Billion",
       "pinned": false,
       "stage": "Announced",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-11T19:21:12+00:00",
+      "latest": "2026-12-14T22:33:01+00:00",
       "sources": [
-        27,
-        28
+        24,
+        25,
+        26,
+        27
       ],
       "stripped": [],
-      "headline": "Singer Industrial Acquires Southern Hose & Gasket",
-      "body": "Singer Industrial has acquired Southern Hose & Gasket [27, 28]. This is Singer Industrial's 4th deal of 2026 [27]. The deal was announced [28].",
+      "headline": "Expro to Acquire Baker Hughes' Subsea and Flexibles Businesses",
+      "body": "Expro is acquiring Baker Hughes' subsea and flexibles businesses [24, 25, 26]. The deal is worth $3.5 billion [24, 25]. The acquisition is expected to give Baker Hughes a major stake in the deal [26]. The deal was first announced on December 13 [27].",
       "found": [
         {
-          "n": 27,
-          "acquirer": "Singer Industrial",
-          "target": "Southern Hose & Gasket",
-          "stage": "Completed"
+          "n": 24,
+          "acquirer": "Expro",
+          "target": "Baker Hughes",
+          "stage": "Announced"
         },
         {
-          "n": 28,
-          "acquirer": "Singer Industrial",
-          "target": "Southern Hose & Gasket",
-          "stage": "Announced"
+          "n": 25,
+          "acquirer": "Expro",
+          "target": "Baker Hughes",
+          "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Bird Construction",
-      "target": "Kel-Gor",
-      "value": "",
+      "acquirer": "Saudi Arabia",
+      "target": "F-35 Jets",
+      "value": "$24.3B",
       "pinned": false,
-      "stage": "Completed",
+      "stage": "Announced",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-11T19:02:51+00:00",
+      "latest": "2026-12-14T22:10:00+00:00",
       "sources": [
+        28,
         29,
         30
       ],
       "stripped": [],
-      "headline": "Bird Construction Acquires Kel-Gor",
-      "body": "Bird Construction has acquired Kel-Gor to expand its industrial services business [29, 30]. The deal is now completed [29, 30].",
+      "headline": "Saudi Arabia to Buy F-35 Jets",
+      "body": "Saudi Arabia has agreed to buy up to 48 F-35 jets [28, 29, 30]. The deal is worth $24.3 billion [29, 30]. The deal has been announced [28, 29, 30].",
       "found": [
         {
-          "n": 29,
-          "acquirer": "Bird Construction",
-          "target": "Kel-Gor",
-          "stage": "Completed"
+          "n": 28,
+          "acquirer": "Saudi Arabia",
+          "target": "F-35 Jets",
+          "stage": "Announced"
         },
         {
-          "n": 30,
-          "acquirer": "Bird Construction Inc.",
-          "target": "Kel-Gor",
-          "stage": "Completed"
+          "n": 29,
+          "acquirer": "Saudi Arabia",
+          "target": "F-35 Jets",
+          "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Zscaler",
-      "target": "CrowdStrike",
-      "value": "$43.9 billion",
+      "acquirer": "J.F. Lehman & Company",
+      "target": "BNL Industries",
+      "value": "",
       "pinned": false,
       "stage": "Announced",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-11T17:05:16+00:00",
+      "latest": "2026-12-14T19:04:57+00:00",
       "sources": [
         31,
-        32,
-        33,
-        34,
-        35,
-        36,
-        37,
-        38
+        32
       ],
       "stripped": [],
-      "headline": "Zscaler and CrowdStrike Acquisition",
-      "body": "Zscaler and CrowdStrike are acquiring each other in an all-stock deal [32, 38]. The deal was announced by Zscaler [31]. The acquisition agreement was filed with the SEC [31]. The deal was previously reported in other outlets [34, 35, 36].",
+      "headline": "J.F. Lehman & Company Acquires BNL Industries",
+      "body": "J.F. Lehman & Company has acquired BNL Industries to expand its defense and nuclear manufacturing investments [31, 32]. The deal was announced and has been completed [31, 32].",
       "found": [
         {
           "n": 31,
-          "acquirer": "Zscaler",
-          "target": "CrowdStrike",
-          "stage": "Completed"
+          "acquirer": "J.F. Lehman & Company",
+          "target": "BNL Industries",
+          "stage": "Announced"
         },
         {
           "n": 32,
-          "acquirer": "Zscaler",
-          "target": "CrowdStrike",
-          "stage": "Announced"
+          "acquirer": "J.F. Lehman & Company",
+          "target": "BNL Industries",
+          "stage": "Completed"
         }
       ]
     }
   ],
   "also": [
     {
-      "n": 39,
-      "note": "Pinnacle Medicines takes its oral peptide push public in reverse merger with Artiva [39]."
-    },
-    {
-      "n": 40,
-      "note": "Perimeter Group set to join S&P SmallCap 600 [40]."
-    },
-    {
-      "n": 41,
-      "note": "Tesla-SpaceX merger talks are over—for now [41]."
-    }
-  ],
-  "brief": "Sun Pharma completes $11.75 billion acquisition of Organon, creating a top 25 global pharmaceutical company.\n\nSun Pharma / Organon (Completed): Sun Pharma and Organon Deal. Sun Pharma has completed its $11.75 billion acquisition of Organon [1, 2, 3]. The deal has created a top 25 global pharmaceutical company [4, 5, 6].\nPayward / FalconX (Terminated): Payward and FalconX Deal Terminated. Payward and FalconX deal has been terminated [7, 8, 9]. The $2 billion offer was rejected [7, 8, 9].\nBurtech Acquisition II / Lia Invest (Announced): Burtech Acquisition II and Lia Invest Merger. Burtech Acquisition II and Lia Invest have announced a merger agreement [10, 11, 12]. The deal will form Power Upp Inc. and has been approved by both companies [10, 11, 12]. No further information is available at this time [10, 11, 12].\nBausch Health / Vanda (Announced): Bausch Health and Vanda. Bausch Health made a $7 per-share takeover offer to Vanda [20, 18, 16]. Vanda rejected the offer and adopted a poison pill to protect itself [15, 17, 19]. The deal stands at the announced stage [14, 15, 16].\nBristol Myers Squibb / Halia (Announced): Bristol Myers Squibb Acquires Halia. Bristol Myers Squibb is acquiring Halia [21, 22, 23]. The deal is valued at $1.8 billion [21, 22, 23]. No further details are available [24, 25, 26].\nSinger Industrial / Southern Hose & Gasket (Announced): Singer Industrial Acquires Southern Hose & Gasket. Singer Industrial has acquired Southern Hose & Gasket [27, 28]. This is Singer Industrial's 4th deal of 2026 [27]. The deal was announced [28].\nBird Construction / Kel-Gor (Completed): Bird Construction Acquires Kel-Gor. Bird Construction has acquired Kel-Gor to expand its industrial services business [29, 30]. The deal is now completed [29, 30].\nZscaler / CrowdStrike (Announced): Zscaler and CrowdStrike Acquisition. Zscaler and CrowdStrike are acquiring each other in an all-stock deal [32, 38]. The deal was announced by Zscaler [31]. The acquisition agreement was filed with the SEC [31]. The deal was previously reported in other outlets [34, 35, 36].\n\nAlso worth knowing:\n- Pinnacle Medicines takes its oral peptide push public in reverse merger with Artiva [39].\n- Perimeter Group set to join S&P SmallCap 600 [40].\n- Tesla-SpaceX merger talks are over—for now [41].",
-  "sources": [
-    {
-      "n": 1,
-      "title": "Sun Pharma closes $11.75 Bn Organon buyout, eyes $350 Mn in synergies over 4 years",
-      "source": "ETPharma",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWmJKaHN4dkRUV2oxRFJyeEdfb1BldlN1SjJxM3lnXzhMdVJUSm11a0N1aUhQN0JsdlQ1dGw2UnNhTTZKYldnU3dwX0U0WlpSYmh1bVk1M0hVX2o3UUQ2MHpjbGE5bDBvUUF5dDFQZk9OUi1KeWlnSllEa2xxbWx4eld1TWZ5RVBFVVY3V1pLcnVOaVdQMTZDT0s5UXpPbVo4bTdXY0ktek05RVhsZ3UzSTlPdDlUdXFlUmdTYlhMTkMtLVJpWUt6MzlrbDFaM3VFWExoVW9SSmJadUZPczJmclN5OUZ5QlJUM2Ztel9RUUpHM1NFVEHSAfsBQVVfeXFMTnV3MUs1aUtQc29neVRldmVQVjB6YXhwdjVKY1drbzRFczNaVi1KV1hPZmdZcWxOQWdjR1ZBb0g5V0FsSnl5X2tLemhWZGtjcFZsWm5QNEZ6WWlQdS1iRGsxYjRWaTBMcEx1djZ6M3A5S05Tb1VMbHBvdlUydGhyVzFNQlJyeHlTdG1CWDR2cEVwUHV4SlIxdFE0b3FadkppSG1ickFtanBwWDUtTC10UHhwZC15N2dTMG9qeEhuOF9TMXREc0xlWVRCRUpadHdrN081VUJWaGtVUHZpdzhqTjBFSXJxVDZsbk9VLWdpbjA1ZUdId0IxdWIteHc?oc=5",
-      "snippet": "ETPharma",
-      "published": "2026-12-11T23:21:36+00:00"
-    },
-    {
-      "n": 2,
-      "title": "Sun Pharma completes Organon acquisition",
-      "source": "Chain Drug Review",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRVExMZEVmdHFxNXJoYWdyTEt3OWlWeEliRENyemJXSGNSeExwTDYtdjRTSXk0Rlg2eTFfZzZQZmhaQTRpeWJBeGp5Mi1ScDBkdXFkVDNhd1JKbHBDQVJlWDJCS25jSDQ4MV9wTEk5TzZtRjY1WlNHMA?oc=5",
-      "snippet": "Chain Drug Review",
-      "published": "2026-12-11T19:07:19+00:00"
-    },
-    {
-      "n": 3,
-      "title": "Sun Pharma Completes Organon Acquisition For $14 Per Share, Creating Top 25 Global Pharmaceutical Company",
-      "source": "Pulse 2.0",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWGY5UDRNNnJiT1BWYlFYc21ITjBMMGxYbk5yTlp1OTNSZmZoeTJGLWhLTll1WXRmR20tQzc4YmpZSnNERk5PdDY3YldsV1VZc0xhdmg1bGEySnUzSjRCOWpjUHhSMDlFckJlQ3JYRnplbEQwaFRzN1BMb3lSRGF3RFBrdDJZd0tzbzUzSEZ1bF90VF92VXVaZDhVa19vWGxqcmVLeFdhcGxjN0g2akxfaF9DRm9HNUpWd2FHMHpfQ1E?oc=5",
-      "snippet": "Pulse 2.0",
-      "published": "2026-12-11T17:11:16+00:00"
-    },
-    {
-      "n": 4,
-      "title": "Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity",
-      "source": "The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZUZhWmJxc1czVVAtaUZjT3pDTmhMQV8wNWJmazhCYWFYREhDMnA3SnlDZWhKdEZ0bDJ6THl3NWVWVVNDTmJ5Vm16V0g2ay10YlJXdFRpeWhhVE5iVkt6ZVlfRjVfRUxUTGVLZ19UVWQzX3c2RVJ2NzdJNWJlaFE5empGb2FXUnpWbndCNW1nN0ExbTU4dTRsNk5CTVNlWUlvYjRxYTJOang4ZkFrQW5FR29uOHJ6REx5M29oaUVmdDNvTHlabXBBTWlDdjVoNy10VGw1am9VM0JvUklPT1HSAd4BQVVfeXFMUGVGYVpicXNXM1VQLWlGY096Q05oTEFfMDViZms4QmFhWERIQzJwN0p5Q2VoSnRGdGwyekx5dzVlVlVTQ05ieVZteldINmstdGJSV3RUaXloYVROYlZLemVZX0Y1X0VMVExlS2dfVFVkM193NkVSdjc3STViZWhROXpqRm9hV1J6Vm53QjVtZzdBMW01OHU0bDZOQk1TZVlJb2I0cWEyTmp4OGZBa0FuRUdvbjhyekRMeTNvaGlFZnQzb0x5Wm1wQU1pQ3Y1aDctdFRsNWpvVTNCb1JJT09R?oc=5",
-      "snippet": "The Hindu",
-      "published": "2026-12-11T16:49:20+00:00"
-    },
-    {
-      "n": 5,
-      "title": "Sun Pharma completes Organon acquisition and delists it from the NYSE",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQVRiRm1lZU53RW1RQ0VDRXRRZVh2WGZQYzZZNVZ2RDRQY3M5eUlfZGdUZEJKdkJiTGRwR1pRbWpWM01LM0c5S2lUa2lub3FWTG5yQU5KdFUyX3JqOXhhaERURUJpOHlzdElxc3I0MVVZZXVEREVGZW9MTlNZa0F2SVZKTGN5X2hXbWN4RHdYUkJhZnI1MzRrWWJnZF9zdjY0MUloRUVaZzlCcjZNSU9YMzE0VEdmN3RxNmtGeXV0RUJ5Zw?oc=5",
-      "snippet": "MLQ.ai",
-      "published": "2026-12-11T14:32:31+00:00"
-    },
-    {
-      "n": 6,
-      "title": "Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company",
-      "source": "PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXRSS0toNUo3Wm1pRnQ2M1dpakd4M1dCX0dqSC0zTFdHOTg5VlZ3R0ZWMHpwSDFjRVBqS1dJeW8tTHl5UFNBMElza1lCRmFRdGRHZnktT3VNRDNzLUlrY2tOZVU2RUxRYzdVOHU0XzROWUNuWkdocGZmYWoyX245S3VrNDVJWm9mWTV6T2dwLXdSVk1DQzRYUVI4d2hVTlRMenk0aHVsNE1keVJuT2lCaVV3Mm9SWTRVTGppRVV4bjJuVzRidnhjeVpTTVlMMzR5SjlXRlIzRGFyNGxlTWVhUQ?oc=5",
-      "snippet": "PR Newswire",
-      "published": "2026-12-11T13:57:00+00:00"
-    },
-    {
-      "n": 7,
-      "title": "Kraken Parent Payward's FalconX Acquisition Collapses After $2 Billion Offer Rejected",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KRnZ4TllpWmY3NlhmOWJqbkVxeTNwcjgzbXhYeEtxc0JiLTZHdkF2cEhOR3h5dmNoNEY0UktHcERpaE50U0tNa210d2t1ajJUZ3h5d1Nkand2TUJNMnpRX0JUV0U1blZodUZlRm5SZU9pLUN6MVE?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-12-11T19:35:00+00:00"
-    },
-    {
-      "n": 8,
-      "title": "Kraken Parent Payward’s $2 Billion FalconX Acquisition Talks Collapse Over Valuation",
-      "source": "bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BczlNclFQT1pURFc1NEljbnE4dllJaGM2SGxwWjE2dDZzZzV4Q2IwTzB4RXlKWWRFQjFJMHltTWRxTF9pNjM5U1hzcEZINDZkaHlpVQ?oc=5",
-      "snippet": "bloomingbit",
-      "published": "2026-12-11T19:12:42+00:00"
-    },
-    {
-      "n": 9,
-      "title": "Payward’s $2B FalconX Takeover Bid Rejected as Broker Seeks More",
-      "source": "Coin Edition",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmlGYUVLNXdhaWE0dEx1dFRueVhUMUFUa2htYVFVRFpvclBfajEwQnpxTUFzcFdnRGEzSEZkTm4wZUFBRE9FWld4OThnbVhOQV9GanpoY1ZSUXViYzFPX1dKaVpRaVZ3QzlzTzBqUnN1c0t2WFpCcTY2bmxZdFZ6SC1BcU1iUERoLVNTNDVtSDVwNlllOFRvNXBsNFFySFVY?oc=5",
-      "snippet": "Coin Edition",
-      "published": "2026-12-11T17:24:04+00:00"
-    },
-    {
-      "n": 10,
-      "title": "Burtech Acquisition II Announces $1.555 Billion Merger Agreement with Lia Invest",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDhlSFdKbFpwYkNPVHZaSGNiQ2s5TVk5N19rT19Bb3JYdVRqUTNxNk9rLTNabG5wUVRDVjNzRC0wWmIyWFpaRXBLNkxpUGd1UUJJeVRzekpWSGZkYXpCREZLX3JXQUhnNXNTa1JmOHI1a3h0X2JfWXZzVjVlYzktQUkzWFBiRnhKNldJZXBqbjVNYzlNZ3RsUjQ0VkE1V2J4eHJ6T2ZyMHVrdGNhVHI0cmYzenRFMXJfOVRldkxyb2Y1b0k?oc=5",
-      "snippet": "Kalkine Media",
-      "published": "2026-12-10T22:25:13+00:00"
-    },
-    {
-      "n": 11,
-      "title": "Burtech Acquisition Agrees to Buy Lia Invest for $1.56 Billion in Stock",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdnRRZUtfZS1KT0FEbTZ6U19ZeHRUbi1MMUU3QTlqWERwSi1nZHFEQ0tkTXR5MG9rcUsxeEFoYzc3N0VaYnlPVldaZ3d3MmxGUC04SElfRlhSckgweUJWbGNicFVNNUNlMnhWbWVVRzdMekwtVWctM0p6Tmd5MXhjMm9Gc2pLRlFGcjBjWmk5dDFiWTJiVk16c1VKalEwV2YycGtydV9WZkhwRUpYeTRjNE5OUGxIUEsxM2N3NDFpNndLUzdOLTRYbWN3cUM?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-10T22:03:01+00:00"
-    },
-    {
-      "n": 12,
-      "title": "Burtech Acquisition Corp II and Lia Invest Announce Definitive Merger Agreement to Form Power Upp Inc.",
-      "source": "Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTGxhSHpOR1ZYSklmSlFvUDY4T3JEeXhuYlE5TzJOdERKRzA0alVVcWQ1TDlGZFNZYXBRcTdzR3BYSUFZZVVOVXc5ajRvVGRXTTJPaUxGTEZrZUVNMjhnalppNEpjV1JicmsyRGx5eXJzRnN5Z3MwWVBsRHhYUG1TYU9aODlCYTZ6TlRUQlIxa3pjbEd5TjB0QVZ1R0t6TFJiUHRfVVNUUTY3S0ZuU25FdnQwazkwaEtfU0JwWDBxbFh0NUFyMWNndEsycGcxOVZs?oc=5",
-      "snippet": "Quiver Quantitative",
-      "published": "2026-12-10T22:00:00+00:00"
-    },
-    {
-      "n": 13,
-      "title": "Burtech Acquisition Corp. Ii (Nasdaq Brkh) And Lia Invest, Llc (To Be Renamed Power Upp Holdings, Llc) Announce A Definitive Merger Agreement To Create Power Upp Inc.",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNdlJCTGs2LWp5MWZfZUVQcTYzcWNfUEphSHRrSmt0X1h6bXE4MjRCcGhLMENYVENkd1NRRkJTcy1RYW9aRGJTOHEtRDg2SG8xQnVLYk8wSDF1aXRVZUxqSGxVQjBaU2c3YWdZZ1VTNTR0dHVFWHVTR1pndFZsaU5sRlh0UGJEcGFqTzJDMG1DS1JCUW9Sdmp1NWZFMVJ3ZlFoTjQ4emV4YWp2cGFGblZzaGljSTVIYTY0YXBRbXBwQXZ3T0MwSEE0NkpnbkMyNHd5REVaaFkwQXdqQk9TN2VkRlo5eU5FcFpEMi0zRlBHcnZBb0U4YjhPSDhLaXdhUnN4OG9xdk5SQUItRU5DMW93U1Y3dll1NEVSNzJNdUdPd0Z1NE5aSFRQRHpkeHFpc09iUy0xSG9JSkhiTGpUVno1OTZLWS1FaVBBQXJmVw?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-10T12:16:28+00:00"
-    },
-    {
-      "n": 14,
-      "title": "Vanda rejects Bausch Health's $7 per-share takeover offer",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOExrdjZyZWZtX3piYk9qcFZZQzBwTTJkQkVpaUxrX2NRdGRiQ1EtWTc3Y0ZjNEkyQnQ1bTdueXBOSUdWS2tVTmd0TEU4a0J1Y3NxU3JzeGxzSFZPMUJyMVlnVlhBS1RLWnNTZ0FhWlB0R2htN2pLZ2lNU1BVN29aZVZKLUczODkzSzFiVTBqNHFxaExHMjB1ZHRZd08wSVRhVTUxdC0yQ05QSUE?oc=5",
-      "snippet": "grafa.com",
-      "published": "2026-12-10T21:31:00+00:00"
-    },
-    {
-      "n": 15,
-      "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdU1iRlJRSTVxeWNYOHhVWWdHYjdpdVpnbVRpR0J2bUhrbkFlSi1HRC1iRmllODJQWERZUFoteFRoc2FmZEJVTEZfZGlEQVVIZkpMaEhuSWhqZGcwWWdaUElRTWVpWWFodG5wZXYtQVBNN2FNa2ItbG9PT3NpSnlvQ1ZBQ0hQM0Z5Z1BrZnlMYlRnc2lCY3JRckNkMDBmaHdTd2tZcG15RXVHc2lh?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-10T19:42:32+00:00"
-    },
-    {
-      "n": 16,
-      "title": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health",
-      "source": "citybiz",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUpzcnVOZlFFaU53R1NwU3RCN2p1VmtBems4OTRDZ0ZPWkkwNWhsWnowSVNvd3RkTjRkYUlua20xQkh2LUt1c19KbXVHdTBxZHRvWTUzdnp4WHNLTUZQaWc5MFFndVRKRXRfMVdRXzBwWE0yZDRrQThHNnV2NUFwbC1DZFBsdVRLeVIwTHRzNUVsVzZTSmp6VnN2WVdVQ08yOThRaEc5ZGExS3FHWjVLNTJycDRNbklQU1F6dnFNbGwtRk9NZGo4eVhBTW40azhZbUxhaQ?oc=5",
-      "snippet": "citybiz",
-      "published": "2026-12-10T17:18:35+00:00"
-    },
-    {
-      "n": 17,
-      "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-10T16:43:00+00:00"
-    },
-    {
-      "n": 18,
-      "title": "UPDATE: Vanda turns nose as Bausch Health launches $455M takeover bid",
-      "source": "Fierce Pharma",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWFFZkZDeUhaa2ZKeHBtUUNSeEJaVDAyVDFwNjlMc0ctWHowLTFaYXVXS0VWOXkxTUZkQlR3ekZFeUl5Ml9wWDl0RElxRVFTZWYteHhfdEF2bEQzOGFEQUhzN0E5X1k1MnUybGpxZC0tU2JDMkYxUG9SNDVuSVVVcmFCTVBVc3FiMXBLaHRXbHBvYWFZZzM2UjAzTFljTkdjQ3NRWjdLZndDYVYzSVR5SA?oc=5",
-      "snippet": "Fierce Pharma",
-      "published": "2026-12-10T16:16:41+00:00"
-    },
-    {
-      "n": 19,
-      "title": "Vanda Pharmaceuticals Board Rejects $7 Per Share Bausch Health Takeover Bid",
-      "source": "Wisevoter",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkRmZExUeWIxNU9RWEFyRk9oUFp3V1FhcjFNVHVWV2VBMTZTYUtfUjZYRGQyNkppbVI1RTBhR21PLXBsNnBHdWdSN21rQWlWUG9VUmhWQXVKMGt2TnRHMGpxUnZuMUUyRUhLNFBMUnVpYXA5MnBFdXdxa29qOG1vUUl5Ri1ZZmRzV0E?oc=5",
-      "snippet": "Wisevoter",
-      "published": "2026-12-11T17:42:00+00:00"
-    },
-    {
-      "n": 20,
-      "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-12-10T17:36:48+00:00"
-    },
-    {
-      "n": 21,
-      "title": "Bristol Myers Squibb (BMY) Agrees $1.8 Billion Halia Acquisition",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEV5bEs4UVhjVXg0TU5fSG02dDhYRE1pV1k0aHhvUUV5M0tFVVVKWFFPWGZMaTFTRzBCSmxZTXBLQ25WU0RHdXFZaDFTemVFU2FacHcycEhOT0JkUjZIV0hhUVJ5Z3dqMXFFYVNQcWU2ajc5RlJndFFqLWhEdURKWm5YcDAwb3FJVUV3clhhSmdDYktRalln?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-12T02:15:00+00:00"
-    },
-    {
-      "n": 22,
-      "title": "Utah-based Halia Therapeutics to be Acquired by Bristol Myers Squibb for $1.8 Billion in Cash, Plus Additional Future Payments",
-      "source": "Utah Money Watch",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUWVTeHJPakloS0txclRVNWc2UU45VnFXMFk1akV4bHFweFhQWjhLdzB2ZGZfLXFSM2NWOVhETHdicUlNWmJnUUdndVNLTnhtdGpneThYX1M1Vl9DZkhiWjhUN19vQk5mRFZBM0JIZEpualV4YndlU29XYm1tN3FtWUhvQTBZSmt5eThYSHVBMlQzbnA5aEE3dVVjRnVVV1pWeGppOFN2N1NYeG5lS2RrcDNyVEczOVlYemNOSlN5NjY1YllBckxvWEh0TV9qaGM2TURjUWpidGFIc1RJUVBicmZsMGQtczhTR292Qg?oc=5",
-      "snippet": "Utah Money Watch",
-      "published": "2026-12-11T16:42:10+00:00"
-    },
-    {
-      "n": 23,
-      "title": "Bristol Myers Squibb to acquire Halia for $1.8 billion",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYmZOQ2YyODBuNnY3ZThSU1c5Rk1FRXF5VEYzSVVSSG16TS1Pc2RhaEdTWUh2Q1hYam5PbUNNdXFGSnp1ZW9xRFZIeVh0Z09JS2hPbm1vVlB4UzBQMDRBWFo0Ql9TUi0zMENlSnJqdTFJQ2hhTzhYUzZUWU1pcGtzRmY5QUpTRHY0M2xYY19kSG94clFTZlJKdk92YmtQTmJvSVE?oc=5",
-      "snippet": "grafa.com",
-      "published": "2026-12-10T16:28:00+00:00"
-    },
-    {
-      "n": 24,
-      "title": "Bristol Myers agrees $1.8bn Halia acquisition",
-      "source": "CASRAI",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdF9fdFluR3Y1bk01TTJEb21vbk5yVEZ4em1qNTB0MzFHNjNMRXE2dWJ3aGk2Q1RDcjFOODJVWjBpWlpDektUREIwMnFXS0FYQVJtMDN5ck1DWEEwc25pWTBudmpaUy1WWkRhSGFybk9RNnRpVDkzQkRlcEoybVIwY1dkX1o?oc=5",
-      "snippet": "CASRAI",
-      "published": "2026-12-10T14:08:48+00:00"
-    },
-    {
-      "n": 25,
-      "title": "Bristol Myers Squibb agrees to buy Halia Therapeutics for $1.8 billion",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHdPZWN1NU52ejdaUEhlYW00RGZyNFFmNklkYjFZOXJGWjI0clZXdVg2Mm9UVzdTV2RZNTZqblllbXN4NFZYdlpLR1JvaGs4Z3hBQ0NCbGs3dnplQlhpemg3eEFnQnd4NFR2RTFxT2dlVlhvRzdQNWhSbGFZTXNfbWJ1T2VQd0J0Z2s0TUwwYlItS2VRRjNMSEgzQUx5dUk5cXdYODBQTlVZc2pQZ21SdFpDdw?oc=5",
-      "snippet": "MLQ.ai",
-      "published": "2026-12-10T11:22:26+00:00"
-    },
-    {
-      "n": 26,
-      "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMlZZbFJPRmVZU0lVYTM3SjBOMXJfSXBVNTVxZXpaVGhoOHpWWGVoNTdZVUdPejNuTXpCQW5aZlFXRWxaS3dzUUZNbVNnX1NQbThMbThWWTFYaWo4VklycURRcVVIVWp2WWRONC1SdWR2SWF3WV90c05HYW1PdE1IRFY3NUFzU3MyNUY4SjR1X2lUcG9qV2dB?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-10T11:20:43+00:00"
-    },
-    {
-      "n": 27,
-      "title": "Singer Industrial Adds Southern Hose & Gasket for 4th Deal of 2026",
-      "source": "National Association of Wholesaler-Distributors",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVEhYNHhlTlNHQUV0d3NpVHU0OUpra0dRMG9VTU5qaVh5dXI4Z0NmYklSbjRKQVF0OTU0b2g4MndUbHBsSDlmdzQ1TG0xV0tQUU5WT0JjNU5ZYnRQRVItc0hOU1czVWJLRkVvUjVPVmpDUXpNODFGekdtR1U1SFVsbkh4TE9pSHoyelNRempuV3hXYWFlOTQ5MVdB?oc=5",
-      "snippet": "National Association of Wholesaler-Distributors",
-      "published": "2026-12-11T19:21:12+00:00"
-    },
-    {
-      "n": 28,
-      "title": "Singer Industrial Acquires Southern Hose & Gasket",
-      "source": "Industrial Distribution",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONjhYSzVDYXdYQnoweFNVUHd0Q3didVlGUkg1RjBqOHJzM3ZuTmlKdVc2RGdxZDdwbC1VRVBiazhCZUFYYXFweVdxc0FkLURYYjhlTXZqU1c3SlVTc1AtbWhkUUgtM2Y0RG9Pa1FNMVRSUXNiaFoyMFhUeTA0bkxZdzJwbDVQQU84RnRHTU1jT1Q3MlJNRy1jMjBpSl85and3RnFUWmJkYk9NZw?oc=5",
-      "snippet": "Industrial Distribution",
-      "published": "2026-12-10T21:35:55+00:00"
-    },
-    {
-      "n": 29,
-      "title": "Bird Construction Completes Acquisition of Kel-Gor to Expand Industrial Services Business",
-      "source": "citybiz",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVkN6eENTSzk4aWIxQWR4UW50dVhBejk0RVAtaXRIS1NMU0lodzNfeElLSDVuQ3Z3aEZIVXQ5Yy1XQ3RGXzdmTVNNZERYaER5Z1hZVVBrVTlNd3o3UUt2ZW9JYmZOaVFYOFB1OHVfcXM4UDNfcU9YQVZwcGlNelBITWlveXFfMThlSkNKYW1VTGNZOHZnYVJBQVhRWWVOYU1jRGhtalc3TUpFaDRMRWxIRUNmZmUxR0J4OHNyNWhWblhKTXlKbDh3?oc=5",
-      "snippet": "citybiz",
-      "published": "2026-12-11T19:02:51+00:00"
-    },
-    {
-      "n": 30,
-      "title": "Bird Construction Inc. (BDT) Completes Kel-Gor Acquisition",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbkxUM2kxTVNaNDRkdXRlLTNNN2paQkVmNl90bUM3V0REMDlDaElfaDg0Q1B0aW42YU5nd3h4bnVOdzRaUWNmZjkzd0ZsVmtnckV5bWQ0aXR0REw2cldVY1ZqSi1QUTUtV3BMTFQwS3NzM2toaHJqSGVlaTdjTnRmVEhJTjMxMHFlMUhob2xhcmNZSV9tamVHN0did09pc1BQSlk3UXVqR0pld25yYmM4MmtyY0w0NldJ?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-11T18:06:00+00:00"
-    },
-    {
-      "n": 31,
-      "title": "Zscaler Announces Acquisition Agreement With CrowdStrike | ZS SEC Filing - Form 425",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR180a3F0ejRKbGZMWXktVnJhaENqVy0yc0hHNUJlNm1HTDJfS1Vhc0ZxcndyQ3AwaWpNMDRjS3RqbWdra19DUzZIa2Q0QVNBcVYzS0NQZmFhZjdkbXByb2xKUm80U1hESUhhYnlKWlVqbUlSUFlfODl1d1ZXUEJrSWpzUkgxN0JXell6MGhLeXNIT0dIWmdVTnJEeVJRZ09HbjdNalhycnA5RzFQMEZF?oc=5",
-      "snippet": "StockTitan",
-      "published": "2026-12-11T17:05:16+00:00"
-    },
-    {
-      "n": 32,
-      "title": "CrowdStrike plans approximately $43.9 billion all-stock acquisition of Zscaler",
-      "source": "Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KbktKaXh5SFRnampxemNnS19KSFlic09HNk1KTS1vS2N2UF9LWmJwU3NlWHpjM1BtR2FrQnlOaGNER09haEptQUpCYmNlZll3eURxaE1mTUNDcGRiaFJBUi1Ja1dZbnpBUXkwNml5bDRPV0k?oc=5",
-      "snippet": "Crypto Briefing",
-      "published": "2026-12-10T21:32:14+00:00"
-    },
-    {
       "n": 33,
-      "title": "CrowdStrike Agrees to Acquire Zscaler in $32 Billion Deal",
-      "source": "cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9URmdldDJUZVl1Z0FJSXRfTTJhN1JmcV9uYVVWb1dyTFVsOUpaMXdzaVNKQ21IOGFaTVNXWWNBT2d4QlZZVzJlcllkaThFZGJMN3J0U0pTS0xjMnNkUDFOei1PRGV5ekFZamRaOXB1NA?oc=5",
-      "snippet": "cwibc.co.id",
-      "published": "2026-11-23T14:36:53+00:00"
+      "note": "Abu Dhabi group secures second extension for Kenmare bid [33]."
     },
     {
       "n": 34,
-      "title": "CrowdStrike Agrees to Acquire Zscaler in $43.9 Billion Deal",
-      "source": "Security Today",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObDlVenRzSlhqbWZPV0gzYkRHcEdpalJNYS0tWmQ3UThJcE1nT2REM1daR2ZlU0E1VnJRcFJEb3pZWXY0dTlCOXVDRlpGM2J5YmpuTkFvS3QwZnlRSEdZM1hYb0dReGxDYVZJVVFpTnFGUURzUWMtSkZCaGxwa2gzNHFRdjJaWk9qOWlCOUxseTZrZTNhbEttRzVDaXlhLW41V2NWQ0Y2TXotazN0LVBHZTdzV0hSbFQ1anpOaUx3?oc=5",
-      "snippet": "Security Today",
-      "published": "2026-11-23T08:00:00+00:00"
+      "note": "Tidewater Renewables Shareholders Approve Arrangement With Tidewater Midstream [34]."
     },
     {
       "n": 35,
-      "title": "CrowdStrike Agrees to Acquire Zscaler in $43.9 Billion Deal",
-      "source": "Security Today",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWmdpM2hXcVpWVDNwSnkzOURYYlZYTzhVbjF3RkVsS0w2aE5fUEoxUXktcUhmUlhKRy1mMFdaTzZQaS1oVHk5LXUyaUlEcTViZi1MdmpibklIb1ZoaWN4VlA4LU52ZDBYT0xic0FSZkw3UXo1UldGa2dWQld4UXZySjlKckdQUVAwdDFHcEloaGNTOUdiUHBSaVFXc0N3cUpOWHNZMG9HazFYRmxuU25rcWVma05WM3JBMVc5aTNGSkdrQWV6TGNSQ1lQbXlpOW8zX0FlZmd3?oc=5",
-      "snippet": "Security Today",
-      "published": "2026-11-23T18:16:12+00:00"
+      "note": "AD Ports Group To Delist From ADX On December 16 Following ADQ Buyout [35]."
+    }
+  ],
+  "brief": "AstraZeneca is acquiring Rhythm, an obesity drugmaker, for $11.2 billion, expanding its rare disease platform.\n\nAstraZeneca / Rhythm (Announced): AstraZeneca to Acquire Rhythm. AstraZeneca is acquiring Rhythm, an obesity drugmaker [1, 2, 3]. The deal is worth $11.2 billion [1, 2, 3]. The deal is worth $10.1 billion in cash plus CVR [4]. The deal is for Rhythm Pharmaceuticals, expanding AstraZeneca's rare disease platform [5].\nApollo / easyJet (Pending approval): Apollo and easyJet Deal. Apollo is set to acquire easyJet for £5.7 billion [15, 16]. The deal is expected to receive EU antitrust approval [11, 12, 13]. EasyJet shareholders have already approved the takeover [15].\nBritoil / SEACOR Marine (Announced): Britoil to Acquire SEACOR Marine. Britoil is acquiring SEACOR Marine for $9.50 per share in cash [17, 18, 19]. The deal is valued at $502 million [18]. The acquisition is expected to be completed soon [17].\nixigo / Yatra (Announced): ixigo to Acquire Yatra. ixigo is acquiring a majority stake in Yatra [21, 20]. The deal was announced on December 14 [21]. No further updates are available [20].\nIonic Digital / Nscale (Rumored): Ionic Digital and Nscale merger rumors. Ionic Digital and Nscale are reportedly exploring a merger [22, 23]. The talks between the two companies collapsed before a potential reverse merger was discussed [23]. The deal is still in the rumored stage [22].\nExpro / Baker Hughes (Announced): Expro to Acquire Baker Hughes' Subsea and Flexibles Businesses. Expro is acquiring Baker Hughes' subsea and flexibles businesses [24, 25, 26]. The deal is worth $3.5 billion [24, 25]. The acquisition is expected to give Baker Hughes a major stake in the deal [26]. The deal was first announced on December 13 [27].\nSaudi Arabia / F-35 Jets (Announced): Saudi Arabia to Buy F-35 Jets. Saudi Arabia has agreed to buy up to 48 F-35 jets [28, 29, 30]. The deal is worth $24.3 billion [29, 30]. The deal has been announced [28, 29, 30].\nJ.F. Lehman & Company / BNL Industries (Announced): J.F. Lehman & Company Acquires BNL Industries. J.F. Lehman & Company has acquired BNL Industries to expand its defense and nuclear manufacturing investments [31, 32]. The deal was announced and has been completed [31, 32].\n\nAlso worth knowing:\n- Abu Dhabi group secures second extension for Kenmare bid [33].\n- Tidewater Renewables Shareholders Approve Arrangement With Tidewater Midstream [34].\n- AD Ports Group To Delist From ADX On December 16 Following ADQ Buyout [35].",
+  "sources": [
+    {
+      "n": 1,
+      "title": "AstraZeneca to acquire Rhythm in $11.2 billion deal",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkJheHBWT2UzMklBcEdXNzFtRUF0TTR4MTRFdk5KMlpZQXlsWUJ2QVJSa0YyNk1QOHRFU0lRVnE0YjNFZi16S09fZ2VrUTMybzZ6a1BWelYzdkdrR0gzYXJOODlNaVNjTmlESm8xeDZRdlZnN2lUSzZlX2p3UGNtUUJkdkc1bVpvVkZ4bzZ4VURNcVdYSWN3MVd3eU8?oc=5",
+      "snippet": "grafa.com",
+      "published": "2026-12-15T07:50:07+00:00"
+    },
+    {
+      "n": 2,
+      "title": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion By Reuters",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUhnaXZVVklaMUFrajV6cTBXaEhPaG1BQTJucnlSNFppek90bXZKeU1YLTZEUGNwUWU2S052R3VsZXplWDdmampodmRaNTFrb041T1IyTVo2SkZWUTgxRWRrOXlUREtZSXl2UGVySnlSUXFsRGE0R1Azd1JxTk1qaXgwS3FqTGtKci1hUHhUaWM5bUFfRkZ6azlPdy1oaEt3MEpBUGhtMmVuajBhVFl5ejNDQkdabHB5VnRTUWs5UkRNT25SOVE?oc=5",
+      "snippet": "Investing.com",
+      "published": "2026-12-15T07:21:31+00:00"
+    },
+    {
+      "n": 3,
+      "title": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-15T07:16:42+00:00"
+    },
+    {
+      "n": 4,
+      "title": "AstraZeneca to Acquire Rhythm Pharmaceuticals for $10.1 Billion in Cash Plus CVR",
+      "source": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTBid2drRTBOdHNDU21UaUtoWjdrYVA2UXQxVVl5bkxMNkE1TThHTFVEYWFGbGtlMF9wQ1dUdjBGeEZ3bE1ocHluU1JmbnlOaHdhSE1pN0hMYW1fWWdmN1h6cjA4dm9pRTZFSHBKelJRcDlMZG1QU1Y3Z1BCMTJuMVp1Zld2b2hsTmNwLVR1bXVtZEdNbGJRODZ0VVlKMFZSQjRRdW9RRGNXUnRHdmczSWZlUDAxdw?oc=5",
+      "snippet": "Quiver Quantitative",
+      "published": "2026-12-15T07:10:00+00:00"
+    },
+    {
+      "n": 5,
+      "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMkRaNEhvU3BndTlNcllUVVotck5mTzl5cFF2b1VmaTNKTS1kTG4tRHN6eVYtb09lRGZiMmY1N1RRMVlKSjNWX0xqZmlrS3N6U2ZIMEFEanU5aklaTFpoTGNGWE14bVJkdERxakpmamU2Y0Foc2xLc0V6bEt6X0xDNDRGZklZM3RlcE1mdmZiQ002RUZQOVEwM1JIaFkxQnJJLUJzVWk3UEJDMFl4ZkxSYU44ZmhXVkFpeUt6TndHRlBCdw?oc=5",
+      "snippet": "Quantisnow",
+      "published": "2026-12-15T07:06:29+00:00"
+    },
+    {
+      "n": 6,
+      "title": "Rhythm Pharmaceuticals (RYTM) Agrees to $10.1B AstraZeneca Buyout",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGlIOEJXeFg1ZnV1N2l1V0l5dDMyR051XzcxeldXTGpvME5rakVYT1dsNGlHVDlkX2hMaThjUHVZMlg3MEEyTXBKNjUtanNyWGZOalhldWIwVkR4NVJKeE5kVjBmc2Q1VHYtOTlFdjBBVFQ0dnFzQWVPb3gza0pTMVNsT2thNHF5UTNXcDg3Q2Nkb2lkdmEzRWl4OHdIRF9zc1Bicmg4UEpvRVpCX1BYUEtQUGZHNjRJWExnRlBMNUV1Zw?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-15T07:00:00+00:00"
+    },
+    {
+      "n": 7,
+      "title": "AstraZeneca Nears $10.5B Deal To Buy Obesity Drugmaker Rhythm",
+      "source": "Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0pPdjQtdC1jbGZYRWZIUnk3OEhMMWdXWG92NVNpRzBqX1lzaDdGeEdhMDlUZDV0ajJrd0YzNzliWW5GMFBOM3ZBckIwX3dVa2RFOEwtR2h3R0lvZEF4cXk1cFIyUnV2T2Z0dk1hd1UxYVc0U2duYk5ILXlQVTRjaVVMdTFmU3FGNEw1ZVIxWmpZVzhjUlk1eEVwempPZENjcmpLM3VSSk9iSG1sOUs0LXNuLS1sLVBzQmRMb2g4VUgwNVlpMUE?oc=5",
+      "snippet": "Forbes Middle East",
+      "published": "2026-12-14T16:56:33+00:00"
+    },
+    {
+      "n": 8,
+      "title": "AstraZeneca in Talks to Acquire Rhythm for $10 Billion: Report",
+      "source": "Pharmaceutical Executive",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkYzMi1WR0FDQ0RINzZ5ZHhyaDNQaTdBZWNKMndEZl9wbm50UXJvU05rbjBCRUxKaF85dG8wYjZ2Mk1LeXdXWVpUY2ttN0dudlk2UUREZWdNbmNSZVE0a2otUFEzRFA5OXZYajdldV9VVklPOWZKeTBDQy1sb25aZ2dsbjJaS0dJ?oc=5",
+      "snippet": "Pharmaceutical Executive",
+      "published": "2026-12-14T14:40:10+00:00"
+    },
+    {
+      "n": 9,
+      "title": "AstraZeneca Nears $10 Billion Deal for Rhythm Pharmaceuticals, FT Reports",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUlZuYll3ekNzYjFNVE11akY1N0ZKN0tHdU90emJoaUcySk9oQ1JOS2JLcVRLcDRGMWpxelJVOV9aemlfZVZ5TTNTaGV2YjkxV2JSTFhOdV9NWVdtQU1qdV83Ukw4M1JzSG9NQ2dlcGxGdGQ0ZE9hTFkxb0dyUXpTdXJKOWI4RWhxbzE5aVhYQVl2TlF0MWVEeC1IalBXZXNOUVZZOVduT2xUa3ZHYzZyR1hRY3VjeHJXNDlDcmFsVHJvdHUzSmhwTGc1TEsyM00?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-13T08:55:15+00:00"
+    },
+    {
+      "n": 10,
+      "title": "AstraZeneca reportedly nears $10 billion deal for Rhythm Pharmaceuticals",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb2NtSmxQV1d1ZHd0Q2tEdzNlRlJBMUc5aU9fbWJmanRfRkc5amt6YVZ3dlU2UThBS19icVZxejdUSi1OVXFzcVZ2eFducmRpQ1NtS0xQUXlybHlVNG9odk84S2xxNG1qQ2kxYm5Vd1hIMThPeGFJOUswdHJHSHdoSjFuMGtaRFV4OVNQNmxNZkt6LWRIWFNoVVB2a1EtZDdHZW8tX05BMmVoZw?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-13T11:22:38+00:00"
+    },
+    {
+      "n": 11,
+      "title": "EU expected to clear £5.7bn Apollo takeover of easyJet",
+      "source": "Travel Weekly - Home",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDRpcktDSWw5ZlVKbWZydlUwYlI0MTVaREtCcGRRUlJVVG1PeVRCbVEwMzZoUlhsTDRxazdLV2pDeVBBRGhvNTlDQ0dfVjJYbEotbnlqVDFfcW5BOGE0MU5RX1F0M0FmQnMxMGhKNjVkYjJqNHV0eW5pUkFWdnVzZWphS3hTX0paaXgxcUtB?oc=5",
+      "snippet": "Travel Weekly - Home",
+      "published": "2026-12-15T06:12:00+00:00"
+    },
+    {
+      "n": 12,
+      "title": "Apollo’s $7.3 Billion EasyJet Takeover Poised for EU Antitrust Clearance",
+      "source": "PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGdySUthRzhVeWRfOFhTRnBjQnN6MmxwYlVCR2JnVFZicW9FYWlMMkRKaXBrWmNtUWpIWHRZTmZZM000LVhHTzJXT19uRTJiOUFUWWdiRGk1dTNNV0d6eUdQYzIzSXh0RldmMU1HSlR1N1FKUUtKNUJVYVhiRFF2NGxvdkgzVDctUldIc2toNDlJb3J1MlB1ZkFLaFNoSjY5alZkZlpEWQ?oc=5",
+      "snippet": "PYMNTS.com",
+      "published": "2026-12-14T19:19:32+00:00"
+    },
+    {
+      "n": 13,
+      "title": "Apollo’s £5.7 billion easyJet bid is set for unconditional EU antitrust approval",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZWdRblpoNFdEMnhzUlROd3dzZ2NLMldZWHQ5MEZLU2hHbVRvMXBZWUp5el9nWXgtQlBBRG8tQWVvSmNFZ3VhN2NWZjhRRE1KQjRKbHc1MDlibm56V0REQXhLTTd6Rkk2VXBkek5EMVF6OWNPNzZnMkdvRi1HUlhBOXRpR3Rob1BNTzNQT25HcS1UMVJENjNpV3Bn?oc=5",
+      "snippet": "Traders Union",
+      "published": "2026-12-14T18:11:39+00:00"
+    },
+    {
+      "n": 14,
+      "title": "Apollo's £5.7bn easyJet Bid Set for EU Antitrust Approval",
+      "source": "Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0xyM2lvemF0dDRycy1zNG1qRUt3QzY2VVctY3ljMHdRUGdKZjlhcU5NLUtLcnhhNi1KTmV6LXZoRm1TZTZhVFlNakNDc1ZqV0VpV25uWEh6cmtacFBWODdUWVdIaWZvN2kxNV9HZkw3RDFMNEdua0hsMl9jMHJiR0pfME9xc0I3Rm8tVnFKaDROZENhTzlHYk1EeHpzRGs?oc=5",
+      "snippet": "Global Banking & Finance Review",
+      "published": "2026-12-14T17:53:34+00:00"
+    },
+    {
+      "n": 15,
+      "title": "easyJet shareholders approve Apollo’s £5.7bn takeover",
+      "source": "InsideFlyer",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd096UXJNOTBJS0tLaVJCN3VROWdJcTV6cVJqdzl1TTR3ejdlY1U1bUZwSnRKSW4zRlltQTJ3ZnFnRUdWM1p3SW03MDNXMks5N3k0WjQ2MnItd0t1a0xNYjR2ZFJRMXNZVU9CQ2s2bm9WLTVuUWdiXzJoNmhjY2p3UWhZaXdmNHhvamp1MkVYRQ?oc=5",
+      "snippet": "InsideFlyer",
+      "published": "2026-11-15T15:39:09+00:00"
+    },
+    {
+      "n": 16,
+      "title": "Why Apollo's £5.7 Billion easyJet Takeover Caps Its Funds At 49.9% Of The New Parent Company",
+      "source": "Simple Flying",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlhWZUdYNzdHcVpSaU1lbkZ1UUpOWW1fMUJsQ1NfVGdYYnZfOFBsd1VqQ25FZVBnUVBZXzZXcy05T2w1VnhpeXd5NUl0ZDdhYURXd2VobHVwSXFLMGdmcERFTWlFNU9RaFR2RWNWeGdUYnJjcDhJNE5JX21kM3FjblhOUHZIZw?oc=5",
+      "snippet": "Simple Flying",
+      "published": "2026-11-20T16:00:19+00:00"
+    },
+    {
+      "n": 17,
+      "title": "SEACOR Marine to Be Acquired by Britoil for $9.50 per Share in Cash",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOalNyNkNtck81U0xpN3Rmcnd6VDJJUmlLRTVPc3hCTkZHdktFRjVobGMtT0lJbmZ3R0dLWl80dFZkSlU3RjNlOHZqdHBQWDBSNDV5d08zTW5GeThsY3RKdUs4SmszcFplMHRlc0tuLWJ6SWZQVjRtNVBLWnoweFJITlhyd2VTS3I2aHEwVG15YXh3Sm41Q1VBekFVeU5JWTNTc2RnM3U1d2VKakVKWDg2WDVHaUdLTTRjT0FJT2NPOXRyV3RBVi04?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-14T22:03:10+00:00"
+    },
+    {
+      "n": 18,
+      "title": "Britoil to Take SEACOR Marine Private in $502 Million Deal",
+      "source": "gCaptain",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUGoyeFJoR2VjUUhOYXF4dXlPMFh2ZEw5bjZoTFNNYzFfQmsyUDRBZXhWM0xRc2wwb0VHbXk2d045TkZPR25odjVzVWdQUDdjVTBQbUxROTUydzBfWTFRTlRjOV9oTExXOVk1R3doQmZNOFZaenJhU2U2aUxBaUM0SFI0OVp3Zw?oc=5",
+      "snippet": "gCaptain",
+      "published": "2026-12-14T21:31:22+00:00"
+    },
+    {
+      "n": 19,
+      "title": "SEACOR Marine Announces Definitive Agreement to Be Acquired by Britoil Offshore Services for $9.50 Per Share in Cash",
+      "source": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYURLb2dmQ2FHQWZZY0RZZVdRVjBrT2xUdUZlRFBGYzE5cURHWjJXR1AycWtnY0l6NThzc2JtT1dtSHdsUE5lMkM1QUZ3U04wOHYwNE1sN0Fpdlo1OW5Eb2JUclI1SXpveWVMZU1IbE55aEVuZVZGTlhCcjFBQm41Nm9vbTlNcE5JUjBvU3FSdEpSVGRZNk5nNXJpZ3l5eTZUTUJteUVMUEk4TkQ5aEFaNGRUaElrMTFObWJBRjh3VjFvUUpFTy1QWEI4RjdDeWRMUE02ZUlLNXgyQlQ5M3ZITXBmMGhldw?oc=5",
+      "snippet": "Quiver Quantitative",
+      "published": "2026-12-14T21:21:00+00:00"
+    },
+    {
+      "n": 20,
+      "title": "Yatra Shares Zoom 9.7% After ixigo Signs Majority Acquisition Deal",
+      "source": "Inc42",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeG54dXBiaExKQnM1WktydnhWam1hUWoxM1ExbzdGang4VVhqTEtiVFNhQ2pXRXhzMG8tSWdDYVBEQjN4eUxQR2dvOGJaRUhHcEpUNVdoZk1hMVZvOHJuMHp4bmhySi1HSzZGaGkwdnByT2xtbUtyLVZhakQycXFpR1ktT3lnSWR5UkM0VTFEVXhfRGM?oc=5",
+      "snippet": "Inc42",
+      "published": "2026-12-15T05:36:59+00:00"
+    },
+    {
+      "n": 21,
+      "title": "Major OTA consolidation: ixigo to acquire controlling stake in Yatra",
+      "source": "ET TravelWorld",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONGMteXJ3M0dJT1pld0RDRFNlLU5ZOXZMcEpCakhXeEtucFhkNmMxcWpETFpmS0YtSEJ5aF9kc2JyT1BEZkJuYURyM3BWWV9iWEtVTER6NUJCNmIxUUpKQWZXbnhkR0xZaTB4eGV2YlhhMmdIRG1JYUhsaXZwdWZIZDdVQ1BOVEllbzdYWDlrWGVWU3Ytcm4tUmJCbHhTZmVxXzNLRFk5MVFhZ3ZpeU9ydVo3LWQydmozWVc3SXVBY0pHTVlLTUphcmw1Z29ZWTVmeDVMYnVOUlJIcWt0U3N2OHBJNlk0TmRNR3BCMlJB0gHzAUFVX3lxTE5XaElLYmp6bkp4NDFFcW5nNVNkU2gtYU9JUFItRVoxbmFZSG0yTTY1ejFlWVdsZWQtdGlrVC0zR0hUU05IMkIyZjZZbkZxZVVPMEhRYXRTZzd3RGUyYjVEZkxBbnR0QVBzQTl0OTBhVmlxUnBldklPRkgza2RuLUlpYUQydWNQZWZPQjhLNmNDNDZGc1lhRlV1dTVvdmFMSHRmOVNTU29XazlOMmd4VzZiVUpNamdnMzBRbUgxY2FIWlVfTGl0dDFfa1BwWW1BUlRON1lidzFLNnBfMzUtQmNJb29qZTBKbEJUQVg3X2h5V1duMA?oc=5",
+      "snippet": "ET TravelWorld",
+      "published": "2026-12-14T21:29:11+00:00"
+    },
+    {
+      "n": 22,
+      "title": "Exclusive-Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say",
+      "source": "Durham Herald Sun",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1V1dlNnNQRkgtazhWcnEyU1dNTjIzUFZzWkRrOG1PM0RDejFFd0hEcDhlanJtVXRZWGVrTlRhbXVEYzhMdXR0RkMwdmJLX0k4TFdUT0NfQUh4aVhjRjh5NjAyM0NaYVlkZ0prUExR?oc=5",
+      "snippet": "Durham Herald Sun",
+      "published": "2026-12-15T00:01:08+00:00"
+    },
+    {
+      "n": 23,
+      "title": "Nscale Weighed Reverse Merger With Ionic Digital Before Talks Collapsed",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42c2NUMS1HTlZJTUVETVVFMjg3bE5Kd0RZYnljTlJ2d1UzcmdaT1UydjZlcW1FMzVCOTcwTDJrd3h6VC15T0Q2YjU1c25Dc3JsT01Kc25sSVJScHZtOFZidjJWQjhkQVl1a2NQb3pXcFdNY1ZKOEE?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-14T23:25:00+00:00"
+    },
+    {
+      "n": 24,
+      "title": "Expro to Acquire Baker Hughes’ Subsea and Flexibles Businesses for $3.5 Billion",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNekhBS19rTTl5ZFZlQnNodElrX2Z5UXNSNHFOaW1jVWJCSnpDOFVLcUZiaGhTTThaNFdYMFk1ekdCelZwVE16UkZMSkhzUE84Wkd3MUxrTEszTWswTTZyaGpjNm9IYzJ4M2hfbkFjLTRtRlc3LS1kQWpYb0YwOTU4dkNrR1F6Z0kxaFRaRUdNUWlkY3JtVEdxVUZCYXk4QUtrV0J1RE83YkxRVUZTX3hRNkNMRkpwNzd6NGV4eUladjFMenhxZGN6bEpEdC1uLVd5cTFJNW93?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-14T22:33:01+00:00"
+    },
+    {
+      "n": 25,
+      "title": "Baker Hughes agrees to sell subsea unit to Expro in $3.5 billion deal",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVh6aDZPSXFib1ZWYmNBZDZULXdFemhJUjdCQU5VUjdiQkU0M25qYjVENGZhaDN2bjh5NjJoSGFMY3o1S2J6VGhuaVhjMFRmMTJHTUxGOFdGaEUzRzlqWTB6Z0N5Vjkzd1dWb1BLU0ExUE9oNk05anRMYmxULTlZZWI0WVA1Y3ktTGJ6aHNsTEdsOV80QmYxbnZ1Xy1zZ1o4VF9LenU2V3djbHVCbFJN?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-14T16:20:25+00:00"
+    },
+    {
+      "n": 26,
+      "title": "Expro’s $3.5 Billion Subsea Deal Gives Baker Hughes a Major Stake",
+      "source": "finchannel",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOS0tFT0ljb3JmLWRXa0R4ZDNFeEJiU0RaamN4VkZhWmJfdEsxR0ZjRE1ySmRHT2c4NFN5UDJkUTMyYUpQQ3Y4ZHZzc0k4TF9jeVBVcHFVX2s5Z0k0Y2ItVHZyTnh1SXlMaDhDYklfLS1mNkdMQm1mQjhmZlE2cWZiTjRxMG5IazBieE9YQjJKVklYUzVGOUdKTHZMYmc3ckJVcmRydDJEeHdGR2FjS3ZfaFNLY2pQMVdmRl9EM293Sk9PUDluc0ZDb1dRNEotMEE4T3NzUHFUSQ?oc=5",
+      "snippet": "finchannel",
+      "published": "2026-12-14T10:05:41+00:00"
+    },
+    {
+      "n": 27,
+      "title": "Baker Hughes to Sell Subsea and Flexibles Business to Expro in $3.5 Billion Deal",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLTBVbEZIZWYza0FOajZIOXQ4SWdrZG80d1ZMdURmUE9BZVBDem9MdTNwaDYxUVNFT2pSYUpQam5Sc0VURkFMRGRldVBWd296WmxjZWZzNVROVWFQd3dVbGtpVFFickZJTEdtWDUwMWRZNElIUnJoWFlDWk8wZm9PYjBnTzlTNDdQWnVPeDRPZ3FlRG1ua2RlOWRGaW5OSkpqMWREUTYzUDlKYUVGeDlrTVQybm50REYySWpYSk16d2gzNHRTa0JZ?oc=5",
+      "snippet": "WSJ",
+      "published": "2026-12-14T02:49:00+00:00"
+    },
+    {
+      "n": 28,
+      "title": "Saudi Arabia Agrees to Buy Up to 48 F-35 Jets",
+      "source": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PeUsxMzdTUExOZWhpUFRtQS1yNzRlWmExZmRkSDJiZXlzWGMyS3Y1NC1PaUFRSF9sa1JKOHZGMEo0b0J3WFFYMEx5QnpEdGlFaURTWm10b19pOGdhSl9WLXhEX2ZtOVZPdlhhcmZkb19PNUh4NUF0Z0Vnd3RhZw?oc=5",
+      "snippet": "Briefs Finance",
+      "published": "2026-12-14T22:10:00+00:00"
+    },
+    {
+      "n": 29,
+      "title": "Saudi Arabia signs letter of offer for $24.3B F-35 deal with US",
+      "source": "Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT242QW4tMy1uaFhVLXF0ZmFvN3hRSlJkdi1OUHNpcnBkRlFXSUNVUi1MdWZXWkVZSVAzNElQZlNPdDBMcVpiT2tNUG9vak5CR0toM0NvZjBvU2lmdXdnTHBQZkVtNldnTHpOMjVldjNwanI2LVRwcnpqRklWNWRwVEE2enc2Z2xCT0lWMk5LZ3JvVHhRZEN2c3FSOGJaSldPS0ZXMA?oc=5",
+      "snippet": "Anadolu Ajansı",
+      "published": "2026-12-14T21:29:05+00:00"
+    },
+    {
+      "n": 30,
+      "title": "US Agrees To Sell 48 F-35 Fighter Jets To Saudi Arabia In $24.3 Billion Deal - Report",
+      "source": "i24NEWS",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVmFrWXc0N3R6R0Z3cFVNWUF0dVM1aXFDeHRHRnFra1MtMnVwS3NsTHVhWFl5eHRVeG1BckZ6MEw4OG14SC1ETnVlRFZMWW9nSTFxaGs3UXJfamJ4anVubG9PS3BNbVliUGVzc3lQY2FKbmpWdl9JQTVJdXFFcUcwX2VlSXhFOHA5WTk2V1UxRERBZzh4T21sUVdpM3YyR1VGT1U0TUwwMVVyemJRaS1EUVh2cjNMLXZnaWlOeWVzbnJrcGYxdkRuVmtSbm5BYmFQSzgzSnF3?oc=5",
+      "snippet": "i24NEWS",
+      "published": "2026-12-14T17:46:04+00:00"
+    },
+    {
+      "n": 31,
+      "title": "J.F. Lehman & Company Acquires BNL Industries To Expand Defense And Nuclear Manufacturing Investments",
+      "source": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeFpERmJFUGFyQU9oc3BIanRRTXIzNE9tVzRvaEZlTXRHelRtWG5iTGxLX0FPd3RRcjYwdEpqNEh3SmRTZmxtTG9ySkJLZjlNakVYX0hEa05KcmRLNExYc3RZZW5ZWi1PSFcyeHhlM3U0MGVfaEhKWk9NRThFc3NsMlJlNXVKUE1uV0hiOUhzVlpjNWlmUzZWalN0Y1pDZC16cjdiakFTbElQSFpxaDdQZW44T0JPZWFEMUE?oc=5",
+      "snippet": "Pulse 2.0",
+      "published": "2026-12-14T19:04:57+00:00"
+    },
+    {
+      "n": 32,
+      "title": "J.F. Lehman & Company Completes Acquisition of BNL Industries",
+      "source": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVNfN19HMVMzdUZDbWU2aUFBemphaV9OWDgtRXFHT21lTnlvNjdZMDRJR0ZxYkRUMm11Tm9FZnNIa3RJWUJvM0NtcHNqOWxQa1dkd2xRelF0ZTlIZGpXZXVqb3gxYkhBWkhaeUtabGZTVmk5S3Nwc1RUYjBNdGltcEtHR2xBS2lNRFVROFMyMEJ0Sm5sM0hVUmRRbzFKNUVqNGtZdVowYy1UME9pZ1J0cVA1b3E?oc=5",
+      "snippet": "PR Newswire",
+      "published": "2026-12-14T14:15:00+00:00"
+    },
+    {
+      "n": 33,
+      "title": "Abu Dhabi group secures second extension for Kenmare bid",
+      "source": "Business Post",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVlFGNEFxOGstMlMybHJEckNtQms3QU16YnlTeW9WM0ZuS1lZbnA2U3lWcm1sNVhPZ2UxcXlSOFZZeUNLZWlWczIxMjVoQjZKTkZTdWppak1aM2g5c0xGTUdzdHNtQnAtRTRsTHFQVVEwYWtnQmlCX3Y4Z0VDWjdlYlllTkRPTUtiTGNHVktMS00wUTNaODlYTA?oc=5",
+      "snippet": "Business Post",
+      "published": "2026-12-15T08:03:23+00:00"
+    },
+    {
+      "n": 34,
+      "title": "Tidewater Renewables Shareholders Approve Arrangement With Tidewater Midstream",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLU90NFpUWHhReTcwdWlJTWFFRVBQUldZekhqWGNTTWhOaXRVMnRnVUZOR2JJY1daaVluQUpINmdMRWFUZC1XUWhpbExrR1BxeEROWFZCR2xUa05UOTVPdkhiMi00ZnJUUzZYT21nSGY3b3hnSkg3bDhNMjhjUWh3TlEtX2VpWVJjZU5BbWR6WjhlSTJBMDBVLXBEcEg5OG5FeEw5QlE1VW1ERS03THJzMjU2cDFPZmxoMzVfUXUzNXVuMGFyd28yall3?oc=5",
+      "snippet": "TipRanks",
+      "published": "2026-12-15T07:05:36+00:00"
+    },
+    {
+      "n": 35,
+      "title": "AD Ports Group To Delist From ADX On December 16 Following ADQ Buyout",
+      "source": "Forbes Middle East",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORnRNdVplVE9XdWhuMVBlMmpyeThibzRuVEtQWlUtd3BzZlc1b2Yyb3B5SExoM3dXWmVTamRlMUtNNGxkSmgtVTh6UE51cW5TTTA2S3hOaE8xVEFpZ1pqZ0V3UENDN1VDTzVHZHo5X25jUzJCUWlidUZocjNHdUdnWXhfMVAzZl9vZ2drcGZNNzZVeFhFR1NNNTBRMjhLUnJrSzZzSy1HOTVYdDhNNWhMVXFQTVJHbXJ0?oc=5",
+      "snippet": "Forbes Middle East",
+      "published": "2026-12-15T06:45:12+00:00"
     },
     {
       "n": 36,
-      "title": "CrowdStrike Agrees to Acquire Zscaler in $43.9 Billion Deal",
-      "source": "Security Today",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWThPcHNybUtpYThYVVgxWFhrQVpMdm5jMjBXUEdzUlJseHo2d3MybS1mT1ZrZVJYbUlmeWhlMDFjZjRxXzY5RXFNT2lQOHdPRVRvdHpKdUpraDFXb3ljbk9IOUE1bnJLX3ZueWNRaklwYzdZeEZHWjN6cXlLM0RuQlU5cUloMGlkVkIyNW1BNVBSRTdWLTlpNUZYRWFMUEhpc3F6U1lDYWtqMng3?oc=5",
-      "snippet": "Security Today",
-      "published": "2026-11-23T18:16:12+00:00"
+      "title": "Polaroid Purchase Closes",
+      "source": "PEI Private Equity",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZHA2eXVwZHpPTXJRTXVvOGgwTHZoTzNJdFJuSlRVTWdyMWdybHQzWW5tSk9YNUpuMGFIZU54NTQwQWplUUN2aG94ZmpLQk9wMmxHUUFRcDFqd095cjNNRnNBUmg3Tm5fcWgxeGJaYnd2OGY5MTVB?oc=5",
+      "snippet": "PEI Private Equity",
+      "published": "2026-12-15T06:42:38+00:00"
     },
     {
       "n": 37,
-      "title": "Zscaler Announces Strategic Merger Agreement with CrowdStrike",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUXR4WDNmem1JeVZfWDBVQmUtdTJ6cEwyY2JLV1dHaGZiZlFOZE04Qk9sRHRKMW5nM2VyQzNTVWZ5QlJOVjRqRi15VUgxS2dKcW9xNnpfampmRVdacThkY0g5S0U4Ql9mZVlxUERHSzNHLXdHUzM2Z0g4SzViSUdHQ20xN24yMmlQYjZnbm5IU2FmNnpPVm41c0x0YmlsY0YtSVpRTi11bTNybTlRMTlGaGt1RG51dDM1ZkpLNG02RXlEOXpkQ0dHQ243N3NkYjFMMExDdVg0b1RBdw?oc=5",
-      "snippet": "The Globe and Mail",
-      "published": "2026-11-24T15:35:49+00:00"
+      "title": "Adven enters Polish market with biomass CHP plant acquisition",
+      "source": "Bioenergy Insight Magazine",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOUhadDgtN0twZ01OZ3ZWZndhQjMtMmlUSDVKQ0ZoN2ppZGNhNzNwN3dNWks4RTVrX21GTVA5WXRmc1JjVm9YeHVSY3dkV0twdFluN09TOFF6b01lUDR0V01CZHFMa1dST3hrN3VabHhnbnFOQVg5bGlpRlNpRlk2dG5CQWh0VmI2STF6ZnJST2Q1eWJZcXRQSkszWENpZDA?oc=5",
+      "snippet": "Bioenergy Insight Magazine",
+      "published": "2026-12-15T06:21:34+00:00"
     },
     {
       "n": 38,
-      "title": "CrowdStrike to Acquire Zscaler in $43.9 Billion Deal",
-      "source": "SecurityWeek",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVFRtTlFHMk4tLUt1RVU1ZXdJaGVtOE5Tc0l0bEhmVzhPNndya1k2aWVhbXY4eVJrSTdNY3l4cHp2RDZYakE1SE40czRNck9oYmdiMEM5dE1IT3BpVWN5bkt3dzJxcjZ5a2t2S0szMEE0N0hxSW5qUFhtejBoQXl6dDNXb1RnQnR1?oc=5",
-      "snippet": "SecurityWeek",
-      "published": "2026-11-23T11:31:44+00:00"
+      "title": "Leonardo could turn Iceye’s Avio takeover into a strategic partnership",
+      "source": "Decode39",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM2pSdXBxUDRGaFBCRUotZkN4Q3hZOFlCdDU3ZndFbmpmR0JBZ2x0LTBSUHFiclBsYW5NSUkwNlBFc3llTVZiQm9pNUpJbXJLd0pzRDJfenJuSG9BcmlsbmtCaE83cHA4eUlRdXNvUHpWeFY4TWRGdjJqQ0lOcGFoSENYNVZBbk4yeE94LUh5a3Z0UGpRdjRDMl9ZLWpHZw?oc=5",
+      "snippet": "Decode39",
+      "published": "2026-12-15T05:50:03+00:00"
     },
     {
       "n": 39,
-      "title": "Pinnacle Medicines Takes Its Oral Peptide Push Public in Reverse Merger With Artiva",
-      "source": "MedCity News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaEthY1FDS252LWFzUUFDOFhwVFJMdmRRN20tZG1lSERhV1dDdGhER2wyOWJPOXBwVWRmRENnUEd6S19GQ0tvQkhoOFBuenVLdEg1XzJDdndDTmgyN3JiVUxuT3l4ZzFrNVJFb195MldzMkhOc1l6aVhkV09NZFNxZ051WDViZXRSSXZabHdxMlFTcUhsYXFqN0ZsM3h0MHlLSHZDX001eTFZbWE3aV9HdWUzTEtpaVJXSEVVcw?oc=5",
-      "snippet": "MedCity News",
-      "published": "2026-12-12T01:17:16+00:00"
+      "title": "Sportsman’s Warehouse Agrees to Acquisition by Great American Outdoors Group",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMDAtS3o1M2hpVjY0dUJHbFVGYnFrbjF0Y0VHZDFYWjZGMzRyM0d2bDdDNjdsZ0pySFI4YUM0YzFJRTQtQ2RsUHFxazl5VnVBbG84VWozTEdnTV83RnZ2ZXpqMThmOW1FSFRyWjR6VkFfTEd4dm1NS1dHeGJyUnZlM21GLTZJZ1hTSEFKVWxRcndUUlNrNk9GTlAyaUZxanJ1N2hPbGd2c2hIQnUtZjlfcEE1OGZ6QlhvbERtNnI4UExRQzU4VXc?oc=5",
+      "snippet": "TipRanks",
+      "published": "2026-12-15T05:39:42+00:00"
     },
     {
       "n": 40,
-      "title": "Perimeter Group Set to Join S&P SmallCap 600",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYUtzQ24yak9lWXRvWTFETjNUT2VhQU1HX2l3em5Bc0lHLU02MUlEci00T1NvWHFyUFNOVVh4VU94SzFaUWIwMmgwVjNFQk5vLXQ1RHlhdG9ldzlZbkRnNmxDNFdTZFFKWXpXaTQ2S0dpdllhdW11bUNTYkE5OUl5eGp4dDJaeEh3ODVfMXcxbw?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-11T23:17:52+00:00"
-    },
-    {
-      "n": 41,
-      "title": "Tesla-SpaceX Merger Talks Are Over—for Now",
-      "source": "Autoweek",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRFVBbnkzM3pNeGlON1pzVnNmWG9scUdhQnVuOTZHNUZZLXQwSloteV9iUE10N2hvZjhFdHJfbTFUWS1MZzZZbVdMQnl4UkxYTG5wUEtlUEV0ZHRsZU1ONEhtTFh1SkFXRGgzb3A5S092S0JCTDlWUGRzdlRSNk9MTm03QTdRV1R4UlE?oc=5",
-      "snippet": "Autoweek",
-      "published": "2026-12-11T20:10:00+00:00"
-    },
-    {
-      "n": 42,
-      "title": "Agilysys to acquire Kappture to expand sports venue business",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTDZMcGowVnRyQnRBVkRwSTl0cFk5SXJvQng5NzVEaWZiMWVELS1ZYnZmUDFrTE5XUE9kSU5TWmxTM1p5c0d2X2p6T1Z4eTNKb083cjhMeUY3WFJZaE5QMmowTHlKMXA5WkN6T0RsV29kaGhKQU5kY21oTWJlZWZod3dLaG9kc3pOQjBJZzYyZV9sNzk0MEg0cQ?oc=5",
-      "snippet": "grafa.com",
-      "published": "2026-12-11T18:31:00+00:00"
-    },
-    {
-      "n": 43,
-      "title": "Ovintiv To Acquire CSV Midstream For $1.2 Billion To Expand Montney Natural Gas Infrastructure And Cash Flow",
-      "source": "Pulse 2.0",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYktIRlh5cnowMkZYSlVXU3dZS0ozUHBnNFQyNEpCWlU2NjBza1didmxvN0dyRWdEOGttZ0tRa0xJMXFGNG9xQ2ZOWGMyRHNqX2VSVGlXTXFWWlBSYkFCWjdvOGJSeGtIa0lqZHdIS1N6bHNVbjItVTVPa3d2dHRLWmNBOUx3eFRiZDE0bjNIQ0xEejA4anN2MzdvajBGeUIyTl9WdTFYSjlMWWZlLTZfVzFHYjNMVHVLVkJpRlk5bW5QZWQ4NGc?oc=5",
-      "snippet": "Pulse 2.0",
-      "published": "2026-12-11T18:02:32+00:00"
-    },
-    {
-      "n": 44,
-      "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmZPbXpaVFUzanZjTVVMT25CWGJPMXNtZmstZ3d2VXoxbV92X3BhZzBpdGFCOHhTeGNQTFNqNU42emt5TXdTS0ZRV1lxczVCRzlYY2ZnMWdoWHFmdmkwcDMwdTU0WHVCZzlqcjVhS2tfT2N6d1pGNHJQaUxWWnNfZGRKQW53eE8yWk16UnQxVDdoTFFKeWhFYWJUUFMwZlVLdmo1ZjB6M05RVHdoM0lZOdIBtgFBVV95cUxOQ1lMYzRMcmJucTItT2tJN1JLVFBZM3FqdHFkeXJpa2dvN1ByX0JqdEp6XzNVTkJpcnUxWmRxMEVCT2VEeGJzLS10Qk9OTUF5UEVKcURFZFE2YU9Xd3pPOWFqM3hpRzh2b2MwODQ1RTBZeEJ0c2QxRGtwYmwyNTVVTkVCVTRFbFN4ekxsQ0hpS2xCN2otejRJR0NUa3pUMmcydGJxRkZEY2NzaUg1cE95Ykg0bHQ0QQ?oc=5",
-      "snippet": "CNBC",
-      "published": "2026-12-11T17:56:45+00:00"
-    },
-    {
-      "n": 45,
-      "title": "From Fiber to Nursing Beds, Five Companies Sign Deals Worth Billions in Three Days",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQk0wUXB0N2k4eXU2Tkh6dERlYUxoZ0o5QTNyTUpXNWJLU2dXYUliV2U4aXRQLWlGN0xwd25fZTNhZFZ4eXljLTZoV0tzNEpteVlDLTc4bzdQLVZmOEowajl4S25xUl9DdEhVS2dmZTJ6UlQwQW80WU1KVE5nZHhmN2E5S2k1YkNxSTNIU2l4cGloWVBDendMVVo5OXRoLWwyeEI2OHdkMlYzRWE0ZXBfbzZ5VU9xMXZCVlZPRUR1ck1TSEtyb0UzVG9TemxhXzRhcG0wVDNmT2N3RWVEcnBsTnBUb0VjaFRyTjlCYXIteEduQQ?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-11T17:54:00+00:00"
-    },
-    {
-      "n": 46,
-      "title": "Texas Pacific Land agrees to buy EagleRock in an all-stock deal worth about $3 billion, Reuters reports",
-      "source": "Digg",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPamhWaFpYNE00RUxDNE1BQU5nWExvRG5vbWNWZk9IR3BYdDN3c1FIMVl1eENYUlFnblNLM2VYY0hNS0h2b1o1SkJ2dXVmbGJ5Smc?oc=5",
-      "snippet": "Digg",
-      "published": "2026-12-11T17:53:22+00:00"
+      "title": "US Private Equity Barons Are Running Rings Around London Again",
+      "source": "Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0dYMGtUSVUxQTY1VmtRQnJha012bk5IUWpWbjVidFYxQTdQUjFaY1F3RWtBUzRBYWEwQ2FqRzA2SEhvSDJoaFZjYW5uVmxEZndZMmQyci04dVV5Q1FEQkpaRTNSckRjSS1BR1FkeE5Jc0lJQ0hIOEh4VS1RWW1HeDAwbWNILTFhRDViZEFpQXpOS0ljdUl4YkFFR2k4RmdYci1FUV94bmVRU0c3d0V4QURvYw?oc=5",
+      "snippet": "Bloomberg",
+      "published": "2026-12-15T05:00:00+00:00"
     }
   ],
   "cited": [
@@ -709,14 +665,9 @@
     3,
     4,
     5,
-    6,
-    7,
-    8,
-    9,
-    10,
     11,
     12,
-    14,
+    13,
     15,
     16,
     17,
@@ -735,211 +686,179 @@
     30,
     31,
     32,
+    33,
     34,
-    35,
-    36,
-    38,
-    39,
-    40,
-    41
+    35
   ],
   "invalid_citations": [],
-  "example_prompt": "Deal: Sun Pharma and Organon.\nStage: Completed.\n\nHeadlines:\n[1] ETPharma, Dec 11 06:21 PM ET: Sun Pharma closes $11.75 Bn Organon buyout, eyes $350 Mn in synergies over 4 years\n    ETPharma\n[2] Chain Drug Review, Dec 11 02:07 PM ET: Sun Pharma completes Organon acquisition\n    Chain Drug Review\n[3] Pulse 2.0, Dec 11 12:11 PM ET: Sun Pharma Completes Organon Acquisition For $14 Per Share, Creating Top 25 Global Pharmaceutical Company\n    Pulse 2.0\n[4] The Hindu, Dec 11 11:49 AM ET: Sun Pharma completes $11.75-bn Organon acquisition, creates a top 25 global pharma entity\n    The Hindu\n[5] MLQ.ai, Dec 11 09:32 AM ET: Sun Pharma completes Organon acquisition and delists it from the NYSE\n    MLQ.ai\n[6] PR Newswire, Dec 11 08:57 AM ET: Sun Pharma Completes Acquisition of Organon, Creating a Top 25 Global Pharmaceutical Company\n    PR Newswire\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: AstraZeneca and Rhythm.\nStage: Announced.\n\nHeadlines:\n[1] grafa.com, Dec 15 02:50 AM ET: AstraZeneca to acquire Rhythm in $11.2 billion deal\n    grafa.com\n[2] Investing.com, Dec 15 02:21 AM ET: AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion By Reuters\n    Investing.com\n[3] Reuters, Dec 15 02:16 AM ET: AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion\n    Reuters\n[4] Quiver Quantitative, Dec 15 02:10 AM ET: AstraZeneca to Acquire Rhythm Pharmaceuticals for $10.1 Billion in Cash Plus CVR\n    Quiver Quantitative\n[5] Quantisnow, Dec 15 02:06 AM ET: AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity\n    Quantisnow\n[6] TradingView, Dec 15 02:00 AM ET: Rhythm Pharmaceuticals (RYTM) Agrees to $10.1B AstraZeneca Buyout\n    TradingView\n[7] Forbes Middle East, Dec 14 11:56 AM ET: AstraZeneca Nears $10.5B Deal To Buy Obesity Drugmaker Rhythm\n    Forbes Middle East\n[8] Pharmaceutical Executive, Dec 14 09:40 AM ET: AstraZeneca in Talks to Acquire Rhythm for $10 Billion: Report\n    Pharmaceutical Executive\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "Sun Pharma / Organon",
-      "query": "Sun Pharma Organon acquisition merger deal",
+      "deal": "AstraZeneca / Rhythm",
+      "query": "AstraZeneca Rhythm acquisition merger deal",
       "hits": [
-        {
-          "n": 3,
-          "similarity": 0.845
-        },
-        {
-          "n": 6,
-          "similarity": 0.836
-        },
-        {
-          "n": 4,
-          "similarity": 0.83
-        },
         {
           "n": 1,
-          "similarity": 0.828
-        },
-        {
-          "n": 5,
-          "similarity": 0.825
-        },
-        {
-          "n": 2,
-          "similarity": 0.807
-        }
-      ]
-    },
-    {
-      "deal": "Payward / FalconX",
-      "query": "Payward FalconX acquisition merger deal",
-      "hits": [
-        {
-          "n": 9,
-          "similarity": 0.771
+          "similarity": 0.864
         },
         {
           "n": 8,
-          "similarity": 0.761
+          "similarity": 0.84
         },
         {
-          "n": 7,
-          "similarity": 0.76
-        }
-      ]
-    },
-    {
-      "deal": "Burtech Acquisition II / Lia Invest",
-      "query": "Burtech Acquisition II Lia Invest acquisition merger deal",
-      "hits": [
-        {
-          "n": 10,
-          "similarity": 0.892
-        },
-        {
-          "n": 11,
-          "similarity": 0.856
-        },
-        {
-          "n": 12,
-          "similarity": 0.801
-        },
-        {
-          "n": 13,
-          "similarity": 0.797
-        }
-      ]
-    },
-    {
-      "deal": "Bausch Health / Vanda",
-      "query": "Bausch Health Vanda acquisition merger deal",
-      "hits": [
-        {
-          "n": 17,
-          "similarity": 0.838
-        },
-        {
-          "n": 18,
-          "similarity": 0.827
-        },
-        {
-          "n": 14,
-          "similarity": 0.823
-        },
-        {
-          "n": 19,
-          "similarity": 0.802
-        },
-        {
-          "n": 16,
-          "similarity": 0.798
-        },
-        {
-          "n": 20,
-          "similarity": 0.794
-        }
-      ]
-    },
-    {
-      "deal": "Bristol Myers Squibb / Halia",
-      "query": "Bristol Myers Squibb Halia acquisition merger deal",
-      "hits": [
-        {
-          "n": 23,
-          "similarity": 0.89
-        },
-        {
-          "n": 21,
-          "similarity": 0.866
-        },
-        {
-          "n": 24,
-          "similarity": 0.861
-        },
-        {
-          "n": 25,
-          "similarity": 0.847
-        },
-        {
-          "n": 22,
-          "similarity": 0.841
-        },
-        {
-          "n": 26,
-          "similarity": 0.824
-        }
-      ]
-    },
-    {
-      "deal": "Singer Industrial / Southern Hose & Gasket",
-      "query": "Singer Industrial Southern Hose & Gasket acquisition merger deal",
-      "hits": [
-        {
-          "n": 28,
+          "n": 4,
           "similarity": 0.833
         },
         {
-          "n": 27,
+          "n": 6,
           "similarity": 0.822
+        },
+        {
+          "n": 9,
+          "similarity": 0.815
+        },
+        {
+          "n": 10,
+          "similarity": 0.813
         }
       ]
     },
     {
-      "deal": "Bird Construction / Kel-Gor",
-      "query": "Bird Construction Kel-Gor acquisition merger deal",
+      "deal": "Apollo / easyJet",
+      "query": "Apollo easyJet acquisition merger deal",
+      "hits": [
+        {
+          "n": 15,
+          "similarity": 0.799
+        },
+        {
+          "n": 12,
+          "similarity": 0.789
+        },
+        {
+          "n": 16,
+          "similarity": 0.777
+        },
+        {
+          "n": 11,
+          "similarity": 0.754
+        },
+        {
+          "n": 13,
+          "similarity": 0.737
+        },
+        {
+          "n": 14,
+          "similarity": 0.732
+        }
+      ]
+    },
+    {
+      "deal": "Britoil / SEACOR Marine",
+      "query": "Britoil SEACOR Marine acquisition merger deal",
+      "hits": [
+        {
+          "n": 17,
+          "similarity": 0.852
+        },
+        {
+          "n": 19,
+          "similarity": 0.839
+        },
+        {
+          "n": 18,
+          "similarity": 0.835
+        }
+      ]
+    },
+    {
+      "deal": "ixigo / Yatra",
+      "query": "ixigo Yatra acquisition merger deal",
+      "hits": [
+        {
+          "n": 20,
+          "similarity": 0.812
+        },
+        {
+          "n": 21,
+          "similarity": 0.803
+        }
+      ]
+    },
+    {
+      "deal": "Ionic Digital / Nscale",
+      "query": "Ionic Digital Nscale acquisition merger deal",
+      "hits": [
+        {
+          "n": 23,
+          "similarity": 0.806
+        },
+        {
+          "n": 22,
+          "similarity": 0.805
+        }
+      ]
+    },
+    {
+      "deal": "Expro / Baker Hughes",
+      "query": "Expro Baker Hughes acquisition merger deal",
+      "hits": [
+        {
+          "n": 24,
+          "similarity": 0.802
+        },
+        {
+          "n": 26,
+          "similarity": 0.78
+        },
+        {
+          "n": 25,
+          "similarity": 0.769
+        },
+        {
+          "n": 27,
+          "similarity": 0.764
+        }
+      ]
+    },
+    {
+      "deal": "Saudi Arabia / F-35 Jets",
+      "query": "Saudi Arabia F-35 Jets acquisition merger deal",
       "hits": [
         {
           "n": 30,
-          "similarity": 0.845
+          "similarity": 0.823
+        },
+        {
+          "n": 28,
+          "similarity": 0.811
         },
         {
           "n": 29,
-          "similarity": 0.831
+          "similarity": 0.731
         }
       ]
     },
     {
-      "deal": "Zscaler / CrowdStrike",
-      "query": "Zscaler CrowdStrike acquisition merger deal",
+      "deal": "J.F. Lehman & Company / BNL Industries",
+      "query": "J.F. Lehman & Company BNL Industries acquisition merger deal",
       "hits": [
         {
-          "n": 33,
-          "similarity": 0.88
+          "n": 32,
+          "similarity": 0.876
         },
         {
-          "n": 34,
-          "similarity": 0.88
-        },
-        {
-          "n": 35,
-          "similarity": 0.88
-        },
-        {
-          "n": 36,
-          "similarity": 0.88
-        },
-        {
-          "n": 37,
-          "similarity": 0.879
-        },
-        {
-          "n": 38,
-          "similarity": 0.871
+          "n": 31,
+          "similarity": 0.87
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 209,
-    "headlines_new": 110,
-    "index_size": 2329,
-    "deals_found": 40,
+    "headlines_fetched": 198,
+    "headlines_new": 192,
+    "index_size": 2355,
+    "deals_found": 38,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19

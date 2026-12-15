@@ -329,6 +329,13 @@
    "found": 40,
    "new": 5,
    "cumulative": 255
+  },
+  {
+   "date": "2026-12-15",
+   "shown": 8,
+   "found": 38,
+   "new": 7,
+   "cumulative": 262
   }
  ],
  "deals": {
@@ -1691,9 +1698,9 @@
    "acquirer": "Apollo",
    "target": "easyJet",
    "first_seen": "2026-11-12",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-12-15",
    "stage": "Pending approval",
-   "value": "\u00a35.7 billion",
+   "value": "\u00a35.7bn",
    "usd": null
   },
   "hancock whitney|trustmark": {
@@ -2684,11 +2691,68 @@
    "stage": "Announced",
    "value": "$43.9 billion",
    "usd": 43900000000.0
+  },
+  "astrazeneca|rhythm": {
+   "acquirer": "AstraZeneca",
+   "target": "Rhythm",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "stage": "Announced",
+   "value": "$11.2 billion",
+   "usd": 11200000000.0
+  },
+  "britoil|seacor marine": {
+   "acquirer": "Britoil",
+   "target": "SEACOR Marine",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "stage": "Announced",
+   "value": "$502 Million",
+   "usd": 502000000.0
+  },
+  "ixigo|yatra": {
+   "acquirer": "ixigo",
+   "target": "Yatra",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "stage": "Announced"
+  },
+  "ionic digital|nscale": {
+   "acquirer": "Ionic Digital",
+   "target": "Nscale",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "stage": "Rumored"
+  },
+  "expro|baker hughes": {
+   "acquirer": "Expro",
+   "target": "Baker Hughes",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "stage": "Announced",
+   "value": "$3.5 Billion",
+   "usd": 3500000000.0
+  },
+  "saudi arabia|f 35 jets": {
+   "acquirer": "Saudi Arabia",
+   "target": "F-35 Jets",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "stage": "Announced",
+   "value": "$24.3B",
+   "usd": 24300000000.0
+  },
+  "j f lehman company|bnl industries": {
+   "acquirer": "J.F. Lehman & Company",
+   "target": "BNL Industries",
+   "first_seen": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "stage": "Announced"
   }
  },
  "totals": {
-  "deals": 255,
-  "with_usd_value": 131,
-  "usd": 1062686700000.0
+  "deals": 262,
+  "with_usd_value": 135,
+  "usd": 1102188700000.0
  }
 }
