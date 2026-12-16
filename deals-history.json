@@ -336,6 +336,13 @@
    "found": 38,
    "new": 7,
    "cumulative": 262
+  },
+  {
+   "date": "2026-12-16",
+   "shown": 8,
+   "found": 41,
+   "new": 6,
+   "cumulative": 267
   }
  ],
  "deals": {
@@ -2162,8 +2169,8 @@
    "acquirer": "Altria",
    "target": "Imperial Brands",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-11-27",
-   "stage": "Rumored",
+   "last_seen": "2026-12-16",
+   "stage": "Announced",
    "value": "$30B",
    "usd": 30000000000.0
   },
@@ -2696,10 +2703,10 @@
    "acquirer": "AstraZeneca",
    "target": "Rhythm",
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "stage": "Announced",
-   "value": "$11.2 billion",
-   "usd": 11200000000.0
+   "value": "$10.1 Billion",
+   "usd": 10100000000.0
   },
   "britoil|seacor marine": {
    "acquirer": "Britoil",
@@ -2748,11 +2755,59 @@
    "first_seen": "2026-12-15",
    "last_seen": "2026-12-15",
    "stage": "Announced"
+  },
+  "cognizant|ohpen": {
+   "acquirer": "Cognizant",
+   "target": "Ohpen",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Completed"
+  },
+  "the quality group|lemme": {
+   "acquirer": "The Quality Group",
+   "target": "Lemme",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Announced",
+   "value": "$1 billion",
+   "usd": 1000000000.0
+  },
+  "nscale|ionic": {
+   "acquirer": "Nscale",
+   "target": "Ionic",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Rumored",
+   "value": "$561M",
+   "usd": 561000000.0
+  },
+  "mtn group|telkom": {
+   "acquirer": "MTN group",
+   "target": "Telkom",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Rumored"
+  },
+  "private equity|tecsys": {
+   "acquirer": "private equity",
+   "target": "Tecsys",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Announced",
+   "value": "$897",
+   "usd": null
+  },
+  "royal bank of canada|yarra capital management": {
+   "acquirer": "Royal Bank of Canada",
+   "target": "Yarra Capital Management",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Completed"
   }
  },
  "totals": {
-  "deals": 262,
-  "with_usd_value": 135,
-  "usd": 1102188700000.0
+  "deals": 267,
+  "with_usd_value": 137,
+  "usd": 1102649700000.0
  }
 }
