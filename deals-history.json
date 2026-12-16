@@ -340,9 +340,9 @@
   {
    "date": "2026-12-16",
    "shown": 8,
-   "found": 41,
+   "found": 30,
    "new": 6,
-   "cumulative": 267
+   "cumulative": 273
   }
  ],
  "deals": {
@@ -1919,8 +1919,10 @@
    "acquirer": "AppLovin",
    "target": "Criteo",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-11-19",
-   "stage": "Rumored"
+   "last_seen": "2026-12-16",
+   "stage": "Announced",
+   "value": "$1.5 billion",
+   "usd": 1500000000.0
   },
   "transom capital|soundthinking": {
    "acquirer": "Transom Capital",
@@ -2803,11 +2805,63 @@
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "stage": "Completed"
+  },
+  "anthropic|nvidia": {
+   "acquirer": "Anthropic",
+   "target": "Nvidia",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Rumored",
+   "value": "$17 billion",
+   "usd": 17000000000.0
+  },
+  "first majestic|endeavour silver": {
+   "acquirer": "First Majestic",
+   "target": "Endeavour Silver",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Announced",
+   "value": "$2.6B",
+   "usd": 2600000000.0
+  },
+  "goldman|anthropic": {
+   "acquirer": "Goldman",
+   "target": "Anthropic",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Rumored",
+   "value": "$17 Billion",
+   "usd": 17000000000.0
+  },
+  "guidewire|hyperexponential": {
+   "acquirer": "Guidewire",
+   "target": "hyperexponential",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Completed",
+   "value": "$2.1 Billion",
+   "usd": 2100000000.0
+  },
+  "wesbild and richmond hill|reservoir": {
+   "acquirer": "Wesbild and Richmond Hill",
+   "target": "Reservoir",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Announced",
+   "value": "$1.2B",
+   "usd": 1200000000.0
+  },
+  "arobs|carl zeiss digital innovation gmbh": {
+   "acquirer": "AROBS",
+   "target": "Carl Zeiss Digital Innovation GmbH",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "stage": "Pending approval"
   }
  },
  "totals": {
-  "deals": 267,
-  "with_usd_value": 137,
-  "usd": 1102649700000.0
+  "deals": 273,
+  "with_usd_value": 143,
+  "usd": 1144049700000.0
  }
 }

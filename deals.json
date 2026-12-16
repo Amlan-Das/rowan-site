@@ -1,19 +1,19 @@
 {
   "date": "Wednesday, December 16",
-  "generated_at": "2026-12-16T05:14:03.129477+00:00",
+  "generated_at": "2026-12-16T20:22:21.294657+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "AstraZeneca is acquiring Rhythm Pharmaceuticals for up to $11.2 billion, with a $10.1 billion cash payment and a $1.1 billion contingent payment.",
+  "lede": "AppLovin to acquire Criteo for $1.5 billion, a 55% premium, in a deal expected to accelerate the growth of the consumer advertising business.",
   "deals": [
     {
-      "acquirer": "AstraZeneca",
-      "target": "Rhythm",
-      "value": "$10.1 Billion",
+      "acquirer": "AppLovin",
+      "target": "Criteo",
+      "value": "$1.5 billion",
       "pinned": false,
       "stage": "Announced",
-      "articles": 13,
-      "outlets": 13,
-      "latest": "2026-12-16T04:09:51+00:00",
+      "articles": 5,
+      "outlets": 5,
+      "latest": "2026-12-16T15:47:51+00:00",
       "sources": [
         1,
         2,
@@ -25,62 +25,129 @@
         8
       ],
       "stripped": [],
-      "headline": "AstraZeneca to Acquire Rhythm Pharmaceuticals",
-      "body": "AstraZeneca is acquiring Rhythm Pharmaceuticals for up to $11.2 billion [1, 8]. The deal includes a $10.1 billion cash payment and a $1.1 billion contingent payment [2, 3, 5]. The acquisition is expected to close in H1 2027 [4, 6, 7].",
+      "headline": "AppLovin to Acquire Criteo",
+      "body": "AppLovin is proposing to acquire Criteo for $1.5 billion at a 55% premium [1, 2, 3]. Criteo has agreed to a $27.50 per share cash sale to AppLovin [4, 5]. The deal was first announced as a formal offer by AppLovin [3]. The acquisition is expected to accelerate the growth of the consumer advertising business [5].",
       "found": [
         {
           "n": 1,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm Pharmaceuticals",
+          "acquirer": "AppLovin",
+          "target": "Criteo",
           "stage": "Announced"
         },
         {
           "n": 2,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm",
+          "acquirer": "AppLovin",
+          "target": "Criteo",
           "stage": "Announced"
         },
         {
           "n": 3,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm Pharmaceuticals",
-          "stage": "Announced"
+          "acquirer": "AppLovin",
+          "target": "Criteo",
+          "stage": "Completed"
         },
         {
           "n": 4,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm",
+          "acquirer": "AppLovin",
+          "target": "Criteo",
           "stage": "Announced"
         },
         {
           "n": 5,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm",
+          "acquirer": "AppLovin",
+          "target": "Criteo",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Anthropic",
+      "target": "Nvidia",
+      "value": "$17 billion",
+      "pinned": false,
+      "stage": "Rumored",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-16T17:49:02+00:00",
+      "sources": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "stripped": [],
+      "headline": "Anthropic and Nvidia",
+      "body": "Anthropic is reportedly in talks to buy Nvidia chips for $17 billion [10, 11, 12]. The deal is still in the early stages and no official announcement has been made [9, 10]. Goldman, Apollo, and Blackstone are reportedly weighing in to arrange the deal [10].",
+      "found": [
+        {
+          "n": 9,
+          "acquirer": "Anthropic",
+          "target": "Nvidia",
           "stage": "Announced"
         },
         {
-          "n": 6,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm",
-          "stage": "Announced"
-        },
-        {
-          "n": 7,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm",
-          "stage": "Announced"
-        },
-        {
-          "n": 8,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm",
+          "n": 10,
+          "acquirer": "Anthropic",
+          "target": "Nvidia",
           "stage": "Announced"
         },
         {
           "n": 11,
-          "acquirer": "AstraZeneca",
-          "target": "Rhythm Pharmaceuticals",
+          "acquirer": "Anthropic",
+          "target": "Nvidia",
           "stage": "Announced"
+        },
+        {
+          "n": 12,
+          "acquirer": "Anthropic",
+          "target": "Nvidia",
+          "stage": "Rumored"
+        }
+      ]
+    },
+    {
+      "acquirer": "First Majestic",
+      "target": "Endeavour Silver",
+      "value": "$2.6B",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-16T16:16:00+00:00",
+      "sources": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "stripped": [],
+      "headline": "First Majestic to Acquire Endeavour Silver",
+      "body": "First Majestic Silver is acquiring Endeavour Silver in a $2.6B deal [13, 14, 15]. The deal aims to create the leading primary silver producer [16]. The acquisition is expected to be completed in the first half of 2024 [17].",
+      "found": [
+        {
+          "n": 13,
+          "acquirer": "First Majestic Silver",
+          "target": "Endeavour",
+          "stage": "Completed"
+        },
+        {
+          "n": 14,
+          "acquirer": "First Majestic",
+          "target": "Endeavour Silver",
+          "stage": "Announced"
+        },
+        {
+          "n": 15,
+          "acquirer": "First Majestic",
+          "target": "Endeavour Silver",
+          "stage": "Announced"
+        },
+        {
+          "n": 16,
+          "acquirer": "First Majestic",
+          "target": "Endeavour Silver",
+          "stage": "Completed"
         }
       ]
     },
@@ -92,369 +159,359 @@
       "stage": "Announced",
       "articles": 3,
       "outlets": 3,
-      "latest": "2026-12-15T21:55:02+00:00",
+      "latest": "2026-12-16T19:48:00+00:00",
       "sources": [
-        14,
-        15,
-        16,
-        17,
         18,
         19,
         20,
-        21
+        21,
+        22,
+        23,
+        24,
+        25
       ],
       "stripped": [],
       "headline": "Altria and Imperial Brands Deal",
-      "body": "Altria and Imperial Brands are in talks over a potential takeover bid [18, 20, 21]. Altria has until Christmas Eve to make a $34 billion takeover bid for Imperial Brands [19]. Imperial Brands has rejected Altria's initial takeover bid [14, 16, 15].",
+      "body": "Altria and Imperial Brands are in a deal where Altria is making a takeover bid for Imperial Brands [22, 23, 24]. Altria has until Christmas Eve to bid for Imperial Brands [23]. Altria is exploring a $30B takeover bid for Imperial Brands [21].",
       "found": [
         {
-          "n": 14,
-          "acquirer": "Altria, Japan Tobacco",
-          "target": "Imperial Brands",
-          "stage": "Pending approval"
-        },
-        {
-          "n": 15,
-          "acquirer": "Altria",
-          "target": "Imperial Brands",
-          "stage": "Announced"
-        },
-        {
-          "n": 16,
+          "n": 18,
           "acquirer": "Altria",
           "target": "Imperial Brands",
           "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Cognizant",
-      "target": "Ohpen",
-      "value": "",
-      "pinned": false,
-      "stage": "Completed",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-15T23:56:46+00:00",
-      "sources": [
-        23,
-        24
-      ],
-      "stripped": [],
-      "headline": "Cognizant Acquires Ohpen",
-      "body": "Cognizant has acquired Ohpen [24, 23]. Rabobank has taken a minority stake in Ohpen [23]. Cognizant has launched a mortgage utility [24].",
-      "found": [
-        {
-          "n": 23,
-          "acquirer": "Cognizant",
-          "target": "Ohpen",
-          "stage": "Completed"
         },
         {
-          "n": 24,
-          "acquirer": "Cognizant",
-          "target": "Ohpen",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "The Quality Group",
-      "target": "Lemme",
-      "value": "$1 billion",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-15T16:42:00+00:00",
-      "sources": [
-        25,
-        26
-      ],
-      "stripped": [],
-      "headline": "The Quality Group Acquires Lemme",
-      "body": "The Quality Group is acquiring Lemme for $1 billion [25, 26]. The deal was announced on December 15 [25, 26]. No further information is available [25, 26].",
-      "found": [
-        {
-          "n": 25,
-          "acquirer": "The Quality Group",
-          "target": "Lemme",
-          "stage": "Completed"
+          "n": 19,
+          "acquirer": "Altria and Japan Tobacco",
+          "target": "Imperial Brands",
+          "stage": "Terminated"
         },
         {
-          "n": 26,
-          "acquirer": "The Quality Group",
-          "target": "Lemme",
-          "stage": "Announced"
+          "n": 20,
+          "acquirer": "Altria/JT",
+          "target": "Imperial",
+          "stage": "Terminated"
         }
       ]
     },
     {
-      "acquirer": "Nscale",
-      "target": "Ionic",
-      "value": "$561M",
+      "acquirer": "Goldman",
+      "target": "Anthropic",
+      "value": "$17 Billion",
       "pinned": false,
       "stage": "Rumored",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-15T12:58:06+00:00",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-16T17:16:15+00:00",
       "sources": [
         27,
         28,
         29,
-        30
+        10
       ],
       "stripped": [],
-      "headline": "Nscale and Ionic Deal Rumors",
-      "body": "Nscale is exploring a potential deal with Ionic [27, 28, 29]. The deal is reportedly a reverse merger, with Nscale tapping Ionic's cash to alleviate financial pressures [27, 28, 29]. The talks between Nscale and Ionic have collapsed, with Nscale now considering a backdoor listing to access Ionic's cash [29].",
+      "headline": "Goldman and Anthropic Chip Deal Rumors",
+      "body": "Goldman Sachs and Apollo are in talks to provide $17 billion in chip financing to Anthropic [10, 27, 28]. The deal is reportedly being weighed by Goldman, Apollo, and Blackstone [10, 27, 28]. No further information is available on the deal's status [29].",
       "found": [
         {
           "n": 27,
-          "acquirer": "Nscale",
-          "target": "Ionic",
-          "stage": "Completed"
+          "acquirer": "Goldman",
+          "target": "Anthropic",
+          "stage": "Announced"
         },
         {
           "n": 28,
-          "acquirer": "Nscale",
-          "target": "Ionic Digital",
+          "acquirer": "Goldman",
+          "target": "Anthropic",
+          "stage": "Announced"
+        },
+        {
+          "n": 29,
+          "acquirer": "Goldman Sachs",
+          "target": "Anthropic",
           "stage": "Rumored"
         }
       ]
     },
     {
-      "acquirer": "MTN group",
-      "target": "Telkom",
-      "value": "",
+      "acquirer": "Guidewire",
+      "target": "hyperexponential",
+      "value": "$2.1 Billion",
       "pinned": false,
-      "stage": "Rumored",
+      "stage": "Completed",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-16T13:22:50+00:00",
+      "sources": [
+        30,
+        31,
+        32
+      ],
+      "stripped": [],
+      "headline": "Guidewire Acquires Hyperexponential",
+      "body": "Guidewire has acquired Hyperexponential [30, 31, 32]. The deal is worth up to $2.1 billion [30]. The acquisition is now completed [30, 31, 32].",
+      "found": [
+        {
+          "n": 30,
+          "acquirer": "Guidewire",
+          "target": "Hyperexponential",
+          "stage": "Completed"
+        },
+        {
+          "n": 31,
+          "acquirer": "Guidewire",
+          "target": "hyperexponential",
+          "stage": "Completed"
+        },
+        {
+          "n": 32,
+          "acquirer": "Guidewire",
+          "target": "hyperexponential",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "Wesbild and Richmond Hill",
+      "target": "Reservoir",
+      "value": "$1.2B",
+      "pinned": false,
+      "stage": "Announced",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-15T12:50:09+00:00",
+      "latest": "2026-12-16T14:15:05+00:00",
       "sources": [
-        31,
-        32,
         33,
-        34,
+        34
+      ],
+      "stripped": [],
+      "headline": "Wesbild and Richmond Hill Take Reservoir Private",
+      "body": "Wesbild and Richmond Hill are taking Reservoir private in a deal [33, 34]. The deal is worth $11.75 per share [34]. The deal was announced on December 16 [33].",
+      "found": [
+        {
+          "n": 33,
+          "acquirer": "Wesbild and Richmond Hill",
+          "target": "Reservoir",
+          "stage": "Announced"
+        },
+        {
+          "n": 34,
+          "acquirer": "Wesbild and Richmond Hill",
+          "target": "Reservoir Media",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "AROBS",
+      "target": "Carl Zeiss Digital Innovation GmbH",
+      "value": "",
+      "pinned": false,
+      "stage": "Pending approval",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-16T11:46:02+00:00",
+      "sources": [
         35,
         36
       ],
       "stripped": [],
-      "headline": "MTN Group and Telkom Deal Rumors",
-      "body": "MTN Group is considering a takeover bid for Telkom, with a reported value of R44 billion [31, 34, 35]. The deal is still in its early stages, with no official announcement made yet [31, 32, 33]. The South African government may become a shareholder in the deal if Telkom accepts the bid [36].",
+      "headline": "AROBS to Acquire Carl Zeiss Digital Innovation",
+      "body": "AROBS is acquiring Carl Zeiss Digital Innovation GmbH in a landmark deal [35, 36]. The deal is pending approval [35, 36].",
       "found": [
         {
-          "n": 31,
-          "acquirer": "MTN group",
-          "target": "Telkom",
+          "n": 35,
+          "acquirer": "AROBS",
+          "target": "Carl Zeiss Digital Innovation GmbH",
           "stage": "Announced"
         },
         {
-          "n": 32,
-          "acquirer": "MTN Group",
-          "target": "Telkom South Africa",
-          "stage": "Rumored"
-        }
-      ]
-    },
-    {
-      "acquirer": "private equity",
-      "target": "Tecsys",
-      "value": "$897",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-16T02:00:37+00:00",
-      "sources": [
-        37,
-        38,
-        39,
-        40
-      ],
-      "stripped": [],
-      "headline": "Tecsys Private Equity Buyout Announced",
-      "body": "Tecsys is being acquired by private equity in a $897-million deal [37, 38, 39]. The deal is at a 56% premium to Tecsys' current stock price [38]. The acquisition is expected to be completed in the near future [39].",
-      "found": [
-        {
-          "n": 37,
-          "acquirer": "private equity",
-          "target": "Tecsys",
+          "n": 36,
+          "acquirer": "AROBS",
+          "target": "Carl Zeiss Digital Innovation GmbH",
           "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Royal Bank of Canada",
-      "target": "Yarra Capital Management",
-      "value": "",
-      "pinned": false,
-      "stage": "Completed",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-16T02:00:00+00:00",
-      "sources": [
-        41
-      ],
-      "stripped": [],
-      "headline": "Royal Bank of Canada Acquires Yarra Capital Management",
-      "body": "Royal Bank of Canada has acquired Yarra Capital Management [41]. The deal is now completed [41].",
-      "found": [
-        {
-          "n": 41,
-          "acquirer": "Royal Bank of Canada",
-          "target": "Yarra Capital Management",
-          "stage": "Completed"
         }
       ]
     }
   ],
   "also": [
     {
-      "n": 42,
-      "note": "Nvidia halts China shipments of several AI chips that meet US export rules, sources say [42]."
+      "n": 37,
+      "note": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there [37]."
     },
     {
-      "n": 43,
-      "note": "CB Industrial Product hits 13-month high on takeover bid [43]."
+      "n": 38,
+      "note": "Statement from the independent bid committee of Qliro in relation to Svea Bank’s public cash offer [38]."
     },
     {
-      "n": 44,
-      "note": "CB Industrial founder launches RM274m takeover offer at RM1.35 per share [44]."
+      "n": 39,
+      "note": "Bass Pro Shops Parent Company Expected to Buy Sportsman’s Warehouse [39]."
     }
   ],
-  "brief": "AstraZeneca is acquiring Rhythm Pharmaceuticals for up to $11.2 billion, with a $10.1 billion cash payment and a $1.1 billion contingent payment.\n\nAstraZeneca / Rhythm (Announced): AstraZeneca to Acquire Rhythm Pharmaceuticals. AstraZeneca is acquiring Rhythm Pharmaceuticals for up to $11.2 billion [1, 8]. The deal includes a $10.1 billion cash payment and a $1.1 billion contingent payment [2, 3, 5]. The acquisition is expected to close in H1 2027 [4, 6, 7].\nAltria / Imperial Brands (Announced): Altria and Imperial Brands Deal. Altria and Imperial Brands are in talks over a potential takeover bid [18, 20, 21]. Altria has until Christmas Eve to make a $34 billion takeover bid for Imperial Brands [19]. Imperial Brands has rejected Altria's initial takeover bid [14, 16, 15].\nCognizant / Ohpen (Completed): Cognizant Acquires Ohpen. Cognizant has acquired Ohpen [24, 23]. Rabobank has taken a minority stake in Ohpen [23]. Cognizant has launched a mortgage utility [24].\nThe Quality Group / Lemme (Announced): The Quality Group Acquires Lemme. The Quality Group is acquiring Lemme for $1 billion [25, 26]. The deal was announced on December 15 [25, 26]. No further information is available [25, 26].\nNscale / Ionic (Rumored): Nscale and Ionic Deal Rumors. Nscale is exploring a potential deal with Ionic [27, 28, 29]. The deal is reportedly a reverse merger, with Nscale tapping Ionic's cash to alleviate financial pressures [27, 28, 29]. The talks between Nscale and Ionic have collapsed, with Nscale now considering a backdoor listing to access Ionic's cash [29].\nMTN group / Telkom (Rumored): MTN Group and Telkom Deal Rumors. MTN Group is considering a takeover bid for Telkom, with a reported value of R44 billion [31, 34, 35]. The deal is still in its early stages, with no official announcement made yet [31, 32, 33]. The South African government may become a shareholder in the deal if Telkom accepts the bid [36].\nprivate equity / Tecsys (Announced): Tecsys Private Equity Buyout Announced. Tecsys is being acquired by private equity in a $897-million deal [37, 38, 39]. The deal is at a 56% premium to Tecsys' current stock price [38]. The acquisition is expected to be completed in the near future [39].\nRoyal Bank of Canada / Yarra Capital Management (Completed): Royal Bank of Canada Acquires Yarra Capital Management. Royal Bank of Canada has acquired Yarra Capital Management [41]. The deal is now completed [41].\n\nAlso worth knowing:\n- Nvidia halts China shipments of several AI chips that meet US export rules, sources say [42].\n- CB Industrial Product hits 13-month high on takeover bid [43].\n- CB Industrial founder launches RM274m takeover offer at RM1.35 per share [44].",
+  "brief": "AppLovin to acquire Criteo for $1.5 billion, a 55% premium, in a deal expected to accelerate the growth of the consumer advertising business.\n\nAppLovin / Criteo (Announced): AppLovin to Acquire Criteo. AppLovin is proposing to acquire Criteo for $1.5 billion at a 55% premium [1, 2, 3]. Criteo has agreed to a $27.50 per share cash sale to AppLovin [4, 5]. The deal was first announced as a formal offer by AppLovin [3]. The acquisition is expected to accelerate the growth of the consumer advertising business [5].\nAnthropic / Nvidia (Rumored): Anthropic and Nvidia. Anthropic is reportedly in talks to buy Nvidia chips for $17 billion [10, 11, 12]. The deal is still in the early stages and no official announcement has been made [9, 10]. Goldman, Apollo, and Blackstone are reportedly weighing in to arrange the deal [10].\nFirst Majestic / Endeavour Silver (Announced): First Majestic to Acquire Endeavour Silver. First Majestic Silver is acquiring Endeavour Silver in a $2.6B deal [13, 14, 15]. The deal aims to create the leading primary silver producer [16]. The acquisition is expected to be completed in the first half of 2024 [17].\nAltria / Imperial Brands (Announced): Altria and Imperial Brands Deal. Altria and Imperial Brands are in a deal where Altria is making a takeover bid for Imperial Brands [22, 23, 24]. Altria has until Christmas Eve to bid for Imperial Brands [23]. Altria is exploring a $30B takeover bid for Imperial Brands [21].\nGoldman / Anthropic (Rumored): Goldman and Anthropic Chip Deal Rumors. Goldman Sachs and Apollo are in talks to provide $17 billion in chip financing to Anthropic [10, 27, 28]. The deal is reportedly being weighed by Goldman, Apollo, and Blackstone [10, 27, 28]. No further information is available on the deal's status [29].\nGuidewire / hyperexponential (Completed): Guidewire Acquires Hyperexponential. Guidewire has acquired Hyperexponential [30, 31, 32]. The deal is worth up to $2.1 billion [30]. The acquisition is now completed [30, 31, 32].\nWesbild and Richmond Hill / Reservoir (Announced): Wesbild and Richmond Hill Take Reservoir Private. Wesbild and Richmond Hill are taking Reservoir private in a deal [33, 34]. The deal is worth $11.75 per share [34]. The deal was announced on December 16 [33].\nAROBS / Carl Zeiss Digital Innovation GmbH (Pending approval): AROBS to Acquire Carl Zeiss Digital Innovation. AROBS is acquiring Carl Zeiss Digital Innovation GmbH in a landmark deal [35, 36]. The deal is pending approval [35, 36].\n\nAlso worth knowing:\n- Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there [37].\n- Statement from the independent bid committee of Qliro in relation to Svea Bank’s public cash offer [38].\n- Bass Pro Shops Parent Company Expected to Buy Sportsman’s Warehouse [39].",
   "sources": [
     {
       "n": 1,
-      "title": "AstraZeneca To Acquire Rhythm Pharmaceuticals For Up To $11.2 Billion",
-      "source": "Sahi",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPek16aTlfUUNuY0tRM0ZWRktMcDVLb0p6enpLNGtzOVpKQWE2Z18ycWlWTV8tcFlIczQ4S1o3TmdlLW9ZSXVUNE9JNHhFR2M5VzlVZFBZaE5YVVZkM3JuSmVOR2h0ZTk0TTZ6TkhGZ2t2YXpQa1AzVldwNnRhN3ZveGJqa0gzZ1RUa2ptbjVJZkxiT2JXU2thNUNR?oc=5",
-      "snippet": "Sahi",
-      "published": "2026-12-16T04:09:51+00:00"
+      "title": "AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3F6cU55b2d0UGFqRGc4WGdfRUxaVFdvWWlfbW1MZXp0d3RmZUM2NHdwMkVjNlc3dVg0ZXVLX1dseFc2SjN5MEgtaHVXMUFfYVFSeUwxcHhWVTJWME12akl0Q1FQOUsyMkJUUHN6LVgwdF9Gb0l5M2pyaWxqLXFBaV9LNzJYZktBeE1xb0RYY0ZENjVCZmYzeGpWSUFLVGMx?oc=5",
+      "snippet": "Benzinga",
+      "published": "2026-12-16T15:47:51+00:00"
     },
     {
       "n": 2,
-      "title": "AstraZeneca-Rhythm deal: $10.1 billion cash, $1.1 billion contingent, 48% premium",
-      "source": "CEOWORLD magazine",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1VCcGR4WDRqcDVVZlhsbUVJakp2VWZYRGxCNDJpN2padjJFNHhqb1U4akRaOGFROWl2RXVtenlYQlVxVGJ3SXpMYWZDOHB1N2dnVGVLNk5BZ0ZMVVBnLThpZXVuMVR1dTFuaERKeFI5LW1VSUVuNkZUcF85S1hWNGdkNmJSeWZKVzZ4Qkt6OWtfclF1TTNBWW1TZ1ZfcE50QmE3NUR0QVBlb2V4?oc=5",
-      "snippet": "CEOWORLD magazine",
-      "published": "2026-12-16T00:07:18+00:00"
+      "title": "AppLovin makes $1.5 billion binding offer for Criteo",
+      "source": "MarkHub24",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWRpQ3B1cF9IRGo3bDlTYWx1MzBsczlYNHVOczQtWE1JbnN4ZVF5Ymp6aGVPMEZ1dkpONU5udldDQnlZVXo3eDVSQk1WTVNsWGg4cS1HeV9mLURXb0NPcXBhc215TmpGMElIRWczZ1ZXSEx1dEJRM3hvdUR3Mm9fV3hEeVBJLVlzYUE?oc=5",
+      "snippet": "MarkHub24",
+      "published": "2026-12-16T15:31:07+00:00"
     },
     {
       "n": 3,
-      "title": "AstraZeneca Agrees to Acquire Rhythm Pharmaceuticals for Approximately $10.1 Billion at 0.2% Premium to Dec. 14, 2026 Close",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQ3dwWkRPMjJqYlZOa2NsRlhnUXdJU0ZmaFJtMlFNcnNYWFVicTF6Z3hkWlpSQ1FkS3NiaWsxdGUwM0NQNXM0XzJyZlltZEZnZ1EwTjJhT3ZGN3U5Y1VVUjBURTR5NEsyZmZKeE8zUG9WcUNfMkd4NXhOa0xKbFFpUXRNNVp4WGgtR0FGcWV2dldURmRxOGN4LWd2bk9zSlhaNWVRaGJmek1jUjFiVHRMSHJwN21GVHZYeURwaHBtVmZGNHRhajBKRV81OFhfNVJ1d1ZhaGlyZWhzZC1JeEs2NnlEWTQ3Y1o3ak1DU0g3Sk5ncmIzelhELWtSNkthTUVK?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-15T21:41:40+00:00"
+      "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
+      "source": "Digiday",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1N3OEEzTndUQ3VSS1pDTFhkdFIyY3kyRjB3RmEwU1UwV3M4M2Z1cXJFRDRuWFRqLWo0OE9Ub1FZQ0N1R2ZENVJwOGxua1JHMjhTcmYyTm9sY1FCMGpvM0lON1lQX1Q3ZGRFWU1nX2d5RnJPWldQRDFSYXRsdDJHZGEyS1R2aWllWG5OSWloYVVKSE10WlhzOWpfYzcyRWh3UlR4cldvU25kMjZCYVJ5d0ZrZWhzUG9udk1vaQ?oc=5",
+      "snippet": "Digiday",
+      "published": "2026-12-16T14:31:12+00:00"
     },
     {
       "n": 4,
-      "title": "RYTM: Rhythm agrees to be acquired by AstraZeneca, close expected H1 2027",
+      "title": "CRTO: Criteo agrees to $27.50 per share cash sale to AppLovin",
       "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeC1UZkltM0R6UmR3ZHNMTThpOFVDOXM5cEYxbkQzNXNJS01SZ05xY2ZHWkNWaDl2ekdPUE1Qb0YwS2FlOVZyV3MwaXdtbXZxc3BfcGJydGVaY0F6QUR1aktHNlBJQ21TMEFnNVpTWUxETU9jM3NTNjIxa0JzSW5pYlRmSjVoNXg0NVFZVEdmWUZQR1JkRGJXYjZUOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11bTBoZWNuWDRvMTVKOWJDazVDNFptb1hVa3JZVXNqN3FtUnhmNVBFVElVOUNUTXltRlJBTExybVNqcGdfV2VOOFhNMmY5THNpV3RmU29UMXJKeGVEeEVxc1FWRnhTWHNrRjdJekx4WWV5UWZ6Y19JcHlmd21Ga2c?oc=5",
       "snippet": "Quantisnow",
-      "published": "2026-12-15T21:23:36+00:00"
+      "published": "2026-12-16T13:49:12+00:00"
     },
     {
       "n": 5,
-      "title": "AstraZeneca strikes $11 billion deal for rare obesity drugmaker Rhythm By Reuters",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUhnaXZVVklaMUFrajV6cTBXaEhPaG1BQTJucnlSNFppek90bXZKeU1YLTZEUGNwUWU2S052R3VsZXplWDdmampodmRaNTFrb041T1IyTVo2SkZWUTgxRWRrOXlUREtZSXl2UGVySnlSUXFsRGE0R1Azd1JxTk1qaXgwS3FqTGtKci1hUHhUaWM5bUFfRkZ6azlPdy1oaEt3MEpBUGhtMmVuajBhVFl5ejNDQkdabHB5VnRTUWs5UkRNT25SOVE?oc=5",
-      "snippet": "Investing.com",
-      "published": "2026-12-15T19:16:37+00:00"
+      "title": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
+      "source": "Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM1FqYVNXcGNIeE85SDg0R0VsbUxfdF9KQmRITU1mWnVyampoVGExUl9Xb01kN0FqQzNFZlUzcHl3U0t0YVFoT2xIbGFsTmNhZlU2VFhKa3VDWEEzZXNxczREOTF5YlQ0VksycUFRaDgzcG9iaU9obVp3VGEyU0NldXpvUF9lSHNVRE5ONHN0Vm5zdjJUU0FuU3VpXzBOWWZHZlFOS010ZlJLbnE5SWRIZVFVTzdjR284Q2FmVjBzRFJsbk1qSWtfN2dHRTJFUDJhYVplc2dCMzlwYm13bnRkaklzZ29UTnRsWW94RklsYlo0RkNnTEh0cWducllPcmhvUkFXTHZLSk44bXhfVnQtcnplakgyMWxIemc?oc=5",
+      "snippet": "Business Wire",
+      "published": "2026-12-16T13:05:00+00:00"
     },
     {
       "n": 6,
-      "title": "AstraZeneca strikes $11 billion deal for rare obesity drugmaker Rhythm",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-15T18:01:11+00:00"
+      "title": "AppLovin in Talks to Acquire Criteo, Boosting Ad Tech Mergers",
+      "source": "Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm5yektVYVU5SXR6c09LdnYzWkFHUW5kSm5FYnlBdWtpOUEzNVdPWFhUQ1hPRmNyN1lUbTk2dHVaYzhBZ0c2N3lTTGdpVTc4QUFnYTBIdDdjSDhhOTZJeUwwaUE2eU5feEQyU19jSlB1U2V0U2JUOHlzeUFHM09JTmZpYUtNUFlwbzFUM3NOSFg2Vl9VVkJCNE84cUNEV2ZRakE?oc=5",
+      "snippet": "Global Banking & Finance Review",
+      "published": "2026-11-17T20:24:53+00:00"
     },
     {
       "n": 7,
-      "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
-      "source": "ETPharma",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWFZwZkRoUi1VdlRKakRCZzlRbjNFTmVIazR0WjNBYW0tWFAxYjNNZVZFQlprLXFXVkkzdEt2WEVJZ2tGMEkxRUNpdG1oQllyOXlxM2xzdV9pdGZMLWxQTnFObmxhOXdBY29Wd0hucnRoS3ZmWDRkOXViSTJKQ3pma0xMLVVhbzNHcjlTWVJWbndsU3o0a0NNMUgxVHljMndvYVVkbGlfNFFNY2V6ZnRCcmxvLWEtNEs2UjMyMno4RXFlWjFuUzFCckV6bGxlOEg3T3VfM3FvYndxTHVmMWx3bUtn0gHnAUFVX3lxTE9DeGNJMUNfRnJzQWNoc3FIV3dIMHNiLThkY0hPSmVPcWY0OTQyVzVjRzBReWFVaVg3a2hTRzZFX3lhbEpWQTdHRFJyempjM1R6anZpRjJuRTNWcHFCVFg0bGFxcmRPc0hfdkRBMkJHU0lNRkNiMjhkVk93UUU2X3hQQjYzYTM3LWVTMHJGTUs5bGxjZzdvMEJtb1c0TmlPYmxFbGtaSUpyTC1KNmVOWDVHRjdDMEVhR1FaN3hMWURXbHRhbWN3ekt2WmptVGZ5cE5Wb0xIQXIzVVQwRVQtQ2FwT2ZCVWhQcw?oc=5",
-      "snippet": "ETPharma",
-      "published": "2026-12-15T17:45:46+00:00"
+      "title": "AppLovin Pursues Acquisition Talks With Criteo as Strong Performance Supports Expansion Plans",
+      "source": "NAI500",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1UtX3JkdFFrUnVNWFFRT3hkVkpkd3VDVHV6bEE5d0V3QnpJVHBpaUJwWEtOdmtpN1poM1lNaWVlQkRscnAxQXBRVFB1SWpldko4ZE9OREw2Y2dFZjBmX3dGbFhMcVh1Q2lNa2RtcUc0TndXQkc1QWZSWXlvdzBSVGhGTlFjdlVwamxSRXIzcFJDWXExRXhDSk5FQW5OMWZ4MzMycUNXOWJwb0dLdGx4QVF2NEpQbkpLenlIeU1hMmVjX2FK?oc=5",
+      "snippet": "NAI500",
+      "published": "2026-11-18T06:30:28+00:00"
     },
     {
       "n": 8,
-      "title": "AstraZeneca to Buy Obesity Drugmaker Rhythm Pharmaceuticals for Up to $11.2bn",
-      "source": "BBN Times",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVktmR2c1QWRjcTQyWHZiOEpSYm45WE5YUWZyNF9CS0NiQ242RWxBZVhQMkZITDYxbEdBWkl5RWRPcjJSWTJRS210WjJsb1dSZlIxUkJ6aHM1Zk9DLXlZY1VCWTFtX2VETEdmaDVxQWdFNU5ReXppbDNwc1ZZM2praDloaXdDc3dhdENkVlhTbXNOSllZTGNaUkt5Ylp5a0x1cFp6Skc0LWFwdnRweFE?oc=5",
-      "snippet": "BBN Times",
-      "published": "2026-12-15T17:22:15+00:00"
+      "title": "AppLovin in Talks to Buy Criteo as Ad-Tech Consolidation Accelerates",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03eXgwODZUcXJPZE5CeWJud3c2V0docFlRNWhyZVM2bjZ5RXhvbzRsMTh5NHN2UDJPcU5wbFl4XzF4d2d1MmY0RkFha216eWN4NXhDcnZqSXhjMTJMUllJdXBzZ2V3Z1UxbnV1OXQxNHp0V1IzbVE?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-11-17T21:56:00+00:00"
     },
     {
       "n": 9,
-      "title": "AstraZeneca to acquire Rhythm in $11.2 billion deal",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkJheHBWT2UzMklBcEdXNzFtRUF0TTR4MTRFdk5KMlpZQXlsWUJ2QVJSa0YyNk1QOHRFU0lRVnE0YjNFZi16S09fZ2VrUTMybzZ6a1BWelYzdkdrR0gzYXJOODlNaVNjTmlESm8xeDZRdlZnN2lUSzZlX2p3UGNtUUJkdkc1bVpvVkZ4bzZ4VURNcVdYSWN3MVd3eU8?oc=5",
-      "snippet": "grafa.com",
-      "published": "2026-12-15T07:50:07+00:00"
+      "title": "Anthropic Reportedly Seeks First $17B Slice Of Nvidia’s $500B Financing Framework",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbTlzWHJsTzN2UW44YnMyZzNzZkRuandINy1kWUpkVmhGa21rZGo0TTdXa2o3U25QZThibTZQOUVWUi1ESTc3Ni1TRmU1eWluZjMxX1NZbmJHN0pxek5GMHJVelM4S2dUdHBVWmJ0ck8wRTN1bXN3SGFaLXBFdkJxTzBES1ZZNFZ1UGtPUzVpSDYxMkUzcFNSdFNqVDdCclVZaW5rQ0d3TTg2cVlVeGZuMXRObG9lcDlvOEZEbXRIQXNBeHZqdWZyZmhPMXNTcUpCLWVKRnhTZw?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-16T17:49:02+00:00"
     },
     {
       "n": 10,
-      "title": "AstraZeneca Agrees to Acquire Rhythm Pharma in $10.1B Deal",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTFlfSlByWUZrNURvbWZqTlJPTEZ2LXc3VGRhWXdmM1F4N3h0U2hJR3BENnJCMnRlNE5JVXR6dG9Dd1Q5VzFWTmNvMllZVkpwMW1MV3RkcGY0WnlOZGNXalMxYzFodGNBLVN6U0NhZjRtVFVlakZtOERycDAwSElTMV8yX1g1bDMzMU1rQU8waS0zS1Y4eTFGblhtZGVTUHBWQWl2VUhCSXQzbWtsanVRYlk2OA?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-15T16:06:00+00:00"
+      "title": "Anthropic in Talks for $17 Billion Nvidia Chip Financing; Goldman, Apollo, Blackstone Weigh Arranging",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xakVoOGxXWlZNM0RBNzd5cXVJOTdmc25yb0NMd0NwODJ4SHBqSWFOSTR0Rmw3LVRQU0dBanp4WHlrcEkxRUFEQl8ySEpLR1NGdkpJejQtTGRtYlJzcXRYT1lqRHBNTENPVzRqempSaTdTRDhiN2c?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-16T17:35:00+00:00"
     },
     {
       "n": 11,
-      "title": "AstraZeneca to Acquire Rhythm Pharmaceuticals in Deal Worth Up to $11.2 Billion",
-      "source": "citybiz",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYW5ON1pmSnQ1N1YwczJNbFNnUnFBMEh0MW1xcFJLdjVmWmE3NVo2bjB5Q3NGOGpDNmNDa0wzaTMybWtqMWRSWmNpNGVNMlI1V0hVSElBWXdWVFR0VWl3ZHZONVBIbG55Q3MxM3JaLURpWFppbWk4emcxcWlWT3VrLXFHWlBYZEYtUGNmaTNIYXFNN2ZTM3loTnRiTnhPdE9Kc2RZWV9oMmlkSEwtYnhXb05mTzJxcE9w?oc=5",
-      "snippet": "citybiz",
-      "published": "2026-12-15T12:41:57+00:00"
+      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
+      "source": "Tri-City Herald",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZaTIxUG1nV3lqak9CQzFlQlp0TWJvMWJzU1VfbHJ6cUNsOTdCSXl3dmxtenVvMHdjeDhqNlpXQmYwYnV1NlRVUUZMUzAzaVl2RDhJek5Yelk0aU5wZFdmSTVfSTdGTmtURWZJUDJKTFJmWTlU?oc=5",
+      "snippet": "Tri-City Herald",
+      "published": "2026-12-16T17:18:09+00:00"
     },
     {
       "n": 12,
-      "title": "AstraZeneca in Talks to Acquire Rhythm for $10 Billion: Report",
-      "source": "Pharmaceutical Executive",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkYzMi1WR0FDQ0RINzZ5ZHhyaDNQaTdBZWNKMndEZl9wbm50UXJvU05rbjBCRUxKaF85dG8wYjZ2Mk1LeXdXWVpUY2ttN0dudlk2UUREZWdNbmNSZVE0a2otUFEzRFA5OXZYajdldV9VVklPOWZKeTBDQy1sb25aZ2dsbjJaS0dJ?oc=5",
-      "snippet": "Pharmaceutical Executive",
-      "published": "2026-12-14T14:40:10+00:00"
+      "title": "Anthropic reportedly in talks for $17 billion debt deal to buy Nvidia chips",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnVDUzdHNjVqRmdMY3FNck5xc2ctajdJcmQ4UVRjaHgxOGhkeEpEcmdwOUZWVVR4MFZEYnAzSnVFT2dlZ3VONUc1dmlESFpybFJIUVRFeVNfVlNlYmFGVzhrdXhfLUppMF9SU1l0QUFhVU9NMmgzRjBXZTU5c0ZhSld1V0V1VFBrT2RubTBNa3ZDaXJoVFhaTTVxV01sQS1LMWRQZEdHVlR3b2JEaFJIcXJtc1lRSm1vZnBSWkJHcw?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-16T16:59:16+00:00"
     },
     {
       "n": 13,
-      "title": "AstraZeneca Agrees to Acquire Rhythm for Approximately $10.1 Billion Upfront, With Potential $1.1 Billion CVR and 48% Premium to Nov. 3 Closing Price",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOc2R3c0ZlUE5kejFVajM2bTNoVFNZR29YX2UwbFRhcDdoNXVWNW5STjZjX0tybmgzMmxQRGJTd2JmeXh2NVhtaVR5YkhXNk5Xd0pPSEJmemdDUzRtU0FrS1hRTVJnLXlqcWM4WEoyRUhndXVNY1NUanUwY3A0R2hxajBXRWFKbFNHd29keU96WWlya05rN2haWUJpWjdvdG9UdTIyU0VINWZVbGd4cDUzZWVXcTRrWXJTV0MzWDFQdW5lMFFLSTdCdy1PQWNvcGpTNWNtc0lWTkhtZUdEX1NSZ2hsbmxYMFkxcGZ5Qkh2d0lTZUVPZ0JVckNsRll6WVRXcUxPNFJhcHlrSVN3Mks2SHZheUZEdHlKeHpmQ19tQnZaUQ?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-15T15:14:01+00:00"
+      "title": "First Majestic Silver Agrees $2.6B Endeavour Deal",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYUtTMXRFejA4V3RHSjFJS3dXcHBwSDB0Rnhtb3JEQnU2M2ZwOFBDU3JpWmhLMXBqVnFKczlFRUwwSjVPQWNXSUpQTEI0eW8teHZFcHB6QmhzMDVORFJYX3Y2MlFiMWFfQXdlU1NWVXNzNW5qMUIzRWEyTE1ZYUhhNTgwUklGWEtjYzAybnV5bG5DLU8tX01fWkV3eUdkMlNM?oc=5",
+      "snippet": "grafa.com",
+      "published": "2026-12-16T16:16:00+00:00"
     },
     {
       "n": 14,
-      "title": "Imperial Brands rejects initial Altria, Japan Tobacco takeover bid, source says",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQW9UM0ZBRWZaS3MyN0lHWkliVmpRRGJ6TlZlTGg3WktOd1R3bDlBM04xb1lieW1FV3I1cHJ2MTN3SXZQc3N5clJ1V2JFTXJfR2Q3aVhsMmRtQXBwanBic3BhVmZKYkNrS1I4V1JZTmpRalBYS29Ib205TUk3Yi1QMU5pUkxBMTZObkxCVmtvZ3dvNUMtRDM2eEs2M0lWSERXZVZpNzZzNHRQVUVoY2lNckhTTFVNT0hT?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-15T21:55:02+00:00"
+      "title": "First Majestic To Acquire Endeavour Silver In $2.6B Deal — Here Are The Takeaways",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXNPSDkxcVhaN2tjYnJMa2ZBN0dfZVYzSTdKZDF1WTcwV0RGOFZVWmk3MXZHM1luUEI0NDBlck16UWVfQnRpOGZDcXUtcTdUaWFGcmtXVTY1N1hhVHdTaUtDcnRPblVRekl6V0s5MmlMZ2ZCOWpLS3BUT1lSVjlkM3hsemdoSWVqUmRlTGh2OHF6czEtZkdkaDhrLVZVZWFrSllDdElaWQ?oc=5",
+      "snippet": "Yahoo Finance",
+      "published": "2026-12-16T12:29:12+00:00"
     },
     {
       "n": 15,
-      "title": "Altria, Japan Tobacco Prepare New Takeover Bid After Imperial Brands Rejects Initial Offer – Report",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRWxsNGNPUXFjb2ZrRVhsUDBxLWMyQk5CUWpaOUpYeGRiSU5tMlVKVHFtNXVkdzRpUEZzMlpaMnFlWjFCRjJkTVZKcm9lUWdDLWluT2VrRkhhMVFYMkFKT2d2ZXhDZGpWVXV5ZzJqOEEybEdDUXNNY05OV2wzTjN5ZVJScGU5eW5ad25vX0Nkd0VFcXp4Vjh3a0Q1UlpremRLSVhPbGlucEMwWm5IVHNyc19lMFdSSmhkaWU4?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-15T19:01:43+00:00"
+      "title": "First Majestic Silver Agrees to Acquire Endeavour Silver in $2.6 Billion Cash-and-Stock Deal",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUkgyY2FhVFFVSE9GTjFrX1V0cW1FMFgzbUp0VGFKY2Z3YlhJaXFNT3BUVXFIZDVZbXN6WFhFVC1OWVBLam8xLUVQZzVpWFU0R3pXamtiX3FRZV9jOGZKWTBwcDdQLVNtNzdiUkxfQjJJeTdvUG0tOXNkaWtBT01NNHF3UmFQOTdobkZicTBVTWRiZGFseUpGdEpxTV9rZXFMLVNPSjZDcVp0U01GZ200bjVEZXp6NmJUeHlKOGZGOFlpVkZnSGVDbVBOeEdtWTIzOVBnd3FFTG16Wm1r?oc=5",
+      "snippet": "marketscreener.com",
+      "published": "2026-12-16T11:50:25+00:00"
     },
     {
       "n": 16,
-      "title": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco, FT reports",
-      "source": "SRN News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaUkxdUlPeTBVM3Q3T1lfMVRrVFdPamRHODRscnVUYkdHX080alZpb1pJVUhGTkh3Y0ozTUxkVjFvLUVFdmU1b2tlNTY3UDRoVlJEWlo5eVYxQWg1VEVkUUpKMjc2ZkpwQnVIWFUtMnQzNWhjMlFnS3VGNFhzbGduZ0VzZ3puUGRscUNFbF9acGFpYUlPZXRxUnk0Vnh0Q1k?oc=5",
-      "snippet": "SRN News",
-      "published": "2026-12-15T18:35:58+00:00"
+      "title": "First Majestic Announces Acquisition of Endeavour Silver to Create the Leading Primary Silver Producer",
+      "source": "GlobeNewswire",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUUhpS0M3QmhCUjJfTDVsOV95MlBpeDlIQlh5R21CdXBNXzhDMEExN29HaTk4a05IYU9iUW4wczY3Wnl2QzYyemVyeWRhR3MzWi01enZsaUktM0tQdFdyTzFDRzJPblM5Y1dYajZ6UmlQUHlkSEVKZTdhX1hiSF9WLWZlRkRUMFplNkhqelB5ZUtjcS1aRWxHTDNPcmcyT0VVQzc5VzFfTkM2OGFZT3ctV0czNTFNUi00aXBvbEN3YUlRVXNzYzh2OHd2VklON2kyTEtpVlZLWGR6dENpV1B3RkZ4ejNpczBDNEFCdmhSTC1rWjQ0Rl9FaVl0Y2RzTHp5dDVieQ?oc=5",
+      "snippet": "GlobeNewswire",
+      "published": "2026-12-16T11:00:00+00:00"
     },
     {
       "n": 17,
+      "title": "First Majestic Silver Corp. (AG) to Acquire Endeavour for $2.6B",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFA3aEhLTHRBenZQM2VQRnNsUmpMMmNnb0FYNlBZRXlab19pYUxpX1h0NGZMbG5WVkdYSy1ZWTJGOFlNcFZNaGxRdnQ5RUdqNDM0Z1hiZW93cElxbVFCd09NTzFBbFdXd1RfM1BNb3FETm1ISkVXeG9nTWJWVU5lRl9TbEF6SXRmQTZubjZnQVNPeE8xaGZMaVl2cE9MUF9QcVBOMWtfdnNvMGxjSlBfbUpqMkdGeWluQUJJdXNB?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-16T11:00:00+00:00"
+    },
+    {
+      "n": 18,
+      "title": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUlHaHNoUE1DWWxtX2Y2NUgwdkg2NFRZWm43RnZnRXdoeVZXYVdnTEVSM2ozV1RWekJiZDVqQ3daMHduT2pUN29PSHBqZ2REa3Fsdlp5RzZKa2k4VFBtLXR5cWNmdlhvVTlESWlfQW5WbXZpT1JPaGNXZ2xLNWdtb1hWUlZVN29hV3pvelptSFJ4SDRvWGVyaFNqNWZyUklMZ2VXSVZhTjFvX0M1R1dNNlNn?oc=5",
+      "snippet": "24/7 Wall St.",
+      "published": "2026-12-16T19:48:00+00:00"
+    },
+    {
+      "n": 19,
+      "title": "Imperial Brands rejects Altria and Japan Tobacco takeover bid",
+      "source": "Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWFFYd2ktMGt2QTQzX2tnYkhrSDBrcHM2LXdJd182OXF0UER1S1dXTl8tbGdEUTRnU2pQUnozWFNOWUZpTUdFaWtFRXJoSjZvcnE0TFZNWm1uRWZGNUtDa3BiY2R2SnduMzFkN0JwUWdPb25WRC1sWTVnZnNnbWMzaGhSX2J4RWt20gGcAUFVX3lxTE1rc2lEVUZXcE5sLWpUZno2cl9Tb0YtM1hMNVdkakxvcjlTZFdPbUVXdFJQQ0dWUU4zVWxkaEVHUnprQUhGVmhmVjBzalZ1RTB2QURMWW9WTjRCOHA1Z1lwWS1GdlpXTDZtRGVvd0pSa1lxZl8wSjJjdHV3MnotRGFNT2JpaGowVnY1YmJOMUJzbmpSRG53b3RqdmNTUQ?oc=5",
+      "snippet": "Chosunbiz",
+      "published": "2026-12-16T05:52:00+00:00"
+    },
+    {
+      "n": 20,
+      "title": "Imperial Reportedly Rejects Initial Altria/JT Takeover Bid",
+      "source": "Tobacco Reporter",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVZNc19wOEVFYjJwMGN3Tml4S3gzSHlMMWlBS0RpblM2cmFtYzBxXzdDd3ppT240cnpTMWJuNjhvN2FwZ3pDVGRMOHBya3NFYnhPcHFIUV9rMDdfWW4ydTBwTnhFQS1CcC1JREJNYXJtNmVyMEFKclEyb1BXdWVHSEJMYzhucnhidmZsdHRyVmZrRG1SdUUtcEdmaUlPcXc?oc=5",
+      "snippet": "Tobacco Reporter",
+      "published": "2026-12-15T21:09:45+00:00"
+    },
+    {
+      "n": 21,
       "title": "Altria weighs $30B takeover bid for Imperial Brands",
       "source": "Yahoo! Finance Canada",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTQ1aDJ0RkFoekJxUUowTlhMOTR3V2U0TXgzS2hTaWVZaktSc2NibVRxMjZmakRLOElvT0xiUkpEYnI0REtsRkFDNS1nNFZPYXFlRW9oTGlxUTkxLWpNQ0xIdlpnZFhQVk9Iay05T3hheTdIS2hQNGNrMXc5X3JYYnp4b1luZw?oc=5",
@@ -462,7 +519,7 @@
       "published": "2026-11-27T13:43:00+00:00"
     },
     {
-      "n": 18,
+      "n": 22,
       "title": "Marlboro maker Altria exploring Imperial Brands takeover in Big Tobacco mega deal",
       "source": "New York Post",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlp5ZXZ2ZlQ5TVU4aEFMMV9fQk9jR1dtcWpQS3RvNXFnZnlzNmlJeURXRUlmaVppc2lJdGFWWmJycE9RNWp3YWdKYi1jTWI3TXF0OVNNQmpQd1FweEdQRk85VFZ4Y2lndHJiQThXWDlRbDJReEpFRGlEYThrYjV4LVpvWTJUeGs5QWd0cVBON2pVUkcwU3l2YVRVaFBxMXNqS2I4Q3lfeHVVZlBDazVtN0otT0lpME9rcXlwZkV3?oc=5",
@@ -470,7 +527,7 @@
       "published": "2026-11-26T18:19:00+00:00"
     },
     {
-      "n": 19,
+      "n": 23,
       "title": "Altria Has Until Christmas Eve to Bid for $34 Billion Imperial Brands",
       "source": "24/7 Wall St.",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM05BLUxKdlF6UmpTS3BsUDhmUnlWTUFRUmxlSUUyRUgxWHRjTFdid3k5SVpKSnRoSWtBSm1IemtOZFJHejhqNXF3ajVfMmxmN2tyTW5ZaWMyZ0pqOXk2enhncG1PdGQtdkhBZkxoZmREeFB4bGV6ODB6MDdHRHZlV21UclYyT0xRQUF3N2VybDVtY01GQUVkNVpqV2RFN0dIRE9YQU9xeXk3MWlqZ0JLMHF3?oc=5",
@@ -478,7 +535,7 @@
       "published": "2026-11-27T13:17:00+00:00"
     },
     {
-      "n": 20,
+      "n": 24,
       "title": "Altria explores takeover bid for Imperial Brands",
       "source": "Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDB6MFYwMEJCMzYwVkJ6SUN1M0xlOVdKajZtaUx5MllIY3p0R3FmRUdpTUR2UndNUkNqZEN2WmhZamlSajBNRHNvNE83TTg3ejRCZFVIOEdpWmZoQV9LS2dGRjZHNmJjVENZOE9JVEM4VlhSbERFbXJvUFhOOUI0aXIyYTA?oc=5",
@@ -486,7 +543,7 @@
       "published": "2026-11-26T13:28:17+00:00"
     },
     {
-      "n": 21,
+      "n": 25,
       "title": "Marlboro maker Altria considers takeover bid for Imperial Brands",
       "source": "Big News Network.com",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTF3Yk9uWmtOSHVzc0pKY0QzQzVJM0N3dlVTNkExeDdtTHd5MVVIaXJ6TEZMcVJQVFdBY09jM1dFZ0h1UXJCbk0tN1I4RDhXeFVHWTZsSEdLNW1DTTJHY0hCQU9hM1NzUGpjMW1wUmlFZkFJMHJwWEhZTWhuLWs2Um9LZ1gxMmU2bjNlb3owa1dVOTIyaTVSZUNnSUdVcElQWk5ZY1pJV0dhZGU2Ynpj?oc=5",
@@ -494,7 +551,7 @@
       "published": "2026-11-28T16:09:00+00:00"
     },
     {
-      "n": 22,
+      "n": 26,
       "title": "Marlboro maker Altria considering takeover bid for Imperial Brands",
       "source": "The Guardian",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYzN2RmljbnFOMlZWbTYtc2U5MlhJMU0yS3hSTUN4QXQxNmpIUHJfQ09uTDd1NEwyUUgyX0NBUlhXTTdkUkd3RWh5SWg1VGdFUFBvdl9iaXlab1dFbmRnanpzM3lYN3VlMjRrbEJpNUtwRlQyNnFfNEVzYmt4VG1VVDF2SWxQY1FBT2FGQ1gxc1hpbC1jT0U1SVdNeXhTenlrZ1QxTTNweGZEb3JQUUI4OXQzMGNDUQ?oc=5",
@@ -502,220 +559,148 @@
       "published": "2026-11-26T14:41:00+00:00"
     },
     {
-      "n": 23,
-      "title": "Cognizant Closes Ohpen Deal, Rabobank Takes Minority Stake",
-      "source": "kalkine.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlcxZWVTRWZTWmJKb0ZXXzhYdUQyc3luZlM2bXZSVzJpNngxSTdjV2RyVTNyZTdfMjFEQlFadjB2TWx0bnRVS0lJT0JSb2JHQ0hlb2t1ZE1lOVRsN1A4U3M0MDI2QjhqTDVKZXNCdS1rdDlqamRUMUpCa2xYWTlUMTI2bjNkVEZyZzJRZjM0OUJmcV9EMTg5blhWZWc?oc=5",
-      "snippet": "kalkine.com",
-      "published": "2026-12-15T23:56:46+00:00"
-    },
-    {
-      "n": 24,
-      "title": "Cognizant (CTSH) Acquires Ohpen and Launches Mortgage Utility",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYkxGYXV0Y2VzcElCLWZQbVlXa3hqTmJYR1ZscHJpa3FjTE5NdXV2OWFrN1pSS29fcElYZjcxNFlxMzZmcTBCTXFSMTF4R2NQeXNESTRMWEkwTElQMzhLQnQwRHMwQVFIS2M0MUg0UmppclJQUkFCem9DV1MwWkt6djJNRExtMXJDX2JtWkJrNWg3cWRhVEd3Tmx1OV8xRV9HOU5RVDl5M3RZdHM3ekFnSkN4RURVSG8weWJQd2JR?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-15T11:14:00+00:00"
-    },
-    {
-      "n": 25,
-      "title": "The Quality Group agrees to acquire Kourtney Kardashian’s Lemme in a $1 billion deal",
-      "source": "Stack3d",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LdUZMXzdBMEgxME9oNEIxNDRpTTc3MUhoY0tjOS0tY0lzSU9kOWVfUlhPSWtRN1dyRjlXSkxKeWtEeW00Z2VDMW9oR0tublhZU0lfY3BvdTRpT2xmLVpNS1U4UktyRkpfTElHLUNOQlBFeHFlYUE?oc=5",
-      "snippet": "Stack3d",
-      "published": "2026-12-15T16:42:00+00:00"
-    },
-    {
-      "n": 26,
-      "title": "The Quality Group agrees $1 billion deal for Kourtney Kardashian Barker's Lemme",
-      "source": "TheIndustry.beauty",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZC05eUc3NC1USlpwMGV5U3REazV0dUIzUUJWcGUwZGtkZjhtVmVlQlpFa25DemliTFdDcy1ZRGZ6V3ZUZll6bHpIc2UtcF9ZYi1wdXFMTjdEb2VNVjVLeTQ0RUVEUWZrS05UMHdqbzk3MGJHT0ZDb01TaUI4clA3SDNER2NfNUw4UUhjVjFFdG95OEdEWUVZVWExVXE5QXVqQW1GeGhCUVk?oc=5",
-      "snippet": "TheIndustry.beauty",
-      "published": "2026-12-15T11:49:54+00:00"
-    },
-    {
       "n": 27,
-      "title": "Nscale eyed backdoor listing to tap Ionic's $561M cash as pressures mount",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHE0MDhFamZjVWRYakdEcHhKZUg4QnBLNk9DelBmMWowS2M5aEhwVXExcnFJN0k3Q1ExenFQSUcybFFZQ3Z6TlVacTRsU2ptMmp3a0RXSFp1M0p4V2NGdERTcVQ1cU45cUlLekVabVZjb1ZDQmFlWThrSURDSzZSSWRtNzI3b0EzYTNfaWViNElreEpXVDdHdDRzcGpCX09JVUdQWmx3MDVsUQ?oc=5",
-      "snippet": "Dealroom",
-      "published": "2026-12-15T12:58:06+00:00"
+      "title": "Goldman, Apollo Weigh $17 Billion Chip Debt Deal for Anthropic",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-16T17:16:15+00:00"
     },
     {
       "n": 28,
-      "title": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-15T09:00:33+00:00"
+      "title": "Goldman, Apollo in talks for Anthropic’s $17 billion chip financing, Bloomberg News reports By Reuters",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORVVYcWJ5dC1OdHpBZmp5Y3VZYkk3eV9mYVA4WG42OGk2d29QTVc5dV9VZUE1OV9qUTN1aVktXzR0UkZUTGNhS2lmN3AtTjdyaUY3VlJlYkR2Rzd0QmFsSmFFU2taVzNpbXRGTUZkSnJWa0hmRTZleExMN0hKcjJ0UXJSMDBNQW5mZjdMNGhoQmpZVVNBRlNMc3lGNUVpYVFHYTJ5MDRZdnJrMHFwdjJic1ZsNGtCLVJoemZVcXk4YkVjeGQxN3BqV1dRZEY0MDJ2WHpGbWZGdDFWOUlo?oc=5",
+      "snippet": "Investing.com",
+      "published": "2026-12-16T16:52:30+00:00"
     },
     {
       "n": 29,
-      "title": "Nscale Weighed Reverse Merger With Ionic Digital Before Talks Collapsed",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42c2NUMS1HTlZJTUVETVVFMjg3bE5Kd0RZYnljTlJ2d1UzcmdaT1UydjZlcW1FMzVCOTcwTDJrd3h6VC15T0Q2YjU1c25Dc3JsT01Kc25sSVJScHZtOFZidjJWQjhkQVl1a2NQb3pXcFdNY1ZKOEE?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-12-14T23:25:00+00:00"
+      "title": "Goldman Sachs, Apollo mull $17B chip debt deal for Anthropic - report",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTEFiNkFIS1dnZlpHVTBBd011YkFFVU1fMFFKM3ZDaUlNdEJFR1ZYbkxYVUNnVGY0Q2JSNG1TQUFoWXlfc2pEVllBTE5Dc25MTWVIRVhQNHdjOTJaMHcwYlVzRTZjNmZXSFNDVGRVSWFObHZqNnU3dzEzY2J1ZllGMVJuSlJBQkw1RTlpVGVILWgweUFsVWIzX3RQeGhBenhlMk5PQjBZQmI1azVud0FKeHhXTjUzSmZVU2hjNnVFQlNCYy1NOHhZ?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-16T16:37:48+00:00"
     },
     {
       "n": 30,
-      "title": "Exclusive-Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say",
-      "source": "Durham Herald Sun",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1V1dlNnNQRkgtazhWcnEyU1dNTjIzUFZzWkRrOG1PM0RDejFFd0hEcDhlanJtVXRZWGVrTlRhbXVEYzhMdXR0RkMwdmJLX0k4TFdUT0NfQUh4aVhjRjh5NjAyM0NaYVlkZ0prUExR?oc=5",
-      "snippet": "Durham Herald Sun",
-      "published": "2026-12-15T00:01:08+00:00"
+      "title": "Guidewire Completes Acquisition of Hyperexponential in Deal Worth Up to $2.1 Billion",
+      "source": "citybiz",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVdhSUxwSndQdFIteDZzQ0hxNGp0SnZJQnhTLVFoeHZzTHJkcVpybm9GeXNkMXFfS180Q2w4Z1RGeGR1eXdHQmRVdjk2dnhHbVlyeWU3U1NrUG9yemVacFBBM3R5dEdOa0RSclBsdktLUklUWXNid0FqYU52ejZnTFRpZmZfTDhiR0tKSVh1WmwxZ0dqNmtCNWRmbHBYVFNMTlNKNzF4ZXlRdXZQanAzcGZ2U1FXQkdEc3BhZ1h6TQ?oc=5",
+      "snippet": "citybiz",
+      "published": "2026-12-16T13:22:50+00:00"
     },
     {
       "n": 31,
-      "title": "MTN group weighs R44bn takeover bid for Telkom.",
-      "source": "Fullview",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pdVViclZGbWwtcEhpbWpNYm9PYjlvOGtPYVVOdWFfMWM2WmpzcVVJQU0wZDNTb3IzWkNFZXhrVmpOUjFFZWNCNEJNaWlZMjVQZ29VS25oZmk0bzdQZ19RM1p6SEtOUUd2dXJVWmdaQXpQTWM3c0YtVk5B?oc=5",
-      "snippet": "Fullview",
-      "published": "2026-12-15T12:50:09+00:00"
+      "title": "Guidewire Completes Acquisition of hyperexponential",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXcxSFpTbUxCYmtyVHllTWJENEc0MkFFb2FFTDg2UUwyNEp3UlJoMW83aWJJazFfQzRLMXh5dmFVbzhEWXlmUmdRNDdPWDFqTnZPZHprbTdHNldDVlFXMWNDalNhQmFpX1JyTWJ3N0F4Si0yTHZPWkZFOUpDamduWmxjVS0tb1hRcTl4YldOTWtOYnlxR2N5N2F3?oc=5",
+      "snippet": "Quantisnow",
+      "published": "2026-12-16T09:04:12+00:00"
     },
     {
       "n": 32,
-      "title": "MTN Group considers offering over USD 2 bln to acquire Telkom South Africa - report",
-      "source": "Telecompaper",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUXNra29fNjE2UnZQajFRVDNnT0VBOS1FdlktY1BEWDNvM1FUam5La0pPSm5NMTVkOWlYUXdTZWxNVENPNENXVWlmbk1oaEFLcnJXY1U3ZTNFTUZNbEs4eWVBa1FKNFgtWXFmYmR3R0lxb1ZVR19OT201aDdTMllTc3Q1ZlBkU3Y4c29RWnNRdkFGRUlTYXNUVlR6d3dEUFFBelV4R3Q2eUtWYzh6am1zWVVvZEZzMURqMDM4Wk9PdlFqZw?oc=5",
-      "snippet": "Telecompaper",
-      "published": "2026-12-15T09:56:36+00:00"
+      "title": "Guidewire completes $1.7bn hyperexponential acquisition",
+      "source": "Insurance Business",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUhtWDdZU2VvSy1vU2l2SUUxSF90UWE4YjJkVkVaMnZZdzR6czA4bldDZ3VYY0xHcTYxelljT2kxbkxWd2gtZjUxQldNUEZXY3N3cnlZNGNxMXdnVzFPcEpWWlRGcHpvS2M2VzNDMENoeGNzbjBQaVJ5N1Y1RFJ6SGlvRWJzT2psZV9hNXYtUWt1eFhxNGlYOE9zbmtZTjJrd3p3Qk1OeTdMa0M1a1RTeWtjekZVWmwtazVOdDZUSmY3eFp0dGNKaUZQa0k?oc=5",
+      "snippet": "Insurance Business",
+      "published": "2026-12-16T08:05:27+00:00"
     },
     {
       "n": 33,
-      "title": "MTN Revives $2.2bn Telkom Takeover Bid Four Years After 2022 Talks Collapsed",
-      "source": "Techeconomy",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wWWRhcGdwN3ZrSXVXVURaNWZCTW0tS3hRdk56NDdOWEp6eGplNUtoWnJfamtjLWpNSGZfbWVSTGhRa1JuT3Q2UEZqY1FvRUI0cnp2Y3V1RkdiZXhOUUxuSlRacVBOeHZ5eGdF?oc=5",
-      "snippet": "Techeconomy",
-      "published": "2026-11-16T13:02:04+00:00"
+      "title": "Reservoir to be taken private by Wesbild and Richmond Hill in $1.2B deal",
+      "source": "Music Business Worldwide",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMnM2VmdOQ2VISFVITXE3bnl3ejF5RHNmNlJ6N3JtbjB4WGUtMVBubDdwNFAyYTdTcldUX1ZXSnVzLTdKa1J2eDZwMi1sVTgzQm11cFVleTkxUGVNeTNyOUswOF81Z3ZNdjBPYmtqRE8zRmR5cjhJVTZyTzctd09fdGZGU0Vyc19KR210Zjg0VllfaUpmR0MtNHFabjdaVzh1b3BmV1BJQ3VpNnh2QU9KaQ?oc=5",
+      "snippet": "Music Business Worldwide",
+      "published": "2026-12-16T14:15:05+00:00"
     },
     {
       "n": 34,
-      "title": "MTN weighs R44bn takeover bid for Telkom",
-      "source": "Moneyweb",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQkdsU2FvOFBlbXEzbV8yaXBGZ0NKQ19KQXpDbGR1MnRJYU9Mb0pPWlJVR1dsRG1uc0VrVXhXamVtVm5uQWFfUFFYYVlNMlF4NldoSktmZmVlRDNXbzBCN25QU0ZhYm9xcGZSY2VCdG90M2h5MzVGZkxIUDNGeTY4MTAycmRqTWcxa1FXTjlrSzNtR2JjYUJzZA?oc=5",
-      "snippet": "Moneyweb",
-      "published": "2026-12-15T02:06:19+00:00"
+      "title": "Reservoir Media to Go Private for $11.75 Per Share in Wesbild- and Richmond Hill-Led Deal",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcW9VandrWWdLWkg5Nld6NUlncEhOTzJ3N3k4WnFUTFFIQS1rZXU0SUYxRHhMMWg1U092NEFNWlZiWG52YkJlNEdJdElKLWZFUk9KeFhSZ3lhV1hpRGp1bTY1OGVsQmMzM3VHWWp4MUlaQWtsSVZyOFlkSjdqSi05N0tnTkp3dHlxVVVBUWRCdE5wTEVUMVZFU0p6VUd3U3FLQ3I5X3k4RjNRMzVCdjYxbG9udE1rYV8wbGRPbldCaXprUXhRdkh2MDZHbUVNWTJxNTRKQTZmemR5QUhnUzJZbkN4RQ?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-16T13:53:08+00:00"
     },
     {
       "n": 35,
-      "title": "MTN’s plan to take the fight to Vodacom by buying Telkom",
-      "source": "Daily Investor",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM2IzNVhpN1RISElPR2pqNk1SeG94dDVodEVXTjlfOTg3YnNILVpSTHdBTmdCUWZtck9Rd0ExM1ZqWlhEVDR6M0xhRFdod0UtLWwyTjlNQVJmdmtuUTU5dWNBUktUZ1gxZjJKMzl0b0MtakNORUtYZ1FKY0FXVklCR2ZuX1laWkc5elNnQlNObncxM0h3YzdIN3c2RUNsRlZMUEZKdC1CdXRpNENl?oc=5",
-      "snippet": "Daily Investor",
-      "published": "2026-11-28T13:00:00+00:00"
+      "title": "AROBS to acquire Carl Zeiss Digital Innovation GmbH in a landmark deal",
+      "source": "Business Review",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWkQwTFNmN1FUYWQ0eHFxMmppUUV6Q1dZbTExUmx0azVhSjJWX0p1UUJBX2kyMTBLWnpFalhSOERxcXdtVGFuQUcyQkZqMzdrbW13WmZIWXg4ZG9SbHFveHZfMWxSem9EdVpjZE9wWmZxLVAzTEJRVk1OWmhFa3pWV0Y4azEyOUIyWnZjbUJJeDRMdGxXRllJVWZzSnI2OFRaWVNkYmtDY2tWQjZWb3ZVc2d3?oc=5",
+      "snippet": "Business Review",
+      "published": "2026-12-16T11:46:02+00:00"
     },
     {
       "n": 36,
-      "title": "Telkom bid: government could become an MTN shareholder",
-      "source": "Johannesburg Sunday World",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObmJkendSd0FSOFpMWjY1QjNsRW1uYU5VRVVhb1pUU1NXQWwtRVdtaGM2SEJIdmVVQTdVb2VOd2hlQlJNYjY3d014X05MeXFKWTJNQjZNRDUxTmpxMnZNVkxYTzhpdHdiT1I0dk1QMUhmMlZ0LWFieFlfeHpJakdLS3ZmYTAwRHRzR3B4aHlxNzFKQXN2djRKVmw5ZVdMejhj?oc=5",
-      "snippet": "Johannesburg Sunday World",
-      "published": "2026-11-29T18:15:18+00:00"
+      "title": "Romanian tech group AROBS acquires Carl Zeiss Digital Innovation GmbH in a landmark deal",
+      "source": "Romania Insider",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUZWRnBkdXR2NnpseDM3cHRZRmVGbFJVa2RVWC1QN1liSzctX0NYTnpacmpacjZtQmJwWDg3Snk1ZUY0b2hocUdtSlBoSTBFUGdMNlhWSlZ3bkM4X2Z5STE2UWpNM1JWdE9Ia2NOLTEwZmV1ZjNla2VmbExjNWJ2UjZIcS1lQ2JSQm5VaUZDdE13aFZISE5ZOGVn?oc=5",
+      "snippet": "Romania Insider",
+      "published": "2026-12-16T11:44:30+00:00"
     },
     {
       "n": 37,
-      "title": "Software vendor Tecsys agrees to $897-million private equity buyout as TSX software listings dwindle",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRFFtYjI0bFdCaHVUTldVYWt5dXE2UUJtbi1oT3U0SDkxbGVjRFA4Zl9vNi1uTV9PM2lvczY2cHhRRWJqT0gzSXhFbG1OYzBUVGsyclZteTZlaTBNeks4SGdpMzViVUliYmNIc1ZpTmVLU25rSGVFaGVpbWRvaXZWUFRTb0VfZDJVNjR3WVhIcV9EYWw4d1JrOXdPVUt6bTdUOXpYX2dNcXJxLWFIY3pLNW9BMjNFNUUwenI0?oc=5",
-      "snippet": "The Globe and Mail",
-      "published": "2026-12-16T02:00:37+00:00"
+      "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
+      "source": "yoursun.com",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcjdsUFZLOHdLVklYbncyWkJTeWVPbmo2WDY4a1BmdFpJS25PUkF1S056ZVNpQzlNQkRUZjB4R191bjVhRy1XbzhXOC05RncyVWp5eGt1Z1RPZ3Y1cjdsUkxrXzhnUGowRHozc2diOW9lcXJsRm5zNXd0VklCdlVtcTZzSkg2RVVackM5MXRScmNIS0pqUkJGclNSVXJFcE8zWG1DbENyRFJLTnNrMlZraUtSWGQtNVdBUUIxY2YtLTFVNmgydWVYREZKMVdLMXRqMDR6Zk9xQWlLZ1V5cU0tRTFRY1lBU2NvcFE?oc=5",
+      "snippet": "yoursun.com",
+      "published": "2026-12-16T19:39:00+00:00"
     },
     {
       "n": 38,
-      "title": "Tecsys Inc. (TCS) Agrees to C$897M Cash Acquisition at 56% Premium",
+      "title": "Statement from the independent bid committee of Qliro in relation to Svea Bank’s public cash offer",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZktrS29xUG9MdHY4QnNmeXAyd0Ixa25qRVkxYVNvYjRnNUJ2VHhIU1A5eko5eFROOUZ6bW54SDVjTHZNdGZOcHBDanNuaWY3c2FXTXVLS0FSdmQxX1htdDF6alhWSTFDV1dBV3hnZ3AyVW5sY1ZwbDVOc3NKVy1Zb2twR1Zwcmh6QXN5NmpMWFpGUWpTY1JHX2FQenNHb0h6ZW94bzJzMHhCQVhzV2NnQlBFU0wtY2FmeGVpUE5qaFlBUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc19jRU1pZlM1cUJZTzNYX3pBS05EME96M2pUSUN2TzJSQnFMNkpuZzBmYm9FcmJMQ00yNE5PUjNkS3V4ZGhmdE9ORTNLVnpGYTZiR3BNYVdhaWpvOTRTUV8wRkJCVm84d2Y3eG9tbHlubUx4VmthSEVjcXRLa0haa1g1RXp1Q2k5bFBBNVo5WC1WTms0blNZRnRvNGZxS0ZtX3hvR29Rc0FneWxTcERnWnlCcmV4eGc4bThjTjcxSjRUd0I2SkNUa1JyWE1BbnJKd3hJY2d3WjlOX29HZ1dPTExfN01vTng3X25Gd2dsRVRwRlMtRDI0?oc=5",
       "snippet": "TradingView",
-      "published": "2026-12-15T12:00:00+00:00"
+      "published": "2026-12-16T19:30:00+00:00"
     },
     {
       "n": 39,
-      "title": "Tecsys to be Acquired by Haveli Investments for C$60.00 Per Share in Cash",
-      "source": "PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSUJ1QlVCRF9BNjJTbUVOX21najY0NVZkUG9FTnFxRUY0MU43TlpQakc5ck5PdnBFTTNfc25sdm5pR0dkWmtHTjA4MEJLV0l5dVZ4T2hwd3pVVU9jd0NIdXFRRFI0dElNVXBiRzE5MHJNYTBZTHFDUUozdUowcC03SUNOdmJEMUNwY2lLLThUTm5WUGRRb2FIWmtlMTdzWVNkejN6S1l1bE9DV2hqNFp2QjI3ZDIwdjdpYnBYOFFpNGZ2dElUZGRV?oc=5",
-      "snippet": "PR Newswire",
-      "published": "2026-12-15T12:00:00+00:00"
+      "title": "Bass Pro Shops Parent Company Expected to Buy Sportsman’s Warehouse",
+      "source": "Wired2Fish",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjNzSE55cDQ0U0pIdVhJdFN6TERsTWlJQnJxeXNLeTNIZ1Y2LWNRSGFYWnpCUnFobHo1Njc4ckNuV21BQWhmWmhtdU53SVlsM1Bwd096TDVzM2RqenFSX25USnNNTW03dngtSTlwR3FEYWEyUE5kQVBhVzNnckhrZjF5Z0RVdjE0SkttNkxnc0J4UWl5QWhKX2puYlNJc05yWmc?oc=5",
+      "snippet": "Wired2Fish",
+      "published": "2026-12-16T17:45:00+00:00"
     },
     {
       "n": 40,
-      "title": "Aerospace firm Melrose in talks over £8.8bn private equity takeover bid",
-      "source": "London Evening Standard",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWndRLVh0TUZRX2thdXZXamJmUDBNRU1kazR6RVJ1SkU1YjZpR2ZHMW1GNm9DcmVHbG9ZTmhtNkpMTTJrVHQxSVBVOExXTjFxdjlaY2Q4c1BpVTV6R2JpdmdqQ0ZGWlhfajZYTDdTMFBoNTVaaFY5UUhKcU9NNzB6dEY0YXhLclNCRmpiVGZXZHlJNm1LckdPLXhGSzFQOFN6YWw2LXZFR2pLb3ZFUEpB?oc=5",
-      "snippet": "London Evening Standard",
-      "published": "2026-12-09T16:48:43+00:00"
+      "title": "Gerresheimer confirms private equity takeover talks",
+      "source": "Packaging Dive",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTm9oeldNZXMwSzRCUEtsVk1paUZWakZ6Qm40T3ZqelZWSzh1OV93UndhcVh4clhGVjRtRnFVNmxPeUdSV0hiT2Q2cHlzNWthTzAxUmZMZ2VkVlBaXzUzMnBBek5fZ0NwaUVWbG41Snc4eERTckdfN24wa0tSdFJIV1JHNlV5NmV1RDg0aEpUTkpIUEVIU1hsaDdaUktfdw?oc=5",
+      "snippet": "Packaging Dive",
+      "published": "2026-12-16T17:17:49+00:00"
     },
     {
       "n": 41,
-      "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdW5BcFJTT2VHRldBYlFXNUJOU1hrRzZETXkwTS0xXzlLT1lENDJwRExYVHB1VVBrcFZlZUljUXV3UGloQWN3YkhCSjdJSVc0OGpVaTItS2VLYlVWOTF2ZmhZNlU2WVVJN1lSTnF2MTA1TlZUd1Q4YTZ5V0U2bFZGNEVDS0lIQWduSWxtMW9hNTY0UWp3TUFwQUFYdkowUE0wSnowMEJzUTdqcXZsSmRFbmRZUQ?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-16T02:00:00+00:00"
+      "title": "Mark Walter, TWG Global in talks to resolve criminal probe - report",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1BRcFY1RnB6ZjlFeWhlZkJ3d083ZUxZcC1NelNUX1BGdDJZM2lMZUpnZ1pEYkFuVE9qbEJOaEREQ2dSdVFHSjNCTlZaYnczUEdsdzBCUDZ2NDE0Y0VncTctRWxpMS1jQ3kyeWVybFg2akpHSzctTThzVEZhbjRBa19odzg3Ni04S2Z6OE5YbVRrako4NjFna2hvbnRCMVdFcmRHOXJOeEhhUVBVSzNRRk9ZSG9fc25zMnY4Sk5aWXJzbjBzYkE?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-16T17:06:33+00:00"
     },
     {
       "n": 42,
-      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-16T03:13:54+00:00"
+      "title": "Inwit's top shareholders launch $1.8bn buyout of Italian towerco",
+      "source": "Data Center Dynamics",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOHJ1bDgyLV9BOWdic19MUERiUmxUR0NMYWM4ck5zYXFrYnQ4UE9oUWVoRFU1bFFXMS11anBNNnh6S0NXSE0ybGJMa1ZiTlZXd1F6eFhuaGNvdERvdl81bWZfeF9PWFZVb0hhal83Ny04c1ZQSUM3V3J4anQtVXctcHRlWkh2djdxdUxNWlFEemo1dmtpVmpZQjBGRHV6Z1VFLVJlb21jM1M?oc=5",
+      "snippet": "Data Center Dynamics",
+      "published": "2026-12-16T16:58:26+00:00"
     },
     {
       "n": 43,
-      "title": "CB Industrial Product hits 13-month high on takeover bid",
-      "source": "KLSE Screener",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHlZQXVCcDYxaU9JT3JZQW56Y254Qk8tV2ZLM3dyWmx2V2s3dlNJLWRLbThERG9EdGpMTEVFdEF3OTRQVjRQQ3hZZUd5bVJ4R1RnT1BidlZaZWZBVlpDcnV2akowTzllVXN1a011ZGxjU0J4MHVsaTRpU05FTHVKV3RMUGRiNnBGU0cxUmhWeVVwWVIxdTJvc09NRnJpcEpHYlBPRlE2cFpudw?oc=5",
-      "snippet": "KLSE Screener",
-      "published": "2026-12-16T02:38:06+00:00"
+      "title": "BioStem Technologies Amends BioTissue Acquisition Agreement",
+      "source": "Ortho Spine News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcFlWUzdEblZkTy1ndFZxMjF3QUVBWkZaVW9EcUx6N1NOdWxSQlNneDRyMmFOM2xtRkRUeVhSS2s1VC1ybjdBMC15RUVDMUtBQkZLOGxtdjZKc0dFSk5GTWJ3c094eVJUMktqTG40c0UzMl9yTV9qeGhPX2pPV0NGMGtjZWg5amlZSXdHeFc3bE4zS2ZNOEo3T0xUaHEwbXM?oc=5",
+      "snippet": "Ortho Spine News",
+      "published": "2026-12-16T16:58:00+00:00"
     },
     {
       "n": 44,
-      "title": "CB Industrial founder launches RM274m takeover offer at RM1.35 per share",
-      "source": "The Malaysian Reserve",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM0s3UmdLYnZCMnEteTFYUkZZMzBqZ1dubGhZWTY0LVlTZTg3dkd1aFVPcnF2dE5VbzdHeDFMTDdCek9abXphSElQUklQckllOWhxb25RU1N2UTJGV21iV0E1RFdjV3hDSVNMejBCVFpBS3E1RzZ6TTZncmt5Yk9OSnJCYXpmZmxSdEtXa1VnMHlJRlJyVHRlTEF1M0xmSm5COE9JV29TS3djcGR2ZW9lem5JREIzV3M?oc=5",
-      "snippet": "The Malaysian Reserve",
-      "published": "2026-12-16T02:31:34+00:00"
-    },
-    {
-      "n": 45,
-      "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
-      "source": "AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YTDBJUktGQlZnN1RnMm1LRmpCa25LcVZZLU13M2RlcXhJNlJ5MGpfMENuVmxVV2tLSVE2WDdiZHh3TVliTWxtM080NmtXckxnMnNMMWZ1WGZnSVhZTXFSbW5NbDZKdEwyYUs3OGF3c3lsdHdHendOcjBQTQ?oc=5",
-      "snippet": "AOL.com",
-      "published": "2026-12-16T01:11:00+00:00"
-    },
-    {
-      "n": 46,
-      "title": "SpaceX and Tesla merger talks officially terminated",
-      "source": "Crypto Briefing",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTEVYUHVmT185N2IyTXBwYTVvc3JUN2w2NEI2ckhKWkVHc1Z6ODd2LXdfc2dFM0lLSXFrTDJUZHdlQXp3Unp2Y2hMWVh2MzNScjI3N3l4X25hWENKZ2N3MEtpSXlkN2NOZThVcWxrZTZMeEpxWVoteHR3SGhLaUlKR1kzbUZlUQ?oc=5",
-      "snippet": "Crypto Briefing",
-      "published": "2026-12-16T00:56:43+00:00"
-    },
-    {
-      "n": 47,
-      "title": "Lynx Software hires Goldman to explore sale, sources say",
-      "source": "KLSE Screener",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNl9JT2tRbm5WOWdJLXY5YUF2aUY4RVphSVI0YWFTb1R0NXp3eTZvT08tcTMzYzdTWXVUcDJkSXFuVlB2Z29LU3dxbVBFbUVHMFhwUXZWSGxEZU9ZanBrU2h5ZzJJVnIxaXdtVUVmYUx5QnVFS3p0akUxbEVWb1dYa0ZYMC1FTTFGRnR2R0tXOF9iWGxvWFdQaGNTQmtiaDRHb3AtX1prT0s?oc=5",
-      "snippet": "KLSE Screener",
-      "published": "2026-12-16T00:28:51+00:00"
-    },
-    {
-      "n": 48,
-      "title": "Predators swoop on nine FTSE 100 companies in 2026",
-      "source": "This is Money",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPNmJldjJiWWlmSnc1QlZXb0RLUGczeWN0R0pXLXBOY0hvZzdEeE9rWlE0VzF0NWc4aGFRemppY1NmX0hGTVI5bmRES0xmSTNaRnYzTWpSLUp0U0ZNMVE2cDFRY0hqMVU5MnFPUkhzbVR6Qy1TdDZabzZwVm9lLWNfZDhrOE1sQVhPQnNJa2Nlb2ZaNWlfS1ZLdk1VTTBsWE5UdDhpbjQ1M09sYUZoSmx5SjNLOTF5SHppNncyTWgwdzd1eGUwNGRSOG0yZllQZ2dCelpYZmotcUJIU2VFUVk5RmtDcW1GWkdlSWx2T0NQeFBzTWxRbTRaN1NadlZjeXowM1YxeEdSRU1DVXl0QWtLNVhjM3c1Zm5GczVYTDFR?oc=5",
-      "snippet": "This is Money",
-      "published": "2026-12-16T00:01:00+00:00"
-    },
-    {
-      "n": 49,
-      "title": "Integra Capital Announces Intention to Make All-Cash Takeover Bid to Acquire Outstanding Common Shares of Resouro Strategic Metals for C$0.24 Per Common Share",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxONVVEV1h1VHhNaWNENGlUYzRLYVd4dXBONkliSlBZZ21hZjl6cDg2bE1NRTF0ZkxsTlZnNVo1X2ZMc1Jaa2doYTdzYjhlVVo2TDVuRGpYSEFzdVNzZGpHYVpQWldhcjhnYjBZUFhJVm1JQk00MGphREFBSzk1OU1OSnBZQWFLSDdJZ2FrTWx5VXVUWWZJbHhJQTZ5ZVB2cUlHMXdhY0pVOEFqNUZoNElBSFh3UDZ4emtuM0xqZkNGN2hKNjZnc1V4ZDFRXzdzbFctOFdQckFIanB5RVpRdmt0TXVqUy1vU3l2MDNIbFMwa0owcTUzMmtlV0Y4dkw5MFlSTVU1M3Z3bHpOaE1HZTM1QkNVaHV3NlhmV2JPUnc0NGFJZ0JVU3lBTml6Rkk2ZmN3VE12cTZqWmRCNHk2cWc0cHYydEVJZkRJajluZEN1WdIB1AJBVV95cUxQM3RpQUFzTVZFSEtEUVc4UHFyRU9MV3N1d1dCZFVKWEJQUGJ1ZnlqT3lYQW94R0ZISVpia0hqMUxYcFhJYkE4MlRlMmlwRkJvem05LWItZmVIamktUGdCbTB0LTJvUzlHd3dXWG5aMm5uT0pNR2dTam40RFV3a3dtaHVmV2Y0WEFjS2w2U3I0aWkzQWlPYXlTeW1TSVpQa2N6ZFk1RGVqUzBQa29ScmhCVU5YWUV1THhuZ3ZRRFZnbzR6QVB4MmlQYUsxX2MwUWVJcS02WktmSkxoUURVaTlwSDJpdGVad2E0bVl4SFZ2NHFFanoyVU1TTHdSMGU3Rkw2VVVIaWl2LVZDR0tSNUlnYnAwdzhhTnl1RFItSXdHOHlyMlRBSDA1ZW83eU9MaWxkZW5pejJxRlJCU2gzdG5qcEtKbTlBZ0JiVGNDTHhjeGdDM2Zi?oc=5",
-      "snippet": "The Manila Times",
-      "published": "2026-12-15T23:38:08+00:00"
+      "title": "Harmony Biosciences agrees to acquire Neurelis in a $585 million cash deal",
+      "source": "kalkine.ca",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa24xQ3NzWTZlU2FBamtNdzVMWDE0UDFzZkJUZmRuTjZ6Q0tlR3hZbzY0dzRWS3NHRzRickFPLUdwRFNwVDk3dW9wRUZZemcxQzJZVXRzajFOdWlFLW1RSUVTMkxvMk1KbG11UEpQYkNLemhuYi1YOXhwS1JhTkhOOTBfeFlqTW5iUktmeVk0YmhNMVJwWTJSUVFIQXVJd1A2SHNpclk3Zk0xTllUdG5Z?oc=5",
+      "snippet": "kalkine.ca",
+      "published": "2026-12-16T16:46:00+00:00"
     }
   ],
   "cited": [
@@ -724,23 +709,23 @@
     3,
     4,
     5,
-    6,
-    7,
-    8,
+    9,
+    10,
+    11,
+    12,
+    13,
     14,
     15,
     16,
-    18,
-    19,
-    20,
+    17,
     21,
+    22,
     23,
     24,
-    25,
-    26,
     27,
     28,
     29,
+    30,
     31,
     32,
     33,
@@ -749,42 +734,86 @@
     36,
     37,
     38,
-    39,
-    41,
-    42,
-    43,
-    44
+    39
   ],
   "invalid_citations": [],
-  "example_prompt": "Deal: AstraZeneca and Rhythm.\nStage: Announced.\n\nHeadlines:\n[1] Sahi, Dec 15 11:09 PM ET: AstraZeneca To Acquire Rhythm Pharmaceuticals For Up To $11.2 Billion\n    Sahi\n[2] CEOWORLD magazine, Dec 15 07:07 PM ET: AstraZeneca-Rhythm deal: $10.1 billion cash, $1.1 billion contingent, 48% premium\n    CEOWORLD magazine\n[3] TipRanks, Dec 15 04:41 PM ET: AstraZeneca Agrees to Acquire Rhythm Pharmaceuticals for Approximately $10.1 Billion at 0.2% Premium to Dec. 14, 2026 Close\n    TipRanks\n[4] Quantisnow, Dec 15 04:23 PM ET: RYTM: Rhythm agrees to be acquired by AstraZeneca, close expected H1 2027\n    Quantisnow\n[5] Investing.com, Dec 15 02:16 PM ET: AstraZeneca strikes $11 billion deal for rare obesity drugmaker Rhythm By Reuters\n    Investing.com\n[6] Reuters, Dec 15 01:01 PM ET: AstraZeneca strikes $11 billion deal for rare obesity drugmaker Rhythm\n    Reuters\n[7] ETPharma, Dec 15 12:45 PM ET: AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm\n    ETPharma\n[8] BBN Times, Dec 15 12:22 PM ET: AstraZeneca to Buy Obesity Drugmaker Rhythm Pharmaceuticals for Up to $11.2bn\n    BBN Times\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: AppLovin and Criteo.\nStage: Announced.\n\nHeadlines:\n[1] Benzinga, Dec 16 10:47 AM ET: AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium\n    Benzinga\n[2] MarkHub24, Dec 16 10:31 AM ET: AppLovin makes $1.5 billion binding offer for Criteo\n    MarkHub24\n[3] Digiday, Dec 16 09:31 AM ET: AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation\n    Digiday\n[4] Quantisnow, Dec 16 08:49 AM ET: CRTO: Criteo agrees to $27.50 per share cash sale to AppLovin\n    Quantisnow\n[5] Business Wire, Dec 16 08:05 AM ET: AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business\n    Business Wire\n[6] Global Banking & Finance Review, Nov 17 03:24 PM ET: AppLovin in Talks to Acquire Criteo, Boosting Ad Tech Mergers\n    Global Banking & Finance Review\n[7] NAI500, Nov 18 01:30 AM ET: AppLovin Pursues Acquisition Talks With Criteo as Strong Performance Supports Expansion Plans\n    NAI500\n[8] BigGo Finance, Nov 17 04:56 PM ET: AppLovin in Talks to Buy Criteo as Ad-Tech Consolidation Accelerates\n    BigGo Finance\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "AstraZeneca / Rhythm",
-      "query": "AstraZeneca Rhythm acquisition merger deal",
+      "deal": "AppLovin / Criteo",
+      "query": "AppLovin Criteo acquisition merger deal",
       "hits": [
         {
-          "n": 9,
-          "similarity": 0.864
+          "n": 6,
+          "similarity": 0.841
         },
         {
-          "n": 10,
-          "similarity": 0.847
+          "n": 1,
+          "similarity": 0.828
+        },
+        {
+          "n": 7,
+          "similarity": 0.826
         },
         {
           "n": 3,
-          "similarity": 0.845
+          "similarity": 0.813
+        },
+        {
+          "n": 8,
+          "similarity": 0.812
+        },
+        {
+          "n": 5,
+          "similarity": 0.811
+        }
+      ]
+    },
+    {
+      "deal": "Anthropic / Nvidia",
+      "query": "Anthropic Nvidia acquisition merger deal",
+      "hits": [
+        {
+          "n": 12,
+          "similarity": 0.792
         },
         {
           "n": 11,
-          "similarity": 0.84
+          "similarity": 0.792
         },
         {
-          "n": 12,
-          "similarity": 0.84
+          "n": 10,
+          "similarity": 0.758
+        },
+        {
+          "n": 9,
+          "similarity": 0.747
+        }
+      ]
+    },
+    {
+      "deal": "First Majestic / Endeavour Silver",
+      "query": "First Majestic Endeavour Silver acquisition merger deal",
+      "hits": [
+        {
+          "n": 15,
+          "similarity": 0.871
+        },
+        {
+          "n": 17,
+          "similarity": 0.853
+        },
+        {
+          "n": 14,
+          "similarity": 0.845
         },
         {
           "n": 13,
-          "similarity": 0.838
+          "similarity": 0.825
+        },
+        {
+          "n": 16,
+          "similarity": 0.801
         }
       ]
     },
@@ -793,149 +822,105 @@
       "query": "Altria Imperial Brands acquisition merger deal",
       "hits": [
         {
-          "n": 17,
+          "n": 21,
           "similarity": 0.811
         },
         {
-          "n": 18,
+          "n": 22,
           "similarity": 0.791
         },
         {
-          "n": 19,
+          "n": 23,
           "similarity": 0.788
         },
         {
-          "n": 20,
+          "n": 24,
           "similarity": 0.78
         },
         {
-          "n": 21,
+          "n": 25,
           "similarity": 0.78
         },
         {
-          "n": 22,
+          "n": 26,
           "similarity": 0.772
         }
       ]
     },
     {
-      "deal": "Cognizant / Ohpen",
-      "query": "Cognizant Ohpen acquisition merger deal",
-      "hits": [
-        {
-          "n": 24,
-          "similarity": 0.761
-        },
-        {
-          "n": 23,
-          "similarity": 0.733
-        }
-      ]
-    },
-    {
-      "deal": "The Quality Group / Lemme",
-      "query": "The Quality Group Lemme acquisition merger deal",
-      "hits": [
-        {
-          "n": 25,
-          "similarity": 0.792
-        },
-        {
-          "n": 26,
-          "similarity": 0.747
-        }
-      ]
-    },
-    {
-      "deal": "Nscale / Ionic",
-      "query": "Nscale Ionic acquisition merger deal",
+      "deal": "Goldman / Anthropic",
+      "query": "Goldman Anthropic acquisition merger deal",
       "hits": [
         {
           "n": 28,
-          "similarity": 0.806
+          "similarity": 0.714
         },
         {
           "n": 29,
-          "similarity": 0.791
-        },
-        {
-          "n": 30,
-          "similarity": 0.78
+          "similarity": 0.712
         },
         {
           "n": 27,
-          "similarity": 0.724
+          "similarity": 0.709
+        },
+        {
+          "n": 10,
+          "similarity": 0.701
         }
       ]
     },
     {
-      "deal": "MTN group / Telkom",
-      "query": "MTN group Telkom acquisition merger deal",
+      "deal": "Guidewire / hyperexponential",
+      "query": "Guidewire hyperexponential acquisition merger deal",
       "hits": [
         {
-          "n": 31,
-          "similarity": 0.807
+          "n": 30,
+          "similarity": 0.841
         },
         {
           "n": 32,
-          "similarity": 0.802
+          "similarity": 0.826
         },
         {
+          "n": 31,
+          "similarity": 0.768
+        }
+      ]
+    },
+    {
+      "deal": "Wesbild and Richmond Hill / Reservoir",
+      "query": "Wesbild and Richmond Hill Reservoir acquisition merger deal",
+      "hits": [
+        {
           "n": 33,
-          "similarity": 0.785
+          "similarity": 0.809
         },
         {
           "n": 34,
-          "similarity": 0.782
-        },
+          "similarity": 0.762
+        }
+      ]
+    },
+    {
+      "deal": "AROBS / Carl Zeiss Digital Innovation GmbH",
+      "query": "AROBS Carl Zeiss Digital Innovation GmbH acquisition merger deal",
+      "hits": [
         {
           "n": 35,
-          "similarity": 0.762
+          "similarity": 0.907
         },
         {
           "n": 36,
-          "similarity": 0.73
-        }
-      ]
-    },
-    {
-      "deal": "private equity / Tecsys",
-      "query": "private equity Tecsys acquisition merger deal",
-      "hits": [
-        {
-          "n": 37,
-          "similarity": 0.762
-        },
-        {
-          "n": 38,
-          "similarity": 0.745
-        },
-        {
-          "n": 39,
-          "similarity": 0.742
-        },
-        {
-          "n": 40,
-          "similarity": 0.657
-        }
-      ]
-    },
-    {
-      "deal": "Royal Bank of Canada / Yarra Capital Management",
-      "query": "Royal Bank of Canada Yarra Capital Management acquisition merger deal",
-      "hits": [
-        {
-          "n": 41,
-          "similarity": 0.872
+          "similarity": 0.86
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 198,
-    "headlines_new": 110,
-    "index_size": 2448,
-    "deals_found": 41,
+    "headlines_fetched": 208,
+    "headlines_new": 98,
+    "index_size": 2427,
+    "deals_found": 30,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19
