@@ -343,6 +343,13 @@
    "found": 30,
    "new": 6,
    "cumulative": 273
+  },
+  {
+   "date": "2026-12-17",
+   "shown": 8,
+   "found": 36,
+   "new": 5,
+   "cumulative": 278
   }
  ],
  "deals": {
@@ -1919,7 +1926,7 @@
    "acquirer": "AppLovin",
    "target": "Criteo",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "stage": "Announced",
    "value": "$1.5 billion",
    "usd": 1500000000.0
@@ -2171,10 +2178,10 @@
    "acquirer": "Altria",
    "target": "Imperial Brands",
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-17",
    "stage": "Announced",
-   "value": "$30B",
-   "usd": 30000000000.0
+   "value": "$36.4 Billion",
+   "usd": 36400000000.0
   },
   "targa resources|kinetik": {
    "acquirer": "Targa Resources",
@@ -2810,8 +2817,8 @@
    "acquirer": "Anthropic",
    "target": "Nvidia",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "stage": "Rumored",
+   "last_seen": "2026-12-17",
+   "stage": "Announced",
    "value": "$17 billion",
    "usd": 17000000000.0
   },
@@ -2857,11 +2864,48 @@
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
    "stage": "Pending approval"
+  },
+  "velocity|toorak": {
+   "acquirer": "Velocity",
+   "target": "Toorak",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "stage": "Completed"
+  },
+  "cgi|aubay": {
+   "acquirer": "CGI",
+   "target": "Aubay",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "stage": "Announced",
+   "value": "$1 Billion",
+   "usd": 1000000000.0
+  },
+  "saint gobain|sweetwater paper mill": {
+   "acquirer": "Saint-Gobain",
+   "target": "Sweetwater Paper Mill",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "stage": "Announced"
+  },
+  "motherson|two companies": {
+   "acquirer": "Motherson",
+   "target": "two companies",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "stage": "Announced"
+  },
+  "adani group|indigo co founder": {
+   "acquirer": "Adani Group",
+   "target": "IndiGo co-founder",
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "stage": "Rumored"
   }
  },
  "totals": {
-  "deals": 273,
-  "with_usd_value": 143,
-  "usd": 1144049700000.0
+  "deals": 278,
+  "with_usd_value": 144,
+  "usd": 1151449700000.0
  }
 }
