@@ -1,170 +1,102 @@
 {
-  "date": "Thursday, December 17",
-  "generated_at": "2026-12-17T17:22:49.468613+00:00",
+  "date": "Friday, December 18",
+  "generated_at": "2026-12-18T16:55:12.975293+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Anthropic is in talks to buy Nvidia chips for $17 billion in a debt deal, while Altria is increasing its takeover bid for Imperial Brands to $36.4 billion.",
+  "lede": "Intercontinental Exchange and MarketAxess complete their $6 billion merger, while Rocket Lab acquires Iridium for $8 billion, as several other deals are announced or pending approval.",
   "deals": [
     {
-      "acquirer": "Anthropic",
-      "target": "Nvidia",
-      "value": "$17 billion",
+      "acquirer": "Intercontinental Exchange, Inc.",
+      "target": "MarketAxess Holdings Inc.",
+      "value": "",
       "pinned": false,
-      "stage": "Announced",
-      "articles": 4,
-      "outlets": 4,
-      "latest": "2026-12-17T05:17:48+00:00",
+      "stage": "Completed",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-18T14:09:00+00:00",
       "sources": [
         1,
         2,
-        3,
+        3
+      ],
+      "stripped": [],
+      "headline": "Intercontinental Exchange and MarketAxess Complete Deal",
+      "body": "Intercontinental Exchange and MarketAxess have completed their merger [1, 2, 3]. The deal was valued at $6 billion [3]. The merged company will create a premier fixed income marketplace [2].",
+      "found": [
+        {
+          "n": 1,
+          "acquirer": "Intercontinental Exchange, Inc.",
+          "target": "MarketAxess Holdings Inc.",
+          "stage": "Completed"
+        },
+        {
+          "n": 2,
+          "acquirer": "Intercontinental Exchange",
+          "target": "MarketAxess",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "Rocket Lab",
+      "target": "Iridium",
+      "value": "",
+      "pinned": false,
+      "stage": "Completed",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-18T11:51:39+00:00",
+      "sources": [
         4,
         5,
         6,
         7
       ],
       "stripped": [],
-      "headline": "Anthropic and Nvidia Deal",
-      "body": "Anthropic is in talks to buy Nvidia chips for $17 billion [1, 2, 3]. The deal is reportedly a debt deal [4, 5]. The talks are ongoing [6, 7].",
+      "headline": "Rocket Lab Acquires Iridium",
+      "body": "Rocket Lab has acquired Iridium, creating an end-to-end space company [4, 5, 6]. The deal is valued at $8 billion and has received FCC approval [6]. The acquisition is now complete, with no further updates expected [4, 5, 7].",
       "found": [
         {
-          "n": 1,
-          "acquirer": "Anthropic",
-          "target": "Nvidia",
-          "stage": "Announced"
-        },
-        {
-          "n": 2,
-          "acquirer": "Anthropic",
-          "target": "Nvidia",
-          "stage": "Rumored"
-        },
-        {
-          "n": 3,
-          "acquirer": "Anthropic",
-          "target": "Nvidia",
-          "stage": "Rumored"
-        },
-        {
           "n": 4,
-          "acquirer": "Anthropic",
-          "target": "Nvidia",
-          "stage": "Announced"
+          "acquirer": "Rocket Lab",
+          "target": "Iridium",
+          "stage": "Completed"
+        },
+        {
+          "n": 5,
+          "acquirer": "Rocket Lab",
+          "target": "Iridium",
+          "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Altria",
-      "target": "Imperial Brands",
-      "value": "$36.4 Billion",
+      "acquirer": "Byline Bancorp, Inc.",
+      "target": "F.N.B.C. of La Grange, Inc.",
+      "value": "",
       "pinned": false,
       "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-17T13:26:38+00:00",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-17T22:55:00+00:00",
       "sources": [
         8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
+        9
       ],
       "stripped": [],
-      "headline": "Altria and Imperial Brands Deal",
-      "body": "Altria and Imperial Brands are in a takeover bid for Imperial Brands [12, 13, 14]. Altria has increased its takeover bid for Imperial Brands to $36.4 billion after two rejections [9, 10]. Altria has rejected Imperial Brands' takeover bid [8]. Altria is considering a takeover bid for Imperial Brands [15, 11].",
+      "headline": "Byline Bancorp and F.N.B.C. Announce Merger",
+      "body": "Byline Bancorp, Inc. and F.N.B.C. of La Grange, Inc. have announced a definitive merger agreement [8, 9]. The deal was announced on December 17 [8, 9]. No further information is available [8, 9].",
       "found": [
         {
           "n": 8,
-          "acquirer": "Altria",
-          "target": "Imperial Brands",
-          "stage": "Pending approval"
+          "acquirer": "Byline Bancorp, Inc.",
+          "target": "F.N.B.C. of La Grange, Inc.",
+          "stage": "Announced"
         },
         {
           "n": 9,
-          "acquirer": "Altria",
-          "target": "Imperial Brands",
-          "stage": "Completed"
-        },
-        {
-          "n": 10,
-          "acquirer": "Altria",
-          "target": "Imperial",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "AppLovin",
-      "target": "Criteo",
-      "value": "$1.5 billion",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-17T01:41:02+00:00",
-      "sources": [
-        16,
-        17,
-        18,
-        19,
-        20,
-        21,
-        22
-      ],
-      "stripped": [],
-      "headline": "AppLovin and Criteo",
-      "body": "AppLovin is acquiring Criteo for $27.50 per share in cash [22, 16, 17]. The deal is a 55% premium over Criteo's closing price on December 15 [17]. The acquisition is expected to accelerate the growth of consumer advertising business [22].",
-      "found": [
-        {
-          "n": 16,
-          "acquirer": "AppLovin",
-          "target": "Criteo",
-          "stage": "Announced"
-        },
-        {
-          "n": 17,
-          "acquirer": "AppLovin",
-          "target": "Criteo",
-          "stage": "Announced"
-        },
-        {
-          "n": 18,
-          "acquirer": "AppLovin",
-          "target": "Criteo",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Velocity",
-      "target": "Toorak",
-      "value": "",
-      "pinned": false,
-      "stage": "Completed",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-17T15:29:33+00:00",
-      "sources": [
-        23,
-        24
-      ],
-      "stripped": [],
-      "headline": "Velocity Acquires Toorak's Operating Platform",
-      "body": "Velocity has completed the acquisition of Toorak's operating platform [23, 24]. The deal is now completed [23, 24].",
-      "found": [
-        {
-          "n": 23,
-          "acquirer": "Velocity",
-          "target": "Toorak",
-          "stage": "Completed"
-        },
-        {
-          "n": 24,
-          "acquirer": "Velocity Financial, Inc.",
-          "target": "Toorak",
+          "acquirer": "Byline Bancorp, Inc.",
+          "target": "F.N.B.C. of La Grange, Inc.",
           "stage": "Completed"
         }
       ]
@@ -179,21 +111,21 @@
       "outlets": 2,
       "latest": "2026-12-17T12:02:00+00:00",
       "sources": [
-        25,
-        26
+        10,
+        11
       ],
       "stripped": [],
       "headline": "CGI to Buy French IT Services Firm Aubay",
-      "body": "CGI is acquiring French IT services firm Aubay in a $1 billion deal [25, 26]. The deal was announced on December 17 [26]. The acquisition is expected to be completed soon [26].",
+      "body": "CGI is acquiring French IT services firm Aubay in a $1 billion deal [10, 11]. The deal was announced on December 17 [10, 11]. The acquisition is expected to expand CGI's presence in Europe [10, 11].",
       "found": [
         {
-          "n": 25,
+          "n": 10,
           "acquirer": "CGI",
           "target": "Aubay",
-          "stage": "Announced"
+          "stage": "Completed"
         },
         {
-          "n": 26,
+          "n": 11,
           "acquirer": "CGI",
           "target": "Aubay",
           "stage": "Announced"
@@ -201,417 +133,174 @@
       ]
     },
     {
-      "acquirer": "Saint-Gobain",
-      "target": "Sweetwater Paper Mill",
+      "acquirer": "MTU Aero Engines",
+      "target": "Melrose",
       "value": "",
       "pinned": false,
-      "stage": "Announced",
+      "stage": "Pending approval",
       "articles": 1,
       "outlets": 1,
-      "latest": "2026-12-17T16:41:03+00:00",
+      "latest": "2026-12-18T15:15:53+00:00",
       "sources": [
-        27,
-        28
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
       ],
       "stripped": [],
-      "headline": "Saint-Gobain to Acquire Sweetwater Paper Mill",
-      "body": "Saint-Gobain is acquiring Sweetwater Paper Mill from Greif [27]. Saint-Gobain has already acquired The D.S. Brown Company [28]. The deal was announced [27].",
+      "headline": "MTU Aero Engines and Melrose",
+      "body": "MTU Aero Engines is making a takeover bid for Melrose [12, 13, 14]. The deal is pending approval [15, 16, 17]. No new information is available [12, 13, 14].",
       "found": [
         {
-          "n": 27,
-          "acquirer": "Saint-Gobain",
-          "target": "Sweetwater Paper Mill",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Motherson",
-      "target": "two companies",
-      "value": "",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-17T15:19:12+00:00",
-      "sources": [
-        29,
-        30,
-        31,
-        32,
-        33,
-        34
-      ],
-      "stripped": [],
-      "headline": "Motherson Acquires Two Companies",
-      "body": "Motherson plans to acquire two companies in Japan and the Philippines [29, 34]. The deal is worth up to $533 million [30]. The acquisition is part of Motherson's expansion plans [32].",
-      "found": [
-        {
-          "n": 29,
-          "acquirer": "Motherson",
-          "target": "two companies",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Adani Group",
-      "target": "IndiGo co-founder",
-      "value": "",
-      "pinned": false,
-      "stage": "Rumored",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-17T15:08:45+00:00",
-      "sources": [
-        35
-      ],
-      "stripped": [],
-      "headline": "Adani Group talks airline venture with IndiGo co-founder",
-      "body": "Adani Group is in talks with IndiGo co-founder over an airline venture [35]. The deal is rumored to be in the works [35].",
-      "found": [
-        {
-          "n": 35,
-          "acquirer": "Adani Group",
-          "target": "IndiGo co-founder",
+          "n": 12,
+          "acquirer": "MTU Aero Engines",
+          "target": "Melrose",
           "stage": "Rumored"
+        }
+      ]
+    },
+    {
+      "acquirer": "EOS",
+      "target": "ATS",
+      "value": "€50 million",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2026-12-18T14:15:58+00:00",
+      "sources": [
+        18
+      ],
+      "stripped": [],
+      "headline": "EOS to Acquire ATS",
+      "body": "EOS is acquiring ATS in a €50 million deal [18]. The deal was announced by EOS and ATS [18].",
+      "found": [
+        {
+          "n": 18,
+          "acquirer": "EOS",
+          "target": "ATS",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Progressive",
+      "target": "Fetch",
+      "value": "$1.2 Billion",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2026-12-18T13:59:00+00:00",
+      "sources": [
+        19,
+        20
+      ],
+      "stripped": [],
+      "headline": "Progressive to Buy Fetch",
+      "body": "Progressive is buying Fetch for about $1.2 billion [19, 20]. Progressive also acquired an Oregon pozzolanic reserve [20]. No new information is available [19].",
+      "found": [
+        {
+          "n": 19,
+          "acquirer": "Progressive",
+          "target": "Fetch",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Werewolf Therapeutics",
+      "target": "Ambros Therapeutics",
+      "value": "",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2026-12-18T13:32:47+00:00",
+      "sources": [
+        21
+      ],
+      "stripped": [],
+      "headline": "Werewolf Therapeutics and Ambros Therapeutics Merger",
+      "body": "Werewolf Therapeutics and Ambros Therapeutics are merging [21]. The merger is announced [21].",
+      "found": [
+        {
+          "n": 21,
+          "acquirer": "Werewolf Therapeutics",
+          "target": "Ambros Therapeutics",
+          "stage": "Announced"
         }
       ]
     }
   ],
-  "also": [],
-  "brief": "Anthropic is in talks to buy Nvidia chips for $17 billion in a debt deal, while Altria is increasing its takeover bid for Imperial Brands to $36.4 billion.\n\nAnthropic / Nvidia (Announced): Anthropic and Nvidia Deal. Anthropic is in talks to buy Nvidia chips for $17 billion [1, 2, 3]. The deal is reportedly a debt deal [4, 5]. The talks are ongoing [6, 7].\nAltria / Imperial Brands (Announced): Altria and Imperial Brands Deal. Altria and Imperial Brands are in a takeover bid for Imperial Brands [12, 13, 14]. Altria has increased its takeover bid for Imperial Brands to $36.4 billion after two rejections [9, 10]. Altria has rejected Imperial Brands' takeover bid [8]. Altria is considering a takeover bid for Imperial Brands [15, 11].\nAppLovin / Criteo (Announced): AppLovin and Criteo. AppLovin is acquiring Criteo for $27.50 per share in cash [22, 16, 17]. The deal is a 55% premium over Criteo's closing price on December 15 [17]. The acquisition is expected to accelerate the growth of consumer advertising business [22].\nVelocity / Toorak (Completed): Velocity Acquires Toorak's Operating Platform. Velocity has completed the acquisition of Toorak's operating platform [23, 24]. The deal is now completed [23, 24].\nCGI / Aubay (Announced): CGI to Buy French IT Services Firm Aubay. CGI is acquiring French IT services firm Aubay in a $1 billion deal [25, 26]. The deal was announced on December 17 [26]. The acquisition is expected to be completed soon [26].\nSaint-Gobain / Sweetwater Paper Mill (Announced): Saint-Gobain to Acquire Sweetwater Paper Mill. Saint-Gobain is acquiring Sweetwater Paper Mill from Greif [27]. Saint-Gobain has already acquired The D.S. Brown Company [28]. The deal was announced [27].\nMotherson / two companies (Announced): Motherson Acquires Two Companies. Motherson plans to acquire two companies in Japan and the Philippines [29, 34]. The deal is worth up to $533 million [30]. The acquisition is part of Motherson's expansion plans [32].\nAdani Group / IndiGo co-founder (Rumored): Adani Group talks airline venture with IndiGo co-founder. Adani Group is in talks with IndiGo co-founder over an airline venture [35]. The deal is rumored to be in the works [35].",
-  "sources": [
-    {
-      "n": 1,
-      "title": "Anthropic eyes $17 billion debt for Nvidia chips",
-      "source": "ET Enterprise AI",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGlLTzd3WXAzUjV3ZGJmZ2xtWVpvc0JsNERXOEdWWHBKbFhuVHl6UGtnQ2dxVDJBREhXN3I3Z0t2X2owVGRHSzFEY0VtZ1pERld1akFfSFhZRzg0YkwwbXoyTDBRQUdNQS1rVnE2aEZobUVidHBJanRmX0N3NkluZ3cyazFDQVd2Y015WHFGS3BGQWsxZnpTYlNEWFQ2Mi1wWlFCVEtlNEY0YWd3dDVMVlRLdEprcEtXYWxrbVl30gHDAUFVX3lxTFB5RWJVcy1vYkZnZHNIX0ZyWUNHOFVhNWpUNHdranZvbGNKVFd4S1AwUGZUcGZJWkc1QUJ2dm5oRzY4b1NKRUxtZUU4NzFISzl4WWVORzhZUDJ1ajdpbUszV0JGQXl5TFA2YTF3Wi00X1ZROV9kRU92MWdlTTZvSnRuM21hUnpFMXRoNWxqYngzZkRra3lYZko2VmJ4SGxrdFJGa3FoSEFLZVFvT1RUQ3hOSjM2VmxwYkk5dGpDTHVVdUgwbw?oc=5",
-      "snippet": "ET Enterprise AI",
-      "published": "2026-12-17T05:17:48+00:00"
-    },
-    {
-      "n": 2,
-      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-16T22:58:44+00:00"
-    },
-    {
-      "n": 3,
-      "title": "Anthropic in talks for $17B deal to purchase Nvidia chips",
-      "source": "Latest news from Azerbaijan",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN05fUmZPYkxLVXlRVmRNb01ZaE1FajkxRF9RY2RtWWZVZG9ERmtvN2JZRTU0Sk90TkdLMDhtY3o5Y3M0eTAwMUs3VDY2WlgzeXVSMHZ5YW9KbE44TFptMEtJVTVWemYxWFhlSFNwNWFlbEE2Q1FnY1U4OW5uVGR0MUkzMA?oc=5",
-      "snippet": "Latest news from Azerbaijan",
-      "published": "2026-12-16T19:15:22+00:00"
-    },
-    {
-      "n": 4,
-      "title": "Anthropic reportedly in talks for $17 billion debt deal to buy Nvidia chips",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnVDUzdHNjVqRmdMY3FNck5xc2ctajdJcmQ4UVRjaHgxOGhkeEpEcmdwOUZWVVR4MFZEYnAzSnVFT2dlZ3VONUc1dmlESFpybFJIUVRFeVNfVlNlYmFGVzhrdXhfLUppMF9SU1l0QUFhVU9NMmgzRjBXZTU5c0ZhSld1V0V1VFBrT2RubTBNa3ZDaXJoVFhaTTVxV01sQS1LMWRQZEdHVlR3b2JEaFJIcXJtc1lRSm1vZnBSWkJHcw?oc=5",
-      "snippet": "MLQ.ai",
-      "published": "2026-12-16T16:59:16+00:00"
-    },
-    {
-      "n": 5,
-      "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports",
-      "source": "Tri-City Herald",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZaTIxUG1nV3lqak9CQzFlQlp0TWJvMWJzU1VfbHJ6cUNsOTdCSXl3dmxtenVvMHdjeDhqNlpXQmYwYnV1NlRVUUZMUzAzaVl2RDhJek5Yelk0aU5wZFdmSTVfSTdGTmtURWZJUDJKTFJmWTlU?oc=5",
-      "snippet": "Tri-City Herald",
-      "published": "2026-12-16T17:18:09+00:00"
-    },
-    {
-      "n": 6,
-      "title": "Anthropic in talks to raise US$17 billion to buy Nvidia chips",
-      "source": "联合早报",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnhmYThiRmpDMjJLaG1LOEZYRmZRTTZyQWQwUlNGX0RGSEIwanhJZ01WTVZKU0RySnpCWVR1UHhpSGdVaWNqYUJkMENORnBfZGJEVDJNZTM4amxuOERyU3ZZVlVUNUdWVDdoZngteW8wWXUtdGVBejZqMmlydC1mN2RrUFdLRWc3aGM4ZnRvaGJMSzJuZXc?oc=5",
-      "snippet": "联合早报",
-      "published": "2026-12-16T23:45:21+00:00"
-    },
-    {
-      "n": 7,
-      "title": "Anthropic Seeks $17 Billion to Buy Nvidia Chips in a Test of Nvidia’s Financing Model",
-      "source": "CEOWORLD magazine",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM0ZjS295bHJsVmozZFFncDNDVlhBZmE0cEpGeXVIWEM3b2RUeXVqQnMwTHNSanRIM3RMaFBxUVhpbVZKUUtESTNnTVFaUVpnWTRkMk8zSGF4U1BsOEV2VnNIdWp6SDE3bkdhMVJDRmpzYnBfZGdyMHd4SWlPS3Q3OA?oc=5",
-      "snippet": "CEOWORLD magazine",
-      "published": "2026-12-17T09:19:26+00:00"
-    },
-    {
-      "n": 8,
-      "title": "Imperial Brands rejects £28.8 billion Altria, Japan Tobacco takeover bid",
-      "source": "Quartz",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3R5cjNtM1VqT2xNVmtoSURjRUR0UnJUeEFPTmVXTjZWWGFKdTRRQUQ5NzM4QUxhQVAwVERsUXpqVHNaWFFSdE5JUURUVmR3VGRCUHExVUUzYkV0S3l6MXVEdFZOOHRVeVNfYUJXYkVKTVVmU1FjOTU5ck5NODM4UHZ2RzdPZw?oc=5",
-      "snippet": "Quartz",
-      "published": "2026-12-17T13:26:38+00:00"
-    },
-    {
-      "n": 9,
-      "title": "Altria and Japan Tobacco Increase Imperial Brands Takeover Bid to $36.4 Billion",
-      "source": "Goa Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSlk5VVc2akVva1Q3bHdNUkFMYmlTSFRrcVVjRVB1MG5yRXRRNWVBSTlpc25YSXJNZFJZUFpnRmE1dWRxeFFDeGxEYnM5SkZEaHRMU3NkR2xjMXh6VE5DV21Fc0JnUC1CS1cya0JrMHN1YlgwS3k2Q2VHZmJXSDEzVFdrZUJrVFFlM1RNZmh4NldNQmktOFZaSGZGdjBhR2NSVXFIUHN2Yw?oc=5",
-      "snippet": "Goa Chronicle",
-      "published": "2026-12-17T04:30:00+00:00"
-    },
-    {
-      "n": 10,
-      "title": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZod3c2NGFnWkFCd0p2Rzllem1pVHMzVXRNQ1lfNG9UeUpQNVdMSWdHbWtEX3FJNGNKekl1SE9XU3czb2xGYWxZdEtXTXh6UGg0VWFrZkFQd1NLVmdnVld1YTFNMVo0MFBTUnVyNXZtSGQxbTFYRm9pa01IRnZpTjdCZ2JLQWhEempGZEV3eHRYYWtqRFpmNjdVVkpISVNMSWdwN0NCaVVwT2Q3N2Z2UVRkbw?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-16T21:40:40+00:00"
-    },
-    {
-      "n": 11,
-      "title": "Altria weighs $30B takeover bid for Imperial Brands",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTQ1aDJ0RkFoekJxUUowTlhMOTR3V2U0TXgzS2hTaWVZaktSc2NibVRxMjZmakRLOElvT0xiUkpEYnI0REtsRkFDNS1nNFZPYXFlRW9oTGlxUTkxLWpNQ0xIdlpnZFhQVk9Iay05T3hheTdIS2hQNGNrMXc5X3JYYnp4b1luZw?oc=5",
-      "snippet": "Yahoo! Finance Canada",
-      "published": "2026-11-27T13:43:00+00:00"
-    },
-    {
-      "n": 12,
-      "title": "Marlboro maker Altria exploring Imperial Brands takeover in Big Tobacco mega deal",
-      "source": "New York Post",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlp5ZXZ2ZlQ5TVU4aEFMMV9fQk9jR1dtcWpQS3RvNXFnZnlzNmlJeURXRUlmaVppc2lJdGFWWmJycE9RNWp3YWdKYi1jTWI3TXF0OVNNQmpQd1FweEdQRk85VFZ4Y2lndHJiQThXWDlRbDJReEpFRGlEYThrYjV4LVpvWTJUeGs5QWd0cVBON2pVUkcwU3l2YVRVaFBxMXNqS2I4Q3lfeHVVZlBDazVtN0otT0lpME9rcXlwZkV3?oc=5",
-      "snippet": "New York Post",
-      "published": "2026-11-26T18:19:00+00:00"
-    },
-    {
-      "n": 13,
-      "title": "Altria Has Until Christmas Eve to Bid for $34 Billion Imperial Brands",
-      "source": "24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM05BLUxKdlF6UmpTS3BsUDhmUnlWTUFRUmxlSUUyRUgxWHRjTFdid3k5SVpKSnRoSWtBSm1IemtOZFJHejhqNXF3ajVfMmxmN2tyTW5ZaWMyZ0pqOXk2enhncG1PdGQtdkhBZkxoZmREeFB4bGV6ODB6MDdHRHZlV21UclYyT0xRQUF3N2VybDVtY01GQUVkNVpqV2RFN0dIRE9YQU9xeXk3MWlqZ0JLMHF3?oc=5",
-      "snippet": "24/7 Wall St.",
-      "published": "2026-11-27T13:17:00+00:00"
-    },
-    {
-      "n": 14,
-      "title": "Altria explores takeover bid for Imperial Brands",
-      "source": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORDB6MFYwMEJCMzYwVkJ6SUN1M0xlOVdKajZtaUx5MllIY3p0R3FmRUdpTUR2UndNUkNqZEN2WmhZamlSajBNRHNvNE83TTg3ejRCZFVIOEdpWmZoQV9LS2dGRjZHNmJjVENZOE9JVEM4VlhSbERFbXJvUFhOOUI0aXIyYTA?oc=5",
-      "snippet": "Financial Times",
-      "published": "2026-11-26T13:28:17+00:00"
-    },
-    {
-      "n": 15,
-      "title": "Marlboro maker Altria considers takeover bid for Imperial Brands",
-      "source": "Big News Network.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVTF3Yk9uWmtOSHVzc0pKY0QzQzVJM0N3dlVTNkExeDdtTHd5MVVIaXJ6TEZMcVJQVFdBY09jM1dFZ0h1UXJCbk0tN1I4RDhXeFVHWTZsSEdLNW1DTTJHY0hCQU9hM1NzUGpjMW1wUmlFZkFJMHJwWEhZTWhuLWs2Um9LZ1gxMmU2bjNlb3owa1dVOTIyaTVSZUNnSUdVcElQWk5ZY1pJV0dhZGU2Ynpj?oc=5",
-      "snippet": "Big News Network.com",
-      "published": "2026-11-28T16:09:00+00:00"
-    },
-    {
-      "n": 16,
-      "title": "AppLovin’s $1.5 billion Criteo bid puts independent ad tech consolidation in focus",
-      "source": "Storyboard18",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHhVWjh4THdnX2RJRTJ0U1hhVWpCU1Z5X1E1Y2NQLTRvbkxsRmhWTzJkZ0gzR001VnNoTkFBTEJYM2tFMC05czhPVlFoaGJzTmZEc1IwWDlHR0FhVlRzelpuTTJGMVFSNk5TREhBcVEzVE96YVVNaWoxcUszWi0zZTQ2WTZmRHFCVHZEWG9jQnRLckh0YVBfSlJqNGI4Y3AwQ3dpWkhHeHVPYmV5VGtn0gG0AUFVX3lxTE1FeGx0T1QwN0EycWN2Ml9YeWZWazU1dVl0MGtjZEpmSUk4bnlGRFZnWE80bE1QWWVwZnBRMWVMM1RqS19feV82QW14UW1YTkJXRm4yOTE3ckxyUlJLV3lZVmlkandWX1pvdWRTSzd6LUM0Z1FXVHRLYmxPZmFTU3ZtOXVKV3NjVUNQQWsxZFFGdExnTmQ5TjM1WnFnazB1NnIyc3BHMlF5SHNaRmVxOW9RQUpCWQ?oc=5",
-      "snippet": "Storyboard18",
-      "published": "2026-12-17T01:41:02+00:00"
-    },
-    {
-      "n": 17,
-      "title": "AppLovin Proposes $1.5B Criteo Acquisition At 55% Premium",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3F6cU55b2d0UGFqRGc4WGdfRUxaVFdvWWlfbW1MZXp0d3RmZUM2NHdwMkVjNlc3dVg0ZXVLX1dseFc2SjN5MEgtaHVXMUFfYVFSeUwxcHhWVTJWME12akl0Q1FQOUsyMkJUUHN6LVgwdF9Gb0l5M2pyaWxqLXFBaV9LNzJYZktBeE1xb0RYY0ZENjVCZmYzeGpWSUFLVGMx?oc=5",
-      "snippet": "Benzinga",
-      "published": "2026-12-16T15:47:51+00:00"
-    },
-    {
-      "n": 18,
-      "title": "AppLovin makes formal $1.5 billion offer for Criteo after years of takeover speculation",
-      "source": "Digiday",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1N3OEEzTndUQ3VSS1pDTFhkdFIyY3kyRjB3RmEwU1UwV3M4M2Z1cXJFRDRuWFRqLWo0OE9Ub1FZQ0N1R2ZENVJwOGxua1JHMjhTcmYyTm9sY1FCMGpvM0lON1lQX1Q3ZGRFWU1nX2d5RnJPWldQRDFSYXRsdDJHZGEyS1R2aWllWG5OSWloYVVKSE10WlhzOWpfYzcyRWh3UlR4cldvU25kMjZCYVJ5d0ZrZWhzUG9udk1vaQ?oc=5",
-      "snippet": "Digiday",
-      "published": "2026-12-16T14:31:12+00:00"
-    },
-    {
-      "n": 19,
-      "title": "AppLovin in Talks to Acquire Criteo, Boosting Ad Tech Mergers",
-      "source": "Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQm5yektVYVU5SXR6c09LdnYzWkFHUW5kSm5FYnlBdWtpOUEzNVdPWFhUQ1hPRmNyN1lUbTk2dHVaYzhBZ0c2N3lTTGdpVTc4QUFnYTBIdDdjSDhhOTZJeUwwaUE2eU5feEQyU19jSlB1U2V0U2JUOHlzeUFHM09JTmZpYUtNUFlwbzFUM3NOSFg2Vl9VVkJCNE84cUNEV2ZRakE?oc=5",
-      "snippet": "Global Banking & Finance Review",
-      "published": "2026-11-17T20:24:53+00:00"
-    },
-    {
-      "n": 20,
-      "title": "AppLovin Pursues Acquisition Talks With Criteo as Strong Performance Supports Expansion Plans",
-      "source": "NAI500",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS1UtX3JkdFFrUnVNWFFRT3hkVkpkd3VDVHV6bEE5d0V3QnpJVHBpaUJwWEtOdmtpN1poM1lNaWVlQkRscnAxQXBRVFB1SWpldko4ZE9OREw2Y2dFZjBmX3dGbFhMcVh1Q2lNa2RtcUc0TndXQkc1QWZSWXlvdzBSVGhGTlFjdlVwamxSRXIzcFJDWXExRXhDSk5FQW5OMWZ4MzMycUNXOWJwb0dLdGx4QVF2NEpQbkpLenlIeU1hMmVjX2FK?oc=5",
-      "snippet": "NAI500",
-      "published": "2026-11-18T06:30:28+00:00"
-    },
-    {
-      "n": 21,
-      "title": "AppLovin in Talks to Buy Criteo as Ad-Tech Consolidation Accelerates",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03eXgwODZUcXJPZE5CeWJud3c2V0docFlRNWhyZVM2bjZ5RXhvbzRsMTh5NHN2UDJPcU5wbFl4XzF4d2d1MmY0RkFha216eWN4NXhDcnZqSXhjMTJMUllJdXBzZ2V3Z1UxbnV1OXQxNHp0V1IzbVE?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-11-17T21:56:00+00:00"
-    },
+  "also": [
     {
       "n": 22,
-      "title": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
-      "source": "Business Wire",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPM1FqYVNXcGNIeE85SDg0R0VsbUxfdF9KQmRITU1mWnVyampoVGExUl9Xb01kN0FqQzNFZlUzcHl3U0t0YVFoT2xIbGFsTmNhZlU2VFhKa3VDWEEzZXNxczREOTF5YlQ0VksycUFRaDgzcG9iaU9obVp3VGEyU0NldXpvUF9lSHNVRE5ONHN0Vm5zdjJUU0FuU3VpXzBOWWZHZlFOS010ZlJLbnE5SWRIZVFVTzdjR284Q2FmVjBzRFJsbk1qSWtfN2dHRTJFUDJhYVplc2dCMzlwYm13bnRkaklzZ29UTnRsWW94RklsYlo0RkNnTEh0cWducllPcmhvUkFXTHZLSk44bXhfVnQtcnplakgyMWxIemc?oc=5",
-      "snippet": "Business Wire",
-      "published": "2026-12-16T13:05:00+00:00"
+      "note": "Kroger facing scrutiny over hiring practices, Giant Eagle merger plans [22]."
     },
     {
       "n": 23,
-      "title": "Velocity Completes Acquisition of Toorak’s Operating Platform",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeVhIX3ZGb01ma2RGUWxKUDcwdnItbG1JNWxoUjBXenR3cm5rdGJXaHlQVWU0LUhBRG9CcEtZSWxFdVNHa0J2U0pWQ011cU1MRHVMMUgyOHZwc2ZtcDJIWkc1SFRUZVBydHhmMHFUaXZxbm1TUEdUTUdEU0FTalFsejAybi05VGxKZmxkeE5EZ3J6VktobElJcm9DTVJKOFQ1?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-17T15:29:33+00:00"
+      "note": "Belrise Industries To Acquire Spain's AE Group, Marks Largest Acquisition In Company's History [23]."
     },
     {
       "n": 24,
-      "title": "Velocity Financial, Inc. (VEL) Completes Toorak Platform Acquisition",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcTRaTVduWUFIb3NhWmVlSGN2akVocjNoVWlUQ3dVLUJ6U2JwNWE4OHlQNnFUSUtFdFNTbVFnV1I4SU9GRGpYOUxMbVNCWHYzb0pzbjVMT2NPQ19IMHo2VGp5UUFaZlM1Zk1RbTZ4OGlTNU9wdFM2ZWNVLWFyQldPUzV1RDFRNnkzdVBMclFaR3FuRHBwZE1CSXZRcmVTREhIWUNNZ25ieUU1TTJNcS1lR3BMYlVhdktneTVqN1VYbEdwelgw?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-17T15:21:00+00:00"
+      "note": "Lindblad Expeditions: Merger Offer Presents Incredible Value To Shareholders (NASDAQ:LIND) [24]."
+    }
+  ],
+  "brief": "Intercontinental Exchange and MarketAxess complete their $6 billion merger, while Rocket Lab acquires Iridium for $8 billion, as several other deals are announced or pending approval.\n\nIntercontinental Exchange, Inc. / MarketAxess Holdings Inc. (Completed): Intercontinental Exchange and MarketAxess Complete Deal. Intercontinental Exchange and MarketAxess have completed their merger [1, 2, 3]. The deal was valued at $6 billion [3]. The merged company will create a premier fixed income marketplace [2].\nRocket Lab / Iridium (Completed): Rocket Lab Acquires Iridium. Rocket Lab has acquired Iridium, creating an end-to-end space company [4, 5, 6]. The deal is valued at $8 billion and has received FCC approval [6]. The acquisition is now complete, with no further updates expected [4, 5, 7].\nByline Bancorp, Inc. / F.N.B.C. of La Grange, Inc. (Announced): Byline Bancorp and F.N.B.C. Announce Merger. Byline Bancorp, Inc. and F.N.B.C. of La Grange, Inc. have announced a definitive merger agreement [8, 9]. The deal was announced on December 17 [8, 9]. No further information is available [8, 9].\nCGI / Aubay (Announced): CGI to Buy French IT Services Firm Aubay. CGI is acquiring French IT services firm Aubay in a $1 billion deal [10, 11]. The deal was announced on December 17 [10, 11]. The acquisition is expected to expand CGI's presence in Europe [10, 11].\nMTU Aero Engines / Melrose (Pending approval): MTU Aero Engines and Melrose. MTU Aero Engines is making a takeover bid for Melrose [12, 13, 14]. The deal is pending approval [15, 16, 17]. No new information is available [12, 13, 14].\nEOS / ATS (Announced): EOS to Acquire ATS. EOS is acquiring ATS in a €50 million deal [18]. The deal was announced by EOS and ATS [18].\nProgressive / Fetch (Announced): Progressive to Buy Fetch. Progressive is buying Fetch for about $1.2 billion [19, 20]. Progressive also acquired an Oregon pozzolanic reserve [20]. No new information is available [19].\nWerewolf Therapeutics / Ambros Therapeutics (Announced): Werewolf Therapeutics and Ambros Therapeutics Merger. Werewolf Therapeutics and Ambros Therapeutics are merging [21]. The merger is announced [21].\n\nAlso worth knowing:\n- Kroger facing scrutiny over hiring practices, Giant Eagle merger plans [22].\n- Belrise Industries To Acquire Spain's AE Group, Marks Largest Acquisition In Company's History [23].\n- Lindblad Expeditions: Merger Offer Presents Incredible Value To Shareholders (NASDAQ:LIND) [24].",
+  "sources": [
+    {
+      "n": 1,
+      "title": "MarketAxess Holdings Inc. Announces Completion of Merger with Intercontinental Exchange, Inc.",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnFDT2VvYUlxVHpoSGJQZWt3QzB3Z005VjBwY2o2TEhQc01uaUxpbWl2MjFQNEVvUTNfc0d0c3BQTTRTS1U0OEcyVXBlOE9tal9sOWFTR0tScU9hWDhzSWR2SVlQeHVsa2NNTkctdG0tLTVmOHphOUprbHgwVVQzM2s1SHhlNkpjZi1pcVFEblFKeFVoQWF5aTBXSERTUDd5Y2RjN0FXeUxRVDJUS2F6cjlPRzI?oc=5",
+      "snippet": "Nasdaq",
+      "published": "2026-12-18T14:09:00+00:00"
     },
     {
-      "n": 25,
-      "title": "CGI Agrees to Buy French IT Services Firm Aubay in $1 Billion Deal",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFhrN0JkUno4c1BPUkMteFg0cVlYbGlFdHctU1c0YXhpaF9FcC1CeDhCS3NibDhVVjBtMGM0cDl6YzV5MzdIOWpWLVdDTU5rYzR0LWFXUDdsa1d5Unk2dUxSS21YXy13RW04RV9SUzdfNkUxS0l4SDhlY2N1N0NjVEJqOUhaQXB2LXFFcDR4cVZKYjFWM0RoRlJrSEJJU2VFMVltOUctMkxwUXpYelc3ZDZB?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-17T12:02:00+00:00"
-    },
-    {
-      "n": 26,
-      "title": "Canada's CGI to Acquire French Peer Aubay in €1 Billion Takeover",
-      "source": "Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODdCZkFhdDl2VEoxQi1qOTlnMnhFMEo3V1ltd21JS3NUZW1lVy03clJFck1yemp2SlJJWWxjUDBNbkJDNUJUWHo1bnFGWjJhNXRUZGVPT2xRaVEtMVVTYnhTNWZLRGNpUnQxZFg1Szg0c25TOXRuTnlPejA4TlhFVGt6VjFOVkFBUy11WFlWUnk4czNwMTNkX1NTOXJGN2FsR2llcnVQWDU?oc=5",
-      "snippet": "Global Banking & Finance Review",
-      "published": "2026-12-17T11:17:26+00:00"
-    },
-    {
-      "n": 27,
-      "title": "Saint-Gobain Signs Agreement to Acquire Sweetwater Paper Mill from Greif",
-      "source": "LBM Journal",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOUp3UmJUaEx0aE5Bbm9abTZCM2lXWnpxVzBfc3RjUFhkZWJ0TzdJUWpVV0VsbWQ0MVo0Q19kX3AxY2lyTWI4VDdzT0JycXJ2YmpybUg2RThQOGZNS01IOWhwSEFLa0pseE14VGJMYXZ1QnZSeml5VVpyWS1rOHVZeUpzcExkSGJfRVR1eGxkQl9uQlFlUnpCcVlGOWgtQ25NbHMzSThMUllacUtnenRJc3hmcVpPTHdCTThfWEJVOHVVQ0Qyb0kyQmV6Y2VPUV8yMXZEVWhqTjdFTS1sel9wQy1QREtfclZrZVY3MTRpRkNiOVJ1NGxwenBLeUs?oc=5",
-      "snippet": "LBM Journal",
-      "published": "2026-12-17T16:41:03+00:00"
-    },
-    {
-      "n": 28,
-      "title": "Saint-Gobain Completes Acquisition of The D.S. Brown Company",
-      "source": "LBM Journal",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMXpGMHZhSHYyVDZPdERhbkR4M3VwVkdyWmZqZkQzMVE1REhXclhTczhVWlJrRTRUNEM3X3FSY200SHZ1VUlGRm54RGhhUFl5YnVRWjE5ODFFdUtwdmRWN0JHbjVEOTRzOHo4Qi16ZnBFdzFPRHpiZkFFbW5qaUlRN1RhQThBTk5XS1RFUnEyQjRaa3lvMEtJbXd1LU9sZTZxMWVfVW45ZFFJNEJiMVRpUzhManNCbTVzNDJhcG1KR2l3eGJHTkdNU0wtM0lLSnp0UzJldXRkVnpmZV9uUVo5cnczTVN0R21YN1E?oc=5",
-      "snippet": "LBM Journal",
-      "published": "2026-12-08T22:21:34+00:00"
-    },
-    {
-      "n": 29,
-      "title": "India's Motherson to acquire two companies in Japan and the Philippines",
-      "source": "Daily Sun",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLWtvX1R0M0hDX2ZHcmQ0STNxb1dmX0s5NjAtVzR5NnJhZTdtdXJ2cC00OEtrc0sydXV3R0V4eDA2R3ZJemhiUXh3TzQyUFNTZGRLRzVzX3BlQ1NtZTU0YzVkclYtOHpBTjgtUWhLUTV5LXJ1VjJjR0lJeU85ZmZicDhMOHNzUTJtaUlnRGZfOHNkSmthczFEdlh0NnRLZFJCc01NSVFrSnlFNXRZaFNn?oc=5",
-      "snippet": "Daily Sun",
-      "published": "2026-12-17T15:19:12+00:00"
-    },
-    {
-      "n": 30,
-      "title": "Motherson signs deals worth up to $533 million to acquire Philippines-based IMI, Japan's Akebono",
-      "source": "ET Auto",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZTdieTJwRk9WM29obER2WC1oSk9DYkhJa2tYdzcwQnd6RlpmWXhQemRScm0tcldNdjZuc3Q2bHdmd0tGMVlvVWp6TXBtUVY4Uk8yUm41SFBWVFZiLVpyMEpQV3dEbk9BRlZ2ZmVjVEF3aFE0UXNLbXlIWEZTbkhOUk8wcU04RWllalY3UXliVGtYVElhVjNKeE5sQ3huQmN6M08tcXVtU2Rwc01iVW9jeFhNQnBWSC00VDVucVZ3cFpTQkRTUEVrS2hVajhtaEV4R0tmNkJYTUVjMVVGWlZ4UTFRNjU2aWZDN1VoS3FuM1g5VHk4a1lMbzVn0gH_AUFVX3lxTE5aX3pOMkVDZFdfQW1Cd3VHSUlqeThGUnRBZi1NOGhLT1ExblJKNlpjTE9uWlFBUi1JV2F4WjJORlNQbU1wWmhPamhxNDc4WGdPTFRRM1FEYjVoa3dJb1NlcUZzdl9IS0R6amZySlVXNmY4TTU0azhSZVItNms0c0xrUXhvRlZRRDFrdWZ4cjlOaUdFc1BLNXB1M0NiaW43Wjh1QkxLTk1WYS1oSnpXTlphNzRCcFBGSl9DS0tnUVVVRHR2VXhxYm9ZSGxIYzMxTWViR2hNQmp4RGxnTEhyQUZCek1RY21qa1ZSY0dUY0RlRnZaaXJKSXlPLUJBc1JDaw?oc=5",
-      "snippet": "ET Auto",
-      "published": "2026-12-16T08:57:00+00:00"
-    },
-    {
-      "n": 31,
-      "title": "Samvardhana Motherson shares gain 1.5% on Japan, Philippines acquisition deals, after Rs 550-crore block trades",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcDN0NXdIdjIxRlZNWFQzUUI0b1BDOTlCQnpuOVBielpxNGpPcXVnZDBLaHk2a2syMVFVRU9ZX2ZKdUhxUXlQQVFkTmxiWXNlelpaLXoyT3ZDOEdpVFdZUWdyTHNuR2Jub01pT3REU05uNXZkblZzU0dWcnlES1A4NmttLW4wb2Y3dW1SbEhITnBhQmVyejR2Rm8tVWpqQVZ4ZFBsckVyWXlCenl3VVBGVUttM3lPSXBDMFVaMEtUZE1xQllnMFdEeV9BWFNoNlhSSXhld1VQajJXRmdFSHhEQ2NBOUtSMU1rajNaT0hNTFVMNlE0YUNkZFBqYkF6NWM5NlhB?oc=5",
-      "snippet": "Moneycontrol.com",
-      "published": "2026-12-16T06:59:05+00:00"
-    },
-    {
-      "n": 32,
-      "title": "Two Asian Acquisitions That Could Expand Motherson’s Global Manufacturing Reach",
-      "source": "CEOWORLD magazine",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAxLU5GazhhWXplcHB0MmxleGNfaDM1OGlPLXB1WmRYS1cwZjIzZDd5UkRxb1NWWjJWSmtqaWo5TWw4V0d4NE54WEh0UVZIbkQ4WXhVX0NHM3p5d3JUTGptUlFMMk02akZWVDQtUVNkVklEVFdDRGdJN040TEQxdw?oc=5",
-      "snippet": "CEOWORLD magazine",
-      "published": "2026-12-17T06:49:14+00:00"
-    },
-    {
-      "n": 33,
-      "title": "Motherson Completes 64.76% Stake Acquisition in China's Autocruis",
-      "source": "Autocar Professional",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTnREenp6TDgwQW9vLVVhQU5CZXJLekR3N1BfVy1ucTRzbms1M2NhbU5NNlo1bzE2cW1PMXdUZFZzRGE4WnpQR3g1UXFqNVJ4QkRRcGp0YmdSWVp2MkUxTUctT2ExdkxzRzRra1lHbW1XNGxyZ0I2SklNZEpnbmJkY2hRSXB6YmdzUS1yZWdGeFA1OWYtcVVEZi0xbGdvemo4Z3NER0YxOGttZGpS0gG0AUFVX3lxTE5ldTc4WlhmZFdZcjV3bFBvOG5PNVA2TzFSZHNobGRUclVCMlN4bzI0S2d2eTNwa1pQQm44YTZCV0FsS0NLNmxyX1h2c0drWk1wMFp5WnVCcm9OdE80Zk53Uk9Pa1dzaXNXNGZ0M05Ia3hyaG5GZGdlRF9FRHJvbEVxd3pXNGZHQUwwYlF2Y0RsTEFrN0RuOHMwaXQxLTV5d3lhWGZJZVdfQi1ndk1BUlVZUk9QRg?oc=5",
-      "snippet": "Autocar Professional",
-      "published": "2026-12-11T09:12:38+00:00"
-    },
-    {
-      "n": 34,
-      "title": "Motherson plans IMI purchase valued at up to USD 291 million",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU19ZMU9aNXZWb2Q1c3BRZmNyOXh0YkUtZTJQOHBLeFVEZGRzQS1ENTVxcV9DWV8xcVZSb2w2QnV6bFBPc3hlYWZJUUZYbU1EOWdxSTE5cWlRSXJzXzh5eGpWYl9BLWxnQ2M0TVgwWjFReTJXTjhLR0tRVVQ4Y19GMmVrV1p0bXlRUlZmNEgyMlZLb2tvOU5vZU9vRkNkSGdObEp2TVNiU2RwRUdKdEE?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-16T06:26:21+00:00"
-    },
-    {
-      "n": 35,
-      "title": "Adani Group in talks with IndiGo co-founder over airline venture: Report",
-      "source": "The Federal",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZGlwNV9XZjFqVENyRWZtcWVMUUhsWVROMUZTMzh5Yy1wRE54bkJJSzU4S1BNdFBMSlhHTkN0bjRPQ2J2Smc4SkJUYmhpdVNZVzhGMjdmdloyeW5icC05RFlzNkx6cVN2eC1sRFZvaGFDWjljNlJIdzUtMlhfR2c3TmhEV3cxbE1hZGVaaUFSbDJZb0V4cXdqbGdBeXo5X3VpcUZWMjlVdGFFLTFmX2pEcElhTU9TWVQ2RThEb0NaOHZWUmlZXzNQWlZnR3RtU2NLYlE?oc=5",
-      "snippet": "The Federal",
-      "published": "2026-12-17T15:08:45+00:00"
-    },
-    {
-      "n": 36,
-      "title": "Trump Media's path to a TAE Technologies fusion merger took five years",
-      "source": "qz.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3lrVnRzMzl2NlVZMlZZU1EwdWlfVTY4Sk9XbkEzcXNDVGw1Xzc2MXdmeWlrNEJJY0hMZUFBUW9SaGllRlhDZTdBSlpfOThQaFBYMVhmRTlmbUxwa094My1KUlNCeTRuYXF3M2t2ajVPaFJ1ZzdSYnNMMjViZ2x5NGxR?oc=5",
-      "snippet": "qz.com",
-      "published": "2026-12-17T15:39:25+00:00"
-    },
-    {
-      "n": 37,
-      "title": "Too big for a buyout, ready for an IPO? Private brokers face tough choices in 2027",
-      "source": "Insurance Business",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObmF6d2I0LUdZUTlvNnRvVjQtLVBjVEpHaXF2MzVPNGwtYWgtN0IzdXpuZkt6SGxFX2NEdWV2V3BpNEp2QUpFOVBGclozYUZhNkwyTjhsVDJ4a21SejdyZ25VNS1mTUlBaWt6aGtkY1ZLTVpRTWptRjFteGFzakVoQ3pYRmhRYjZuMTZ3RUtWVmVod3drM0tjNHhyb2RXS3pRc3dDc1FOdkVINWY4QTZJTmpPbWprMEZPYTlpLTdycTBQRTNTSmFRNmh3Mmpra1ZuSnVGaG4zTE5HaG8xQW9WTFlvOWhMTmlRYTB6M0tFOA?oc=5",
-      "snippet": "Insurance Business",
-      "published": "2026-12-17T15:14:19+00:00"
-    },
-    {
-      "n": 38,
-      "title": "B2B data company’s acquisition brings in new tech chief and platform boost",
-      "source": "TheBusinessDesk.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdVAyem4wZE1LZkVKZi1hUXB6T0txUURSTUlQTXNFeVp3c2x4bW5NVVlsRGFYMmVwOEVTNG1BdHl0eUFzZFdZSllFTDdJVmxyME01a3U0VzRVV3I4R1JJc1pZQUdsSko5NGp2a1R2Q0JJNktydTloeENQMW5WV3FOOHI2cHFKSThDTkJNYjhoVW5ybklJc2RzTGhnUFVvdXdiREo5bWtLQ2s5U1IyaFYzSWhaZEpCSk5xOWxnTUo5WVBtTDliSlE?oc=5",
-      "snippet": "TheBusinessDesk.com",
-      "published": "2026-12-17T15:11:15+00:00"
-    },
-    {
-      "n": 39,
-      "title": "PwC: Insurance M&A Activity Shifts Toward Quality, Deal Volume Declines",
-      "source": "Insurance Journal",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuTFhnRmd2VGlCSTNraXNuMVEzV2lLa3JpNEhJcGZGRGFzNzZ4T1NVR2tMN1Fxa3dMdHRsNHlkRGo3aFd1S0V1UmFBSzV3cW8tUS11TWlnNVoxNU9ZNGlvZExhZEF3WDFBMHY2Rjl6ak4xd1lJaHU0?oc=5",
-      "snippet": "Insurance Journal",
-      "published": "2026-12-17T15:00:14+00:00"
-    },
-    {
-      "n": 40,
-      "title": "Cyber threats fuel IT’s acquisition drive",
-      "source": "The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMmlzT09aSzRLU3RvdGE5T1NpclBmaWFTLXhBdEpHd2hrQ0l4QVRhUGF6OHp5ZzYtRm1kY251REowVXpfaDQ3anRxNFliOEcwQ1JmMUlRa3ZrSlhBanh0UUo5OW9hTVFSRm5Fc0JtWjBobFFDVUVGdlo5QWt6a21aR2ZHbFB2cm9GdjNWS1dOM2dJLXFjM3pYRjg2MG3SAaMBQVVfeXFMTnlMRjJScURuVTFJOWpMclhwcWdrRjJXaDlyWTBVeUFBSjRqWnBEMXliTUk1TDAtSms2anZSaVFqVUJZSGpYWm1fRnpXdkxTTDJuQ0gzY0hKWGlLSmFzZXNLNTNxeG9HaWdWWFRReWVKYzRnUXU1UVFGMjd3cDhLeVpVVFV2WmRleWMtamliYjN4ZEtIY0VFZzdZZFhKSVl4WC1BZw?oc=5",
-      "snippet": "The Financial Express",
-      "published": "2026-12-17T14:52:11+00:00"
-    },
-    {
-      "n": 41,
-      "title": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+      "n": 2,
+      "title": "Intercontinental Exchange Completes Acquisition of MarketAxess, Creating a Premier Fixed Income Marketplace",
       "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdVVHNDFUY1ItQ1NyNzNyTlRyTlRXV01vbWROU21xaGFKcnJua09WNFFZekJUY1ZwRU9CRGVxa1hybkprZWhZenVlMEFnejZ0Y3FsTDNzT3J4azRsa1dDUVRyOTJZYVN5bFdDYjFFVkh1ZnRPMFZsYVNncFNXcXFMOWNfV0h0QzhfaWNKQU84dE1ZOHprdGdjclk1RUZwMjRzMnRFTEgtMG1iVUo0dnREZURGLXh0ZU5HZm1qUmswWGZsdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc1J1YjNpRTJDOG9fcktab2ppV21CNmYya2xmamJrWW10aUVJMk5IbWI5LUZFcU1CaHNNR1dic1p2Q19oX2k0MWV4T1lHUWZEa2RPSXVFcFBwa0szYWZVNkhvbnRxdFNyVy00czlzLTJzaVEwVGVGRkt4SnE2aTJmSC04ME9MeEhsZEZCNEw2NXV3VnJfRG1vNEo3Nks1a29jcWZTNWRqUF9lSXhJcGpieENQXzRmVGlCcUZVU1VuWndqUEhJ?oc=5",
       "snippet": "Quantisnow",
-      "published": "2026-12-17T14:14:17+00:00"
+      "published": "2026-12-18T13:50:53+00:00"
     },
     {
-      "n": 42,
+      "n": 3,
+      "title": "MarketAxess (MKTX) Agrees to $6 Billion Acquisition by Intercontinental Exchange",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWRiaVM0Z0VzS1o2dFhEVlBDS2kzdDdKSDJkSEhvZXp4bnpJWUpfTUZVWUo1SnNJaEhCZm0yMlVHV1FUbUdQdFBKTk1EYjF0QWNxNGQxakgwd3RSQnc1a0tWSDRzekt1ZWNhbnNLX2luQVRPcHRVcGJKYU5JdmRxMXU1RWtGdVVBbmVsZ2t1My04VllOZzBZQU9SWGFmdFk?oc=5",
+      "snippet": "Yahoo Finance",
+      "published": "2026-12-14T15:35:50+00:00"
+    },
+    {
+      "n": 4,
+      "title": "Rocket Lab Completes Iridium Acquisition: Terms, RKLB",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcjlybE1IWnR3NTd5VWd4VGJtTWFlR2tVbkVQLUM1dlZ2Q1ppV0g3WWttWHFkN2lwOEtWZkNBRWJ2cFFNSG1DQnhrNU1oZkNsYXV4OG83VHN6OFRiNnFZZFlNQTAxQVlHNTF4a1BCaVFQVWs3cmJRUDBDQ3h4bWhQdzRLbGNGbEpESF9ESFZGM3A?oc=5",
+      "snippet": "shattered.io",
+      "published": "2026-12-18T11:51:39+00:00"
+    },
+    {
+      "n": 5,
+      "title": "Rocket Lab Completes Iridium Acquisition To Create An End-To-End Space Company",
+      "source": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcFRPNVB5c0JsME1NYUJOd2ZoMXZMaDhMMExDWUNvenFNSjNqSW41cml6R1A3b1hFUGtEUnVPQW0zd3FiSmZOWjFQY0JvUHpzalU2LVd2U1hxcFVEVFd2OEd4blY5aEkwQTlBZXRxTlBSWjYxV091N3I3QVN6TnNiTWV0U25NT0YyYnpQajJoeVBqeVB0dzJkT0tiOG5OQzg?oc=5",
+      "snippet": "Pulse 2.0",
+      "published": "2026-12-17T21:36:34+00:00"
+    },
+    {
+      "n": 6,
+      "title": "Rocket Lab-Iridium $8 billion merger gets FCC approval; deal faced direct opposition from Spacex, Elon Mu",
+      "source": "The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOcV9QdFl3eHFpTnBPdjBqbWt4X0JzS0tvYVlPXy01Z2ZBSDdpMmw2NFZpMFJDV2dmaURwYzA2WWJqODE4dERIcGFndDhLanlBVFVWZnRrMlFyd19rLXRRT1dqQkNUMWdtMldxUWlJcE9ETVl0WHo4UWJtLTM1Y252Vm5qMHlvUlFzbGE1RW9qdWVvbTlGTHZiTFNJOVVjN09LTVIyZ1VmTDFLa3d6V29BZjhydTdDV1otcGxJbDNtSVB4ajl3WS1KUVJhUXJ2NkRfU2k1V2Ixb0pROTAtelA4RVk2ODJPQUhKVHpMWnpZZ2h0VXdMQkxYMG9MOVd3ZkNySHBfdTFtX2dSR2lxTXUwVTNycE44SmFYaXNFOGxCMDdXWnpMdmsySnRWUjNBNWZXU2xsZkp4a2NXelRmeTZyNnBBU2xjYnctMVhuSEprQdIB1AJBVV95cUxQSDNxQTRjNElCTVJhN251OFBOX2dONE1GTVI3ZEZuTmJZSkxlZkVTRE52Z2kxdHZPVGEzZmVSdFRxZHRZbmZLSUhFR3BPRXcycXdmMlpyc1E4WmN0UG9SNzd5NEZWY3VVa18yM3gySktNeGJQaGt4elVIeWczYTJ4UWhoaHBsTER6WW82WGRscUlKUFZhakgzT0k3Y3l4a1dJSnJTZnpYdEZKbmhQSGhOQlE0VlBYcjhJRExHTWNENERQNmNOSjJCUTJQNlhLaHVhemFSNGxJbGtQNldmWmVIOTc5WVpyRjQzdzRnZnp0czlUWWc0Qk5VX2VUMUJDQnhuWjZ1YjZxRDVJOHJKUHU5VWFFdDdJZmpzeWRhQnk4VUVYbXlaT0lXSlBqdXhnU1doaUZxYzZUWWpSaU96QWVTSmFBSDNBcU1sdXFncDhyekpZX3Ni?oc=5",
+      "snippet": "The Times of India",
+      "published": "2026-12-15T20:31:00+00:00"
+    },
+    {
+      "n": 7,
       "title": "Rocket Lab Completes Iridium Acquisition, Creating an End-to-End...",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaUhDOHROclFzQTFCeDlnVEpjeTJkQXhTb0ZzMGRvTzhkQWM1RUlldUctQVFqcFBQQ3hpOElEY2g4Z3lMbHJXcGNRRFlsQ0NrYlVjc1JaMWRWTTBJSk01QWNzYndENXRFUUV1ekMwTk51UkxQMWVWV3dBVHB6NThMSzdPU1lnRi1rYzFpSGUwdWhUajhWS0w4NWdVajNFS0VVbXN6a3ctM2lLaG82WGZ1d0ZKOEtZdkpPZEt1Mg?oc=5",
@@ -619,12 +308,180 @@
       "published": "2026-12-17T14:09:17+00:00"
     },
     {
-      "n": 43,
-      "title": "Organigram Set To Acquire Aurora Cannabis, But Risk Remains (OGI)",
+      "n": 8,
+      "title": "Byline Bancorp, Inc. and F.N.B.C. of La Grange, Inc. Announce Definitive Merger Agreement",
+      "source": "Business Wire",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSzVfTHhna1NDam9WMGsxdGdncHpGRWkwXzNqT3g0Wk5VOEh0am5ya1Q3RzV1R0FZeEJPSkhodlZ1eFNVVWVWNkYxcG9kZmJNUnVuQ0RSVllBWHZvVVpERTJCcVV5ZGlzZy1CS0N3NTJGUHZPSENEbll2c0lheGNka092RU80QWRUNy1aNndPS1E4WWJyVVVURFJic2JyVUxDUWFaYjBPWG9vYXhkSFM2QWpCMmllQjAtN2JqU2lDem5jMV9ON2pCQk42WVpjeVYzaXM0Y0dKbGhycU1O?oc=5",
+      "snippet": "Business Wire",
+      "published": "2026-12-17T22:55:00+00:00"
+    },
+    {
+      "n": 9,
+      "title": "Byline Bancorp Inc Byline Bancorp, Inc. And F.N.B.C. Of La Grange, Inc. Announce Definitive Merger Agreement - SEC Filing",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOU0dRajloUFpZSE5CZUhSOVdFemxYMVRJVVlmQkVqLTJiUURMZ0xqbkktcUNPZGtQR2JkZXRJblhMbHNGNXh3dUViQUJHSV9ia01fVVU3ZEd6bnB3X3lOZmstdndGYTgybVktLWJlX3lkUmVTMElGOUdCQXNHcmhYWWFSZlFqTE8xcHQxUklvdUxQSG9EczF4aGZrMG9kaFo5LWZVSnFWRVhOLVE0WV9nbjhLS08wYmZMcUo0RWQta3RqWXBLcjZEZnZPYlVqb2pjUUxjV2dvX19LdGh5bnZtVjBKZzBQeUd5U0llRGkwaTM4clppOFZRN3FCZE9FM3dXQk1WdEhoeC1ONnVscEdlNlh3?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-17T22:52:59+00:00"
+    },
+    {
+      "n": 10,
+      "title": "CGI Agrees to Buy French IT Services Firm Aubay in $1 Billion Deal",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdFhrN0JkUno4c1BPUkMteFg0cVlYbGlFdHctU1c0YXhpaF9FcC1CeDhCS3NibDhVVjBtMGM0cDl6YzV5MzdIOWpWLVdDTU5rYzR0LWFXUDdsa1d5Unk2dUxSS21YXy13RW04RV9SUzdfNkUxS0l4SDhlY2N1N0NjVEJqOUhaQXB2LXFFcDR4cVZKYjFWM0RoRlJrSEJJU2VFMVltOUctMkxwUXpYelc3ZDZB?oc=5",
+      "snippet": "WSJ",
+      "published": "2026-12-17T12:02:00+00:00"
+    },
+    {
+      "n": 11,
+      "title": "Canada's CGI to Acquire French Peer Aubay in €1 Billion Takeover",
+      "source": "Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQODdCZkFhdDl2VEoxQi1qOTlnMnhFMEo3V1ltd21JS3NUZW1lVy03clJFck1yemp2SlJJWWxjUDBNbkJDNUJUWHo1bnFGWjJhNXRUZGVPT2xRaVEtMVVTYnhTNWZLRGNpUnQxZFg1Szg0c25TOXRuTnlPejA4TlhFVGt6VjFOVkFBUy11WFlWUnk4czNwMTNkX1NTOXJGN2FsR2llcnVQWDU?oc=5",
+      "snippet": "Global Banking & Finance Review",
+      "published": "2026-12-17T11:17:26+00:00"
+    },
+    {
+      "n": 12,
+      "title": "Melrose Receives Preliminary Takeover Interest from MTU Aero Engines",
+      "source": "Global Banking & Finance Review",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQa2RmT0NZWnJIUzJLMVdBbl92ay1fcFdBRmNEem83dTE1V1V1dU1EWjJyWkZTYkRvTGFMMmR6S2YwdkNUS0ZVQWNZLVQxdkctOVR1dGVTdXlUY01pOVBxMXBrbTcwNy1UMFo5R2p1Y0pzVjRBMFhUdGVXaXpqaS1ici1VSXBwRG8zZlhUZkhwMVloN3I1VzNWa185U21GYmJGN0E?oc=5",
+      "snippet": "Global Banking & Finance Review",
+      "published": "2026-12-18T15:15:53+00:00"
+    },
+    {
+      "n": 13,
+      "title": "Aerospace firm Melrose in talks over £8.8bn private equity takeover bid",
+      "source": "London Evening Standard",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWndRLVh0TUZRX2thdXZXamJmUDBNRU1kazR6RVJ1SkU1YjZpR2ZHMW1GNm9DcmVHbG9ZTmhtNkpMTTJrVHQxSVBVOExXTjFxdjlaY2Q4c1BpVTV6R2JpdmdqQ0ZGWlhfajZYTDdTMFBoNTVaaFY5UUhKcU9NNzB6dEY0YXhLclNCRmpiVGZXZHlJNm1LckdPLXhGSzFQOFN6YWw2LXZFR2pLb3ZFUEpB?oc=5",
+      "snippet": "London Evening Standard",
+      "published": "2026-12-09T16:48:43+00:00"
+    },
+    {
+      "n": 14,
+      "title": "Aerospace group Melrose receives £8.8bn takeover bid — City A.M.",
+      "source": "UA.NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWE91blBzbkVHTDhNTnM0M045aGVmUnhNVG9ka09HdUhHSlJpLXBWd0hjNE1UN0NYaTEzZGk0UVU0a1hlMU1FSEYxeWlJT3lUWFNiLWdQZFBIb090enFZU21xYnlEV0RzeDBhbEc5blR4eXdoYnppbmIyb2hYb2h0cmlRTTVvekd3TlZHMjdzYjVIdHNvclJFOC1yMjZRQzlNN2JMYkppNENEWk42R1FHV3M2cm10azJPTlE?oc=5",
+      "snippet": "UA.NEWS",
+      "published": "2026-12-09T10:24:58+00:00"
+    },
+    {
+      "n": 15,
+      "title": "GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0ctREZqVk1rSVhlQ3pJMGpLVVJkLWZxcWl0ZkJMZkdQNEd1Vi05WkNBWGVydFVsRFFwWWo1VkNtRWd6NGphY0VfWkltOWZFMmd0b2VYblBKdC1xYk9WRkt5SWwtZGp6b1JYTzNKSWZKUFY2bG4weEJsWWMwaHdhWmh3RlBJZkt3SGdVQmNiSVE3SmVfMi15NUtvckpiak51dWZsTTF3VDZNQmxUWWNsdXRCb0o2NGRJM1hjRHhXd1pKRVIyZktsZUFZeENZOWlxNkJ3?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-09T17:38:59+00:00"
+    },
+    {
+      "n": 16,
+      "title": "Melrose Industries Shares Leap 24% on £8.8 Billion Takeover Bid",
+      "source": "Morningstar",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTEI0a2w1Wk92THVJQm9haGp5dUcwUDZhbkNfTWxJWWZnMm5jVDlLcFVadnNYZVJIT05yLXgzWHJZOS1YSnlOUHBFdFY2VDF2WDJkb2dOYTJWSHNsQm1GRWRUbk85cUIxdUF4QlFRVWhWQmNveUFvU3RpVlVOZXY4U3A2N09tWXZrM3VxWTA0c2M5dlB3a3JaZEt4QnB4SEpubms0?oc=5",
+      "snippet": "Morningstar",
+      "published": "2026-12-09T10:37:20+00:00"
+    },
+    {
+      "n": 17,
+      "title": "Melrose Industries Soars After Takeover Bid from Advent International, Bain Capital Consortium",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOei1PYTVDdXNiU3pLWVM2YXpURmxTM09KOVdMVzQ0SDhLbE5HMDdZc3QtNjVPeGZ2ZDlKLXgyNHpmOEoxa0M1NlVBWGREUFJWeDlBRWExcTdsZ1pfRld6eWEzTVEwdHk5MG5jRGRnUlZnRkRJaTFTSzRlLW1MRlFvY0NCNzNkSExPODcyMjkwcw?oc=5",
+      "snippet": "Yahoo Finance UK",
+      "published": "2026-12-09T10:56:42+00:00"
+    },
+    {
+      "n": 18,
+      "title": "Munich-based DefenceTech startup ATS to be acquired by Australia's EOS in €50 million deal",
+      "source": "EU-Startups",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb21teTZvVHY5WmNKOUpRdjBKV285dWt0eml1bHNGUEFDcjMzRUtEajdjY00yWlFPQ1FaR3VaV3RHWDlqVDhxV0VYQUZjTE05MFdfU3U3V2ZhTzVwVUt0RVVaUllyWk5nNjY3dWpuWGxLbjlwVzAwWlF6cnl6bERZRGtNZVc3Z0ZWTVFNVnpNVF9aVmpzWl9GQlRDVnhYVVlybF9vSEJWZHVtTkRXVEpQR3pzSXZpNGhKMkpDcDI5R2lwWGY2?oc=5",
+      "snippet": "EU-Startups",
+      "published": "2026-12-18T14:15:58+00:00"
+    },
+    {
+      "n": 19,
+      "title": "Progressive Agrees to Buy Fetch for About $1.2 Billion",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd0NTeVR4M2Y4YTY4aW9JTUkyNUZRSENxSjhobGJzdjVQR0Z0Rmo3T0JVN2RlS3NiVTVYczMwcnBPT3NOV0s1VUtCS3BzQjFrUEZ4QlVOcWJmQXAzR2JpbUJqV251aEFicVJ1MlNpMXRNa1hQTTJtVzdGNW43aXVJclRzeDl1Q19lb3ROSUNreVhrajBrNnBnQUx1MGRCMVRIRno2bFJ0UlZxQQ?oc=5",
+      "snippet": "StockTitan",
+      "published": "2026-12-18T13:59:00+00:00"
+    },
+    {
+      "n": 20,
+      "title": "Progressive Planet Announces Oregon Pozzolanic Reserve Acquisition Agreement",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVG1ROEFtZVB2OVRudWdLd19iNEhZeXF5TmwySTJHS25laF91ZUFIb0FWMlVOczh6ZS1iRkdiRTh6TGRpRVljZE1IcjM2YmFmLWNOVjZ4azVDVkdCakVkbWJOanRUQXVBbzhveW1LRGR0MjlCSnJ4TVpmVjlHT2x3Mk8tU2FzWUZMb2FBVFc0alo0T09FY0t5MFNWNl9wZlJ3OEo0eHpfcFY3bXpxMGNzUHY1Y3hUOURsTVd4cTg5dFRCby1KV3QxNm9yZVR3VHQ1blRqZ2pUV1dlX081Y2NVY3R1UkI2OUlYYzlkOE90VU9GYXJSZmRQQ2JSRkNELVc2UUVVSQ?oc=5",
+      "snippet": "TipRanks",
+      "published": "2026-12-07T23:39:45+00:00"
+    },
+    {
+      "n": 21,
+      "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+      "source": "The Manila Times",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSDBHZF9vMU5lWVJ6dGV0eUpGT2JsYUZVOV8tUGNFU2pocWRBVkFYNGpRZ2F0X2d5WkYyWFBaR0dWUVNMemVZS19FS2wtYkl6WTU2cEMwWWdqcWFFak9VWlVJQ0tkZHgtdWFkeEZyU0JDeEdseTFMckdrZEIweFJxeVJEX01MSGEyNlJLVGQweFlIcGZSTjJJdW04a0NOc0NibERBY3BrNGI1ZTFsenlGSnV4TU1MdFEyckplX19iV1UyczNvbEhuR0c5d0xuemhNekx3MHEzbnRZX2pTYkRjVGtjUVVBdkQ3YTh2THNqVDJtV3U1SzV1T2pzMC1CY21WbWQ4cTJZX3lLX3Fsck5VdEtoTjlnTmZKcVNvcFhjMNIBpAJBVV95cUxQdlhzMGRpVHlPODBHX2xXc29MYnFLUGYwZ21EOEYzYnNEd2xKQ2VFT0hkMk51UnhVVXBWS1BCVkpNUDQ0cGZJV0xoUXZjT2xJOUota2o2RHI2eVMyNmp4ZU5keUtVdDZ3bDZTRHRRcWpMUy04UnlDRDZ3czdOSHRuWGtkdWNRNE5IZlZFbEMyOVBmOTRGaW80ek9hTmVvYVpldDZGb2NCclFHQ3FGazh0YVA2RmhkQnhqN0huZk5Cd0N3cU1FN21BNHBheHVNYVRFR05Fc29Sb0pvaDYxYkxhMldIODdLa0F1M3JfZUdkdHE0a2dFUDNtMmxpVlZuZ1VQWi1aSzZDckhSSFRSTUtfU05qZFZwY1VSMTRGR0U0aDRWY1kw?oc=5",
+      "snippet": "The Manila Times",
+      "published": "2026-12-18T13:32:47+00:00"
+    },
+    {
+      "n": 22,
+      "title": "Kroger facing scrutiny over hiring practices, Giant Eagle merger plans",
+      "source": "Mahoning Matters",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vWGRvb3p5SkRKNGYwak44SF91bC1iMHRyVGdOc2ZxdkRmamV0TFZrOTdUTTVxVnhJdWxnTmYxV2Z0Sk80OVJRYmtpWXJ5SVp2dHNDZVdiNzQwMXNYS2Q5UWs4UjR0ejRWYVhFM01yS09SUQ?oc=5",
+      "snippet": "Mahoning Matters",
+      "published": "2026-12-18T15:00:00+00:00"
+    },
+    {
+      "n": 23,
+      "title": "Belrise Industries To Acquire Spain's AE Group, Marks Largest Acquisition In Company's History",
+      "source": "BW Auto World",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVUxNVREMXZmeHJ5SndMeGs0QlFGR29QSUFUSllnT3otNm9qaFdwU0stTTF2MUcwMlpyXy11S0g0cTd6MV9XLUxuSjZwc2hDdnFtN3EwQUFvbkdaRFdVVE5ZY09SamhsZXpBNHhoTVg2cW9BbXFhaWpCLTBRclZxY2E4LWZLa1dpREZYNlgzcW8tNjdZYWlvWC1nSnNxZm96dUQwZktfQXNNV3lkdkFRS0FsWTkyN0VtdkdqTGpuTXhmRHZYYmREVlRlTks?oc=5",
+      "snippet": "BW Auto World",
+      "published": "2026-12-18T14:51:23+00:00"
+    },
+    {
+      "n": 24,
+      "title": "Lindblad Expeditions: Merger Offer Presents Incredible Value To Shareholders (NASDAQ:LIND)",
       "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUkdPTVZuVzEyV2FHLUtNamwwMVgtci1hTUlBNmpObURjRktzamVwYmtFa2RUTmx1SXBHRzRwTWJUVWMyQlF6SHJ6RjRkT3c3SHFNWEM2XzhFczVVY1c4NUdkbTFraWVIX3RkOUdIUVdUYWM1anM4dnV6dUhrVnV0LS16R2txY3M0eFZPYVJkWlNDOTJGc3ZOcEZFY3h5d1BV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXNTbV9ndTB6MW1zMlQ4MUdvamxmSnZDWms1OGY2VWkycnJIOVdaVEo1YTFlSnpSMnRwTF9RekZZTWw1ZVQ4VTNlYTROWFk5LWhqbEZJMXpGc0c2UE52YS0tSjR4OFFPeFVMUFp0RW4zSm45c0VabXdrR3hQRGxIQllXeTN1TkZNYy1kSHkyZGxlVmR1TzhDS24zRDdidDJuSVl6bl9sb1N0N0g4WDN5aUU5QWtvZTA?oc=5",
       "snippet": "Seeking Alpha",
-      "published": "2026-12-17T13:48:14+00:00"
+      "published": "2026-12-18T14:40:46+00:00"
+    },
+    {
+      "n": 25,
+      "title": "OptimumBank Holdings, Inc. Files Form 8-K/A Amendment to Include Merger Agreement and Related Exhibits",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVF2NFlETVhmdEdWajBTY1VIRTF4X0tsU3ZEOEtPVVdYY2wyNUFXa3VtcHlqRW95Z09HUXFWVHFKUXJPaWxPRkxmMGtFcWJidEEzMjI2MHRsTWg2WFZLbGZxUlVSSlRfWVFTS3dJYmotUjYwbGNmM1FwMWxyRGg5MElWb3RMX2wyVXFLSWVzMjM1ci1udGlTRjdtNFY2eWoxQ2pnMk9sTEU1QTg4bl9vR1FIZkVSNXI4YkE?oc=5",
+      "snippet": "Nasdaq",
+      "published": "2026-12-18T13:48:00+00:00"
+    },
+    {
+      "n": 26,
+      "title": "Cashfree denies acquisition talks, says it is focused on raising capital",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT1BHU1pyc3dUMlBLbkVKMDlPUTFMa0VtNkVNTzBxTmVXNHh0YTU0MW90SkRNMnJJUHBhM2dDS1RLZ2FnNUNyNm9BTlZOZ3Ayd2NPNkxYd3Y2bEpuX0Fsbk9jbjNTaGJEeHJRM2ZjZ0xQMjdPdkI0N1J1YUFRN01VRkFxSnljMmZKSC0xWU9oRkllaXZwR2FWY1hOWHNOS3Q3UGRpVU9BemhzOWJhOWRrLS1NbU9BbDE5Xy1BMEViYjFSRzNTUzZuTW52aklfM2czUWNabzJjUdIB3AFBVV95cUxNbGRaNGhxakRzTnVMWXBFUGdwVm1UaUJhN0x1RTlFTmZyVElXNUdNVzdHRzNYR3Y2aTAwZUlHOFprOEJBTDFkUnp1UDhPZFRnUXdDOTl1NDl6YkFjbE5INUNZdXFLR2ZKWlFib3FCd0k0dFBLS1Jld0x1ZFJIZWtaZnE0RDZjaHZvOFQwRUR1aGtDX0RqUlowY09FOEZoeW1JN1gydzRSeW5waXgxT3JubnpWb0JtcVFVNldXU2l6SC1YY0E0Sm1pdHJiVGRUdUtIOHV3OU1waEtlZGsy?oc=5",
+      "snippet": "Business Standard",
+      "published": "2026-12-18T13:34:17+00:00"
+    },
+    {
+      "n": 27,
+      "title": "FTC and DOJ say license-and-hire AI startup deals need merger review",
+      "source": "Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUWtmWXNjRHBGR1hueGZKU3hJMVdRNWszN0diZXdPcl93OENYSlRVRGZnTWpqNzFfeW1Id05pWksyVkZXQlRyckcwaXM1emJnRmVna2RPV2JLVmVXRnFUV0hrNUQyejh2TV9hSnAtYW9tVUFTTFl1a1FrQXJzVFY5YjNhS2Y1aEtBRzZvZk9kOVRFVFZoV0ZfX2ZrU3g?oc=5",
+      "snippet": "Startup Fortune",
+      "published": "2026-12-18T13:00:14+00:00"
+    },
+    {
+      "n": 28,
+      "title": "Olin and Huntsman Announce Expected January 4 Closing Date for Merger",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT1c4RnAwWnc3OEFRUDk3RnpuN1ZPMjkzdjFEVDJYd0gtOXNTczlEazJxcjJpaXI1QnJRMzNkN1ZiRWZZMTloSmpBWFBhWlZPV1JOT3BZbDJLalJ2dXVhZ1FfVTBkLURIaUc0cnd0RFhUMHpLbWdDaXFuVEJJS2hCMll5NE9uRl8wMHBNM2k3RW1kTG5BcXJjbW14alBESDRDaTlmcW1abTc2Y0ZxQlBXRTBzaFRIWUUzRWZ0dFdYLTh4blpqMXd1MldB?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-18T13:00:00+00:00"
+    },
+    {
+      "n": 29,
+      "title": "Savvy Entertainment: Saudi Arabia forms gaming giant",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0ZLMks1MXl3Mk5CX3dfMGZXcU4wV200azd4S0FKTnM5TWM3MmkwczFkRmlQTUY5UkZWNmZxdzRhQWliTlNhTG9aczN5dzBsRU1hRnRySXJZZzc4Y3Uta2c4QWNVbWVvckdlWk1KREdZb0pBSS1NNTFUZHNEQV9vdVRkV2JLazZSSk5VRnY5ZVVMN21oTG9wc2xJb1RqeXVPbVBaZG9QSHAxdw?oc=5",
+      "snippet": "Yahoo Finance",
+      "published": "2026-12-18T12:55:17+00:00"
     }
   ],
   "cited": [
@@ -645,123 +502,68 @@
     15,
     16,
     17,
+    18,
+    19,
+    20,
+    21,
     22,
     23,
-    24,
-    25,
-    26,
-    27,
-    28,
-    29,
-    30,
-    32,
-    34,
-    35
+    24
   ],
   "invalid_citations": [],
-  "example_prompt": "Deal: Anthropic and Nvidia.\nStage: Announced.\n\nHeadlines:\n[1] ET Enterprise AI, Dec 17 12:17 AM ET: Anthropic eyes $17 billion debt for Nvidia chips\n    ET Enterprise AI\n[2] Reuters, Dec 16 05:58 PM ET: Anthropic in talks for $17 billion financing to buy Nvidia chips, source says\n    Reuters\n[3] Latest news from Azerbaijan, Dec 16 02:15 PM ET: Anthropic in talks for $17B deal to purchase Nvidia chips\n    Latest news from Azerbaijan\n[4] MLQ.ai, Dec 16 11:59 AM ET: Anthropic reportedly in talks for $17 billion debt deal to buy Nvidia chips\n    MLQ.ai\n[5] Tri-City Herald, Dec 16 12:18 PM ET: Anthropic in talks for $17 billion financing to buy Nvidia chips, Bloomberg News reports\n    Tri-City Herald\n[6] 联合早报, Dec 16 06:45 PM ET: Anthropic in talks to raise US$17 billion to buy Nvidia chips\n    联合早报\n[7] CEOWORLD magazine, Dec 17 04:19 AM ET: Anthropic Seeks $17 Billion to Buy Nvidia Chips in a Test of Nvidia’s Financing Model\n    CEOWORLD magazine\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: Intercontinental Exchange, Inc. and MarketAxess Holdings Inc..\nStage: Completed.\n\nHeadlines:\n[1] Nasdaq, Dec 18 09:09 AM ET: MarketAxess Holdings Inc. Announces Completion of Merger with Intercontinental Exchange, Inc.\n    Nasdaq\n[2] Quantisnow, Dec 18 08:50 AM ET: Intercontinental Exchange Completes Acquisition of MarketAxess, Creating a Premier Fixed Income Marketplace\n    Quantisnow\n[3] Yahoo Finance, Dec 14 10:35 AM ET: MarketAxess (MKTX) Agrees to $6 Billion Acquisition by Intercontinental Exchange\n    Yahoo Finance\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "Anthropic / Nvidia",
-      "query": "Anthropic Nvidia acquisition merger deal",
+      "deal": "Intercontinental Exchange, Inc. / MarketAxess Holdings Inc.",
+      "query": "Intercontinental Exchange, Inc. MarketAxess Holdings Inc. acquisition merger deal",
       "hits": [
         {
+          "n": 1,
+          "similarity": 0.888
+        },
+        {
           "n": 3,
-          "similarity": 0.809
-        },
-        {
-          "n": 4,
-          "similarity": 0.792
-        },
-        {
-          "n": 5,
-          "similarity": 0.792
+          "similarity": 0.868
         },
         {
           "n": 2,
-          "similarity": 0.792
-        },
+          "similarity": 0.816
+        }
+      ]
+    },
+    {
+      "deal": "Rocket Lab / Iridium",
+      "query": "Rocket Lab Iridium acquisition merger deal",
+      "hits": [
         {
           "n": 6,
-          "similarity": 0.781
+          "similarity": 0.869
+        },
+        {
+          "n": 4,
+          "similarity": 0.804
+        },
+        {
+          "n": 5,
+          "similarity": 0.799
         },
         {
           "n": 7,
-          "similarity": 0.779
+          "similarity": 0.781
         }
       ]
     },
     {
-      "deal": "Altria / Imperial Brands",
-      "query": "Altria Imperial Brands acquisition merger deal",
+      "deal": "Byline Bancorp, Inc. / F.N.B.C. of La Grange, Inc.",
+      "query": "Byline Bancorp, Inc. F.N.B.C. of La Grange, Inc. acquisition merger deal",
       "hits": [
         {
-          "n": 11,
-          "similarity": 0.811
-        },
-        {
-          "n": 12,
-          "similarity": 0.791
-        },
-        {
-          "n": 13,
-          "similarity": 0.788
+          "n": 8,
+          "similarity": 0.89
         },
         {
           "n": 9,
-          "similarity": 0.786
-        },
-        {
-          "n": 14,
-          "similarity": 0.78
-        },
-        {
-          "n": 15,
-          "similarity": 0.78
-        }
-      ]
-    },
-    {
-      "deal": "AppLovin / Criteo",
-      "query": "AppLovin Criteo acquisition merger deal",
-      "hits": [
-        {
-          "n": 19,
-          "similarity": 0.841
-        },
-        {
-          "n": 17,
-          "similarity": 0.828
-        },
-        {
-          "n": 20,
-          "similarity": 0.826
-        },
-        {
-          "n": 18,
-          "similarity": 0.813
-        },
-        {
-          "n": 21,
-          "similarity": 0.812
-        },
-        {
-          "n": 22,
-          "similarity": 0.811
-        }
-      ]
-    },
-    {
-      "deal": "Velocity / Toorak",
-      "query": "Velocity Toorak acquisition merger deal",
-      "hits": [
-        {
-          "n": 24,
-          "similarity": 0.805
-        },
-        {
-          "n": 23,
-          "similarity": 0.765
+          "similarity": 0.885
         }
       ]
     },
@@ -770,75 +572,85 @@
       "query": "CGI Aubay acquisition merger deal",
       "hits": [
         {
-          "n": 25,
+          "n": 10,
           "similarity": 0.825
         },
         {
-          "n": 26,
+          "n": 11,
           "similarity": 0.783
         }
       ]
     },
     {
-      "deal": "Saint-Gobain / Sweetwater Paper Mill",
-      "query": "Saint-Gobain Sweetwater Paper Mill acquisition merger deal",
+      "deal": "MTU Aero Engines / Melrose",
+      "query": "MTU Aero Engines Melrose acquisition merger deal",
       "hits": [
         {
-          "n": 27,
-          "similarity": 0.874
+          "n": 12,
+          "similarity": 0.832
         },
         {
-          "n": 28,
-          "similarity": 0.74
-        }
-      ]
-    },
-    {
-      "deal": "Motherson / two companies",
-      "query": "Motherson two companies acquisition merger deal",
-      "hits": [
-        {
-          "n": 30,
-          "similarity": 0.754
+          "n": 13,
+          "similarity": 0.751
         },
         {
-          "n": 31,
+          "n": 14,
+          "similarity": 0.749
+        },
+        {
+          "n": 15,
+          "similarity": 0.739
+        },
+        {
+          "n": 16,
           "similarity": 0.734
         },
         {
-          "n": 32,
-          "similarity": 0.728
-        },
-        {
-          "n": 33,
-          "similarity": 0.727
-        },
-        {
-          "n": 29,
-          "similarity": 0.726
-        },
-        {
-          "n": 34,
-          "similarity": 0.706
+          "n": 17,
+          "similarity": 0.731
         }
       ]
     },
     {
-      "deal": "Adani Group / IndiGo co-founder",
-      "query": "Adani Group IndiGo co-founder acquisition merger deal",
+      "deal": "EOS / ATS",
+      "query": "EOS ATS acquisition merger deal",
       "hits": [
         {
-          "n": 35,
-          "similarity": 0.793
+          "n": 18,
+          "similarity": 0.739
+        }
+      ]
+    },
+    {
+      "deal": "Progressive / Fetch",
+      "query": "Progressive Fetch acquisition merger deal",
+      "hits": [
+        {
+          "n": 19,
+          "similarity": 0.772
+        },
+        {
+          "n": 20,
+          "similarity": 0.676
+        }
+      ]
+    },
+    {
+      "deal": "Werewolf Therapeutics / Ambros Therapeutics",
+      "query": "Werewolf Therapeutics Ambros Therapeutics acquisition merger deal",
+      "hits": [
+        {
+          "n": 21,
+          "similarity": 0.817
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 208,
-    "headlines_new": 101,
-    "index_size": 2424,
-    "deals_found": 36,
+    "headlines_fetched": 216,
+    "headlines_new": 105,
+    "index_size": 2425,
+    "deals_found": 44,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19

@@ -350,6 +350,13 @@
    "found": 36,
    "new": 5,
    "cumulative": 278
+  },
+  {
+   "date": "2026-12-18",
+   "shown": 8,
+   "found": 44,
+   "new": 7,
+   "cumulative": 285
   }
  ],
  "deals": {
@@ -2876,7 +2883,7 @@
    "acquirer": "CGI",
    "target": "Aubay",
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-18",
    "stage": "Announced",
    "value": "$1 Billion",
    "usd": 1000000000.0
@@ -2901,11 +2908,64 @@
    "first_seen": "2026-12-17",
    "last_seen": "2026-12-17",
    "stage": "Rumored"
+  },
+  "intercontinental exchange inc|marketaxess holdings inc": {
+   "acquirer": "Intercontinental Exchange, Inc.",
+   "target": "MarketAxess Holdings Inc.",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "stage": "Completed"
+  },
+  "rocket lab|iridium": {
+   "acquirer": "Rocket Lab",
+   "target": "Iridium",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "stage": "Completed"
+  },
+  "byline bancorp inc|f n b c of la grange inc": {
+   "acquirer": "Byline Bancorp, Inc.",
+   "target": "F.N.B.C. of La Grange, Inc.",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "stage": "Announced"
+  },
+  "mtu aero engines|melrose": {
+   "acquirer": "MTU Aero Engines",
+   "target": "Melrose",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "stage": "Pending approval"
+  },
+  "eos|ats": {
+   "acquirer": "EOS",
+   "target": "ATS",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "stage": "Announced",
+   "value": "\u20ac50 million",
+   "usd": null
+  },
+  "progressive|fetch": {
+   "acquirer": "Progressive",
+   "target": "Fetch",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "stage": "Announced",
+   "value": "$1.2 Billion",
+   "usd": 1200000000.0
+  },
+  "werewolf therapeutics|ambros therapeutics": {
+   "acquirer": "Werewolf Therapeutics",
+   "target": "Ambros Therapeutics",
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "stage": "Announced"
   }
  },
  "totals": {
-  "deals": 278,
-  "with_usd_value": 144,
-  "usd": 1151449700000.0
+  "deals": 285,
+  "with_usd_value": 145,
+  "usd": 1152649700000.0
  }
 }
