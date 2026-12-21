@@ -1,532 +1,467 @@
 {
-  "date": "Friday, December 18",
-  "generated_at": "2026-12-18T16:30:20.948726+00:00",
+  "date": "Monday, December 21",
+  "generated_at": "2026-12-21T19:59:31.133665+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "The S&P 500 rose 1.34% to 7292.85, driven by tech stocks, while the 10-year yield rose 0.24% to 4.98 as traders watched for signs of inflation and interest rate decisions.",
+  "lede": "The S&P 500 rose 0.49% to 7336.9, while the Nasdaq gained 0.25%, as investors looked ahead to the shortened Christmas trading week.",
   "sections": [
     {
       "move": "S&P 500",
-      "pct": 1.34,
-      "last": 7292.85,
-      "change": 96.25,
+      "pct": 0.49,
+      "last": 7336.9,
+      "change": 35.57,
       "sources": [
         1,
         2,
         3,
         4
       ],
-      "headline": "Tech Stocks Drive Market Rally",
-      "body": "The S&P 500 rose 1.34% to 7292.85 as tech stocks continued their comeback, with chip stocks leading the rally. Traders are watching Micron's earnings report, which may have influenced the market's decision to extend gains. The Nasdaq jumped nearly 3% as tech stocks paced the AI rally, with Nvidia leading the charge."
+      "headline": "S&P 500 Rally Continues",
+      "body": "The S&P 500 rose 0.49% to 7336.9 as traders looked ahead to the shortened Christmas trading week, seeking a final boost before the holiday break. The index has been on a winning streak, with many analysts expecting a robust rally in the new year, as cited by Morgan Stanley's Wilson in Bloomberg.com [3]. This optimism, combined with the rebound from its October record, may have contributed to the market's positive sentiment, according to qz.com [2]."
     },
     {
       "move": "Nasdaq",
-      "pct": 1.26,
-      "last": 24728.1,
-      "change": 307.92,
+      "pct": 0.25,
+      "last": 24949.81,
+      "change": 61.63,
       "sources": [
         5,
         6,
-        7,
-        8
+        1,
+        7
       ],
-      "headline": "Nasdaq Tech Sector Rally Boosts Stocks",
-      "body": "The Nasdaq's strong performance was driven by a tech sector rally, with traders watching for signs of a recovery in the sector. The recent gains in tech stocks have been fueled by hopes of a rebound in earnings and a potential shift in interest rates. [5] [6] [7] [8]"
+      "headline": "Nasdaq Rises on Tech Shares",
+      "body": "The Nasdaq rose 0.25% to 24949.81 as tech shares continued their comeback, with investors looking forward to the shortened Christmas trading week. The rally was driven by gains in major indexes, including the S&P 500 and Dow, which edged higher. [5]"
     },
     {
       "move": "10-Year Yield",
-      "pct": 0.24,
-      "last": 4.98,
-      "change": 0.01,
+      "pct": 0.62,
+      "last": 5.01,
+      "change": 0.03,
       "sources": [
+        8,
         9,
         10,
-        11,
-        12
+        11
       ],
-      "headline": "US Treasury Yields Rise Sharply",
-      "body": "The 10-year yield rose 0.24% to 4.98 as traders watched for signs of inflation and interest rate decisions from the Bank of England and European Central Bank. [10] The WSJ reported that European bond yields extended gains after the BOE and ECB rate decisions, which may have influenced US Treasury yields. [12] Traders are also monitoring oil prices, which climbed, as a potential indicator of inflationary pressures. [12]"
+      "headline": "Yield Hits 5% for First Time Since 2019",
+      "body": "The 10-year yield rose to 5.01% as investors anticipated a potential slowdown in inflation, which could lead to lower interest rates. This move is also being driven by improving risk appetite, as the dollar dipped, and traders await the release of the PCE data, which could impact inflation expectations. The yield's breach of 5% is a significant event, as it marks the first time it has reached this level since 2019."
     },
     {
       "move": "USD/JPY",
-      "pct": -0.31,
-      "last": 161.63,
-      "change": -0.51,
+      "pct": 0.08,
+      "last": 161.62,
+      "change": 0.13,
       "sources": [
+        12,
         13,
         14,
-        15,
-        16
+        11
       ],
-      "headline": "BOJ Rate Hike Sparks Yen Sell-Off",
-      "body": "The Japanese yen fell against the US dollar after the Bank of Japan (BOJ) raised interest rates, with traders expecting further hikes in the coming months. The BOJ's decision to raise rates with two dissents was seen as a sign that the central bank is preparing to combat inflation, which has been rising in Japan. The yen's slide was also driven by market expectations of a strong US dollar, which has been on a best run since 2023."
+      "headline": "USD/JPY Rises Amid Yen Weakness",
+      "body": "The USD/JPY rose as the Japanese Yen weakened against the US Dollar, driven by concerns about the Bank of Japan's (BoJ) monetary policy and potential intervention. Traders are watching the BoJ's decision on monetary policy and the risk of intervention to support the Yen. The dollar's strength also lifted stocks, which in turn lifted the USD/JPY, according to Reuters."
     },
     {
       "move": "Crude Oil",
-      "pct": -0.52,
-      "last": 81.09,
-      "change": -0.42,
+      "pct": 0.37,
+      "last": 81.55,
+      "change": 0.3,
       "sources": [
+        15,
+        16,
         17,
-        18,
-        19,
-        20
+        18
       ],
-      "headline": "Oil Prices Take a Hit",
-      "body": "Crude oil prices fell 0.52% to 81.09, despite recent concerns about supply disruptions in the Middle East. Traders are taking a cautious approach, weighing the potential impact of global oil surplus against the risks of supply chain disruptions. [20]"
+      "headline": "Crude Oil Prices Rise Amid Supply Worries",
+      "body": "Crude oil prices rose as traders assessed the impact of recent Middle East attacks on supply expectations, with concerns over potential disruptions to global oil flows. [15] Reuters reported that oil prices were 'choppy' as the market weighed the risks of supply disruptions. [16] Evertiq also noted that copper prices were rising above $12,000 due to supply concerns in Chile, which may have contributed to the oil price move. [18]"
     },
     {
       "move": "Gold",
-      "pct": -1.9,
-      "last": 3663.8,
-      "change": -70.8,
+      "pct": -1.19,
+      "last": 3634.1,
+      "change": -43.8,
       "sources": [
-        21,
-        22,
-        23,
-        24
+        19,
+        10,
+        20,
+        21
       ],
-      "headline": "Gold Falls to 3663.8",
-      "body": "Gold fell 1.9% to 3663.8 as the US dollar strengthened, making gold more expensive for investors. This move was driven by hawkish Fed signals and the Bank of Japan's rate hike, which boosted the dollar's value. Traders are watching the dollar's performance closely, as a strong dollar can make gold less attractive to investors."
+      "headline": "Gold Prices Plummet",
+      "body": "Gold prices fell 1.19% to 3634.1 as investors awaited the release of the PCE data, which is expected to impact interest rates and, in turn, gold prices. [10] According to Kitco, the rising Treasury yields also contributed to the decline. Traders are watching the PCE data for its potential impact on the Federal Reserve's monetary policy, which could affect gold prices. [10]"
     }
   ],
   "also": [
     {
-      "n": 40,
-      "note": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap"
+      "n": 34,
+      "note": "AI-powered cybersecurity threats could create new investment opportunities, according to Bank of America."
     },
     {
-      "n": 41,
-      "note": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)"
+      "n": 37,
+      "note": "The Federal Reserve may need to raise interest rates in January due to market and data pressures, according to Natixis' Hodge."
     },
     {
-      "n": 42,
-      "note": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open"
+      "n": 36,
+      "note": "The Federal Reserve has completed its review of bank exposure to private credit."
     }
   ],
-  "brief": "The S&P 500 rose 1.34% to 7292.85, driven by tech stocks, while the 10-year yield rose 0.24% to 4.98 as traders watched for signs of inflation and interest rate decisions.\n\nS&P 500 (+1.34% to 7292.85): Tech Stocks Drive Market Rally. The S&P 500 rose 1.34% to 7292.85 as tech stocks continued their comeback, with chip stocks leading the rally. Traders are watching Micron's earnings report, which may have influenced the market's decision to extend gains. The Nasdaq jumped nearly 3% as tech stocks paced the AI rally, with Nvidia leading the charge.\nNasdaq (+1.26% to 24728.1): Nasdaq Tech Sector Rally Boosts Stocks. The Nasdaq's strong performance was driven by a tech sector rally, with traders watching for signs of a recovery in the sector. The recent gains in tech stocks have been fueled by hopes of a rebound in earnings and a potential shift in interest rates. [5] [6] [7] [8]\n10-Year Yield (+0.24% to 4.98): US Treasury Yields Rise Sharply. The 10-year yield rose 0.24% to 4.98 as traders watched for signs of inflation and interest rate decisions from the Bank of England and European Central Bank. [10] The WSJ reported that European bond yields extended gains after the BOE and ECB rate decisions, which may have influenced US Treasury yields. [12] Traders are also monitoring oil prices, which climbed, as a potential indicator of inflationary pressures. [12]\nUSD/JPY (-0.31% to 161.63): BOJ Rate Hike Sparks Yen Sell-Off. The Japanese yen fell against the US dollar after the Bank of Japan (BOJ) raised interest rates, with traders expecting further hikes in the coming months. The BOJ's decision to raise rates with two dissents was seen as a sign that the central bank is preparing to combat inflation, which has been rising in Japan. The yen's slide was also driven by market expectations of a strong US dollar, which has been on a best run since 2023.\nCrude Oil (-0.52% to 81.09): Oil Prices Take a Hit. Crude oil prices fell 0.52% to 81.09, despite recent concerns about supply disruptions in the Middle East. Traders are taking a cautious approach, weighing the potential impact of global oil surplus against the risks of supply chain disruptions. [20]\nGold (-1.9% to 3663.8): Gold Falls to 3663.8. Gold fell 1.9% to 3663.8 as the US dollar strengthened, making gold more expensive for investors. This move was driven by hawkish Fed signals and the Bank of Japan's rate hike, which boosted the dollar's value. Traders are watching the dollar's performance closely, as a strong dollar can make gold less attractive to investors.\n\nAlso worth knowing:\n- US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap\n- Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)\n- S&P 500 Today: What Investors Need to Know at the Stock Market’s Open\n\nIndustry desks:\n- Agriculture: Agricultural Markets Shift Amid Global Economic Uncertainty. The recent price movements in corn, wheat, and soybeans are largely driven by global economic uncertainty and geopolitical tensions [26, 27, 28, 30].\n- Mining: Copper Price Rises Amid Supply Worries. Copper prices have risen as supply concerns outweigh demand worries, causing a one-year low to be broken [31, 32]. The price increase is a result of investors rushing to buy copper before potential supply chain disruptions [31, 32]. Gold and silver prices have also declined, with the US dollar reaching yearly highs and Wall Street rebounding [21].\n- Timber: Timber Stocks Rise Amid Lumber Decline. The decline in lumber prices is causing timber stocks to rise as investors become more optimistic about the industry's future [38, 39].",
+  "brief": "The S&P 500 rose 0.49% to 7336.9, while the Nasdaq gained 0.25%, as investors looked ahead to the shortened Christmas trading week.\n\nS&P 500 (+0.49% to 7336.9): S&P 500 Rally Continues. The S&P 500 rose 0.49% to 7336.9 as traders looked ahead to the shortened Christmas trading week, seeking a final boost before the holiday break. The index has been on a winning streak, with many analysts expecting a robust rally in the new year, as cited by Morgan Stanley's Wilson in Bloomberg.com [3]. This optimism, combined with the rebound from its October record, may have contributed to the market's positive sentiment, according to qz.com [2].\nNasdaq (+0.25% to 24949.81): Nasdaq Rises on Tech Shares. The Nasdaq rose 0.25% to 24949.81 as tech shares continued their comeback, with investors looking forward to the shortened Christmas trading week. The rally was driven by gains in major indexes, including the S&P 500 and Dow, which edged higher. [5]\n10-Year Yield (+0.62% to 5.01): Yield Hits 5% for First Time Since 2019. The 10-year yield rose to 5.01% as investors anticipated a potential slowdown in inflation, which could lead to lower interest rates. This move is also being driven by improving risk appetite, as the dollar dipped, and traders await the release of the PCE data, which could impact inflation expectations. The yield's breach of 5% is a significant event, as it marks the first time it has reached this level since 2019.\nUSD/JPY (+0.08% to 161.62): USD/JPY Rises Amid Yen Weakness. The USD/JPY rose as the Japanese Yen weakened against the US Dollar, driven by concerns about the Bank of Japan's (BoJ) monetary policy and potential intervention. Traders are watching the BoJ's decision on monetary policy and the risk of intervention to support the Yen. The dollar's strength also lifted stocks, which in turn lifted the USD/JPY, according to Reuters.\nCrude Oil (+0.37% to 81.55): Crude Oil Prices Rise Amid Supply Worries. Crude oil prices rose as traders assessed the impact of recent Middle East attacks on supply expectations, with concerns over potential disruptions to global oil flows. [15] Reuters reported that oil prices were 'choppy' as the market weighed the risks of supply disruptions. [16] Evertiq also noted that copper prices were rising above $12,000 due to supply concerns in Chile, which may have contributed to the oil price move. [18]\nGold (-1.19% to 3634.1): Gold Prices Plummet. Gold prices fell 1.19% to 3634.1 as investors awaited the release of the PCE data, which is expected to impact interest rates and, in turn, gold prices. [10] According to Kitco, the rising Treasury yields also contributed to the decline. Traders are watching the PCE data for its potential impact on the Federal Reserve's monetary policy, which could affect gold prices. [10]\n\nAlso worth knowing:\n- AI-powered cybersecurity threats could create new investment opportunities, according to Bank of America.\n- The Federal Reserve may need to raise interest rates in January due to market and data pressures, according to Natixis' Hodge.\n- The Federal Reserve has completed its review of bank exposure to private credit.\n\nIndustry desks:\n- Agriculture: Weather Concerns Boost Corn and Soybean Prices. Weather concerns in Brazil are causing a rally in corn and soybean prices, with many traders watching to see if this is a breakout or a year-end trap [22, 23, 25]. The dry weather in Brazil is also affecting wheat prices, with futures pushing higher on Monday [24, 25].\n- Mining: Copper prices rise above $12,000. Copper prices have surged above $12,000, driven by concerns over supply in Chile [16, 18]. This increase is causing a ripple effect in the mining industry, with gold miners also experiencing a decline in value [10, 26]. Meanwhile, silver prices have fallen, adding to the volatility in the mining sector [21, 26].\n- Timber: Lumber Tariff Hangs Over Deal. The US Congress has passed a farm bill with loan guarantees for sawmills, which could impact lumber prices [29]. However, the deal is still dependent on a trade agreement with the US, which is being held up by a lumber tariff [28].",
   "moves": {
     "S&P 500": {
-      "last": 7292.85,
-      "change": 96.25,
-      "pct": 1.34
+      "last": 7336.9,
+      "change": 35.57,
+      "pct": 0.49
     },
     "Nasdaq": {
-      "last": 24728.1,
-      "change": 307.92,
-      "pct": 1.26
+      "last": 24949.81,
+      "change": 61.63,
+      "pct": 0.25
     },
     "10-Year Yield": {
-      "last": 4.98,
-      "change": 0.01,
-      "pct": 0.24
+      "last": 5.01,
+      "change": 0.03,
+      "pct": 0.62
     },
     "USD/JPY": {
-      "last": 161.63,
-      "change": -0.51,
-      "pct": -0.31
+      "last": 161.62,
+      "change": 0.13,
+      "pct": 0.08
     },
     "Crude Oil": {
-      "last": 81.09,
-      "change": -0.42,
-      "pct": -0.52
+      "last": 81.55,
+      "change": 0.3,
+      "pct": 0.37
     },
     "Gold": {
-      "last": 3663.8,
-      "change": -70.8,
-      "pct": -1.9
+      "last": 3634.1,
+      "change": -43.8,
+      "pct": -1.19
     }
   },
   "sources": [
     {
       "n": 1,
-      "title": "S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
-      "snippet": "CNBC Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing Yahoo Finance Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates WSJ",
-      "published": "2026-12-17T15:38:42+00:00"
+      "title": "Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSDJpYnM0LS0td05xeEYyTnlZWUtISUV4SzhPNmI3ZUVaMnBER1VmOFhaOFA5R1hUV2U2czJHX1FHN3ZpUUxrbExxRmlhNEgyX3pRbGlRMHp3cVlSUWNXU3B1TENibEtpc2ZidHZOSGw2ZmgzT05zaGtJN3pOeXJ4bmdYNHFOdGNIMVMxNXExaHNPcndKOEFselEtakduM2lTQWNoQnpzejFFY1VEZno5LWZTbGxHSWRJLUJqTVhETFJtRl82YVdwMlluWmVENHJPZ2tkZTg5eF8tMmc?oc=5",
+      "snippet": "Yahoo Finance Stock Market Today: Dow rises 200 points, S&P 500 set to climb for 4th day and Nasdaq wavers; Anthropic slumps after joining key tech index: live updates MarketWatch Stocks rise to start holiday week as tech shares continue comeback: Live updates CNBC",
+      "published": "2026-12-21T17:44:28+00:00"
     },
     {
       "n": 2,
-      "title": "Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides",
-      "source": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
-      "snippet": "MarketWatch",
-      "published": "2026-12-18T15:56:00+00:00"
+      "title": "The S&P 500 fell nearly 12% from its October record, then rebounded",
+      "source": "qz.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOExpOHVwNVROeVl4V3ViZ09uRE04UnhybWNsNUMwWkxUMThEMTdPVkFQSVBVV2ZmQktQLXNYalYwVmlMLTBJbWo0V3BVSnJfQUNMUG5haXBURHhQX1J4MzFMbUhURERpLW9UTTdkNm1Td0l0R2Exb3l0S20yTEhWbVJKdjU3UQ?oc=5",
+      "snippet": "qz.com",
+      "published": "2026-12-21T19:23:47+00:00"
     },
     {
       "n": 3,
-      "title": "Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeFlhRmhnUlRZY2c3dmdqNlZ6YnRhRUM5R2VKdHBYcFZNWGhqRGpjb3RyS1VKZTR1ckNNTjZzck92Y3J6SDMtV3d2WXJ2WWRMeU1qN0xMZW4zUHdsaURoR21INEttb2JpT3EyYmNVMDk3bXVMenJVRFk3SVZXQ09sSldKbzhfbzBxUks3ekNFTl9zcmxzVXB5aUlZTGdqZkFNbE9xdDN5Um9ROUtvdEItVlEyQWlHRFFLUFdBNXBPcEwzdWgyanVDMkx4ZzM0TEN4aHBBVTFiU1hOQlk2alBhWVFhZU5rZw?oc=5",
-      "snippet": "Yahoo Finance Stock Market Today: Nasdaq, S&P 500 Soar as Nvidia Paces AI Rally; Dow Jumps More Than 700 Points Investopedia S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates CNBC S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus Reute",
-      "published": "2026-12-17T16:45:38+00:00"
+      "title": "Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXRXMU1vMFZCNDNFLUtURk03b2sxZmNNVjMyMnI5elYzVkphVXEydUdjRzEzZjRJbmpFbmtNZWs1OWhpcG1wZVIxalRtOFJmR1NSUGtMalFNbEFOZTIydm1FLS1QTHNoRDlveHZYN2xMaDZYemZtbF85cXhtdGlMeTdBcjNWdG1uaDF0UENNT1FvNU82YTRrYjR5VU9XWThRc2h4c2lVLTVFMzFwWnpnTmQ4Zy1sQQ?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-21T19:22:13+00:00"
     },
     {
       "n": 4,
-      "title": "Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
-      "snippet": "Yahoo Finance Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound CNBC Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide WSJ",
-      "published": "2026-12-18T16:10:10+00:00"
+      "title": "Stock Market Today: Dow Rises as Stocks Extend Winning Streak — Live Updates",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT0JpSlladzV4UGpzYnV1ZndPV1kzUHRYZEpJbGl1aEFCMk4wRlYzQ2Nlc1Z3ODZuSldxdF9iaHNnZUVTNTdkaWxHUVFkUy1FSWp5eW42WFBHSkVraW5iWG4zUmpkcnJBS1RBZVdKZ3JrZElaVVVPSFhnRDJKLXdBXzZfVExJRzg?oc=5",
+      "snippet": "WSJ",
+      "published": "2026-12-21T19:38:00+00:00"
     },
     {
       "n": 5,
-      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-18T11:11:53+00:00"
+      "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3YnF4aldFRUQ3RzB6V25WQllKckpLclc1RWpxaVFPVEZHVjhueWpWbE45YWpsVjMxTWNpUG5NQjNsZVJtOEV3VVRXVkxPUWxTQWhLWGhoLXAxaVVPaVM5dTBtVWZVb0tWVzVEQ29BYlZUNWF5c3Q00gF8QVVfeXFMT3I0X1dLcUNnN1pRWWkyc3dvakRmMmlCWUd2MjhBY3hyb1hqcVk1d2lveTc0RThybVFkZXFXc1N2US1xczFINWhhQWZZX2ZyazR5SUxlVVV0a1BybzRjVHZjX2p2Z29ialhRTXlPdUNUeXdfMk5JaHdpejVzRg?oc=5",
+      "snippet": "CNBC",
+      "published": "2026-12-21T19:33:00+00:00"
     },
     {
       "n": 6,
-      "title": "U.S. Stocks Moving Sharply Higher As Tech Sector Extends Recovery",
+      "title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
       "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU1Rpb2hEWl9ROXBKRlJUSEhmNDJ4LU5GMHBRNEIzMWJwN2hXRkc3Mmk0VmxUblY0QkNNYkxNTEJXay1GdXFic2VoZG1pRy1BRmh2OUUxOTBnNUY2TU1raVZIOXhTMEVhekI3WXZDMHQ5QmtLOENLNTdmS0JROGtZMXhLbF9LRFNSZmtvbU5reTN4NmJpXzRr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ?oc=5",
       "snippet": "Nasdaq",
-      "published": "2026-12-17T15:59:00+00:00"
+      "published": "2026-12-21T17:38:00+00:00"
     },
     {
       "n": 7,
-      "title": "Stocks Edge Higher on Tech Stock Strength",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlaFFoejluYWtyYi02djdDbTFqdlMzaHg1ZldJaTlNbEVQd3QyZFEycnB4U2RCUXF4OWpLeUJFQmc0MkkwUnNHWF9YeU16VzFXaS1aNC1jM3ZpNXVDeG9QdG5xMG5BckJOelZhWVdhRDBDaU5YMklpRXZ3?oc=5",
-      "snippet": "Nasdaq",
-      "published": "2026-12-16T18:08:00+00:00"
+      "title": "Stock Market Today: Major Indexes Rise as Market Extends Rally to Four Days; Anthropic Falls as Stock Is Added to Nasdaq 100",
+      "source": "Investopedia",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON1p3U0JTMDJVRktWUHdPNl9yejk3UnRmeFJmeG9zSnZqVFBWR29SUG9LUWdOYzBua05IOUt4Tk1nSURXNnpnUDdjdVhJdWloNldmbkY4NS1HT1ZxdnhPWVBZS0E2c25CVmRUMFFUQlluSUY4ZlpMeVR3SmNpMGFEcHVoRXVSR3lJc1NXd3FqcEtCRFBJOVcwdG5n?oc=5",
+      "snippet": "Investopedia",
+      "published": "2026-12-21T19:06:30+00:00"
     },
     {
       "n": 8,
-      "title": "U.S. Stocks Rise as Tech Bounces Back",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDJyU3dWTGtXUjNRYVhmSXdUMGotOE9sNTBUU0lvM2FoWUZjYk1KTjB0Q1NNdlBwdTNfVG9NcEtpSXpMOV80LTE1S2JZUzdGOUFCclFkRnFfNFF2UmV0MTZCTHlRRlVkSFRtOERmcTh1U0oxd2ZCYXVZU2tiYzlzVThhSkIzOEhBOWJaMWhiTUIwOUpxR0pMcldzcFpZMTh4R1V2M21FN2t2aEVNQnM0UXlR?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-16T19:19:00+00:00"
+      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
+      "snippet": "CNBC",
+      "published": "2026-12-21T07:40:59+00:00"
     },
     {
       "n": 9,
-      "title": "Treasury Yields Rose As Stocks Found Their Footing",
-      "source": "Finimize",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNlVVajhlWjFXN1lpb2pwSzRYeDJuaWExZ25kWGhhN0lNTFFDek9zLW9pcFFoRU1oQmgtaloyblB3V1djUl82WS1DR29BNmc0S0U2RS1EVnJsNXloT0tjLVlqM09BRm9Tb19nSnVxeHExajJYdk1FdUgzZFhPY3ZlUWcycE02Zw?oc=5",
-      "snippet": "Finimize",
-      "published": "2026-12-17T14:59:30+00:00"
+      "title": "Bond yields rise to start Christmas week",
+      "source": "The Hill",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fS2luZnpLekJlMXo3S1NsaUlid1N0RTJNcHcteWRrQ1NRYnFLR3E3UEtJOGVhUXd2UW1aMjh1ek0yWkxmNHpWSlIzUlh5N252ZFNxOXN6N3NhVm9FclRvT1pYdU9XVEwyMkptVGYtWkozTTRZYkFZM9IBfkFVX3lxTE5fRFJRemVsZmVhU05MdmV0SEw1MktzaklxN0N2R2VXeDBUcG41RENoYXVzc0VtQlZ1Q1F5QXVfeG1oMzFSZG04eHBhbVkwU2V5NzV5cnhkLU9hV1VVbEc0Nm9SLXZnUDZzYXpyTW9wTzRPYmptVVpDRzE4TlFFZw?oc=5",
+      "snippet": "The Hill",
+      "published": "2026-12-21T16:48:00+00:00"
     },
     {
       "n": 10,
-      "title": "Treasury Yields Rise, European Bond Yields Extend Gains After BOE, ECB Rate Decisions",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeE9mUlpUVENyU2szZnBza2w2Nk5NMEtsaWMzVzlYNWFjREVWQXhYYXBFTV8weHBuTVQ3ZnQ3MnU2OUtBQlhHWmxjeHJCWjhCZ0h6cWdCUEJpVFRUdFl2UjF1ZUNhTmt4Rm1CV1p5aUs5cE1YZjRFcE54QXRHNVA3c00tQnFhZWxhWFFBdkFhTFVIS3M0dUItbnFSRTk2empCaEJGbmhaNHpjYWF5S3owSUREOF9iTUpQZHZramlvXzBYYndoc0pmanEwcw?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-17T14:39:45+00:00"
+      "title": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data – Kitco AM Report",
+      "source": "Kitco",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3NJallGVFRBQUp4cmoxMGpHbE4yV3A2U0lMQ2V6WWIzVkJ0UEhRY0sxaXNSN1dvcWdCcGx2Mm9LMHM5UkZkZjkxVE5qd3A2RlNHX0RXTExUTVQ5RzZpTDRRR2pqQjBvQ2QxZFpvOTAzUlRlVHE0TGxBajRtWjZGVXlZbC1JOGN5Y2tDSWEteTlnRk9mdEIwcFdSbnM0dWtYX3B6cGpBX1BWMmY1d3ZpUEtVVEIzb3ctRlE?oc=5",
+      "snippet": "Kitco",
+      "published": "2026-12-21T13:49:27+00:00"
     },
     {
       "n": 11,
-      "title": "Morning briefing: The US treasury yields have risen further sharply",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOS05IQkRJRWZvdXRWMmlYZ0MtZDQ0UzVnY0xNN3RIZDRFSjFOLTFNZFZyeWV6YTB0OXA4dWNKdWdaSDZacFFQdE56VUdrT21LOEYtenpOeXBaSldkS1Z2eU1IaFNiaHZlTnJKal84NzNXZlNPWHNjV0syZFpWQ1J6WHhtVExxVkRUSnZLTVRkTFhRVV90d2JaVERfUFBuTEdMaGZkeDhNSTFmUThwS0NqbFN2RQ?oc=5",
-      "snippet": "FXStreet",
-      "published": "2026-12-18T04:57:40+00:00"
+      "title": "Dollar dips as improving risk appetite lifts stocks",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-21T15:02:45+00:00"
     },
     {
       "n": 12,
-      "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQkVVbVo3ODgzYjhOd2JwcGRjaVJqTzVhU3ZKZkJYY3NJYVFYTmptYjZTdks4UUI5TWVsN1VQbm1OSGFRRlViRzYyUEhXTUhMNzluNXpISE54bHMyWmg0eDJuLW94MktrVHR6TmF1QdIBdEFVX3lxTE1OZFlZMVpNYTFkeFBBZExhZVo4MTlaMFlVcWRMSEdlOVFJMGdDS0JqdVZGTzdVNWJrUHJadTdKRVpiQm5ycXYzSzlmUHZQUE5uWEFOOUt1OGxYSGdkc0VfWGR3Zmc5eVRNb0xiTXduWTIzNklo?oc=5",
-      "snippet": "CNBC",
-      "published": "2026-12-17T09:59:56+00:00"
+      "title": "Japanese Yen eyes multi-month low vs USD amid Fed-BoJ rate gap, looming intervention risk",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNXhaNkVhRGt0VkEyNlhEX1c2TEJvTHY5b05faHYwOXZWdTQ3YW1LRDNMQzB1d0x4RTFON0laTEFBVnB6NXJIMVZPb01maVoweDYwbWF3NXVvQ0R1QXZBdjFhQWxhYlNYSDBYMWxBVGlPSjlXbXM2eTFGXzAxajVpN0E3UGZ1dVEydlU3eEZVRkZmTXZrVThBMXJoMTM3ZHphWGJEbURpaHZHdVFGSG1mb01CTlZUNVN0M1NuU2lMbXhUNnVyZE9mTDZmQQ?oc=5",
+      "snippet": "FXStreet",
+      "published": "2026-12-21T07:00:15+00:00"
     },
     {
       "n": 13,
-      "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmJqNGtYcXBkMlBKakpnaFpMSTc3NVdFWGVzOGwwbGhxdzZUSDBGNmRqUC14TndXWGVxdFBJVy1pOXBwemcya2dLNG84cnhxV2hmcjc2RVhEQmR6TVVLcFhHdmVoT3pYZWVZVTdad0ZLcHFONTN3amJYbEpySi1iYmNpZm1DNWlm0gGOAUFVX3lxTE1QeXgzNXl3eHV3LUJOVzZCa0VFNlQ3a1pNeVJaWTJWZU8zOHRxTFMwdHpZc2R2RmlPTEs5dzRUWDFsV2JuOTk4NUNXakd3aENOMHA3SnpVaFVBN1o2a21QeFBNSFFlOUhmVW9Cakl4TGtmdGlYSFdLLWlGeDl0alFFQkN5dTduZ1ViV0JudkE?oc=5",
-      "snippet": "CNBC Yen Pares Gains After BOJ Raises Rates With Two Dissents Bloomberg.com Japan’s yen continues slide, nearing low that triggered intervention Al Jazeera Yen pares gains, dollar stable after fresh BOJ rate hike Investing.com The BOJ Hikes, but Traders Are Giving Up on the Yen www.stonex.com USD/JP",
-      "published": "2026-12-18T02:11:00+00:00"
+      "title": "Japanese Yen: Dollar vulnerable to intervention-driven reversal - MUFG",
+      "source": "FXStreet",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQal9DUzQ1TTdJZEJnaWx5VzB5VkczeVZtMHF6Wm5PcUtTd3U5RHRsR3VyT0diMlNZZnNlOXkwZXdVTUpXbUNoc25kWGtMSWV4UElmbjd2alk0LTEtLUpHVGhjdGYzbFJRdDZWejNVU3E0T0hseXFVOXNVRmxZaXAtN2lYS1VGblN2a0FHZDl6YU93U3diSEsxRDBnMDRnWllNRUx1MWlqRmRweFdiVGY0?oc=5",
+      "snippet": "FXStreet",
+      "published": "2026-12-21T11:53:31+00:00"
     },
     {
       "n": 14,
-      "title": "Japan’s yen continues slide, nearing low that triggered intervention",
-      "source": "Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUW4zZTRDNmF0UkpHSXFDSVVMU3YyU0hTRUw1NkN6N3lpN2ticllkZHdaWkVzaGU4a0t1eEVQUC0tNVc1S0tOOGlSWVhJUnpMSVJUckhJSy1sVTVwWEFoV0hHY1ljV1dCQTRHa3pseXhoQUl0UEl4Wkx6U3JKckpuSUZ5SGRDOWxrRjNkS0JHNkx1RzV1X3E3b3J2dG9lMDB3RU5NOG0tdjRqY3JqNGtsbdIBtgFBVV95cUxQbVA4U29wR3l2THlFcU9zY0RiLWRtdWpTVWZUMDk2NXZ6NDhtOFpkQUpqVW51dXdjQjFCbGY5MmJ5VjVWQUljTmtRRENzaFRWSDhqYVdUZnRWSXRieUtWNDg1NGl6bkRCOUlfZGhEcHV5R0RtMWk2M25CR2Q5bGJvejl1b21CUGNkRFJkNlo3enI4MWZzS2hiMlB5c1U2MjdtRXE4cUQyN2tHbE5NUWJNMlpZSkU0UQ?oc=5",
-      "snippet": "Al Jazeera",
-      "published": "2026-12-16T09:46:50+00:00"
+      "title": "USD/JPY Meets a Seasonal Headwind as the Dollar Softens Into Christmas",
+      "source": "www.stonex.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0RWZi1yU2p1SmpXbUw2S1FWcFJPZWh6RlNmLVZyN0c2U3Bldk1zVUhKYndlOURlU0hZSmNTdEFYUXA0U0lRSTF0THZQbGlpcnYyTDlmbng4b2pVeE1KTzNmY0ZQbmZGLXVyMXlyRF9KUmhmVk8tT2FPMDVSVUpncEphaVB2OTgwazhjR1NGem40dnhyWGFfNG1iOGlFZ3pzSjZMVXFJZ09NYXVuUWc?oc=5",
+      "snippet": "www.stonex.com",
+      "published": "2026-12-21T19:26:03+00:00"
     },
     {
       "n": 15,
-      "title": "Japanese Yen: Limited upside against US Dollar despite BoJ hike - ING",
-      "source": "FXStreet",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMWJkaTVoMVZaVk5aekNSR0hvd280VUF5SHhXLVVkdS1lZlYxa2VDWXN1MFA2VzJONUZGcF90NFFTcXlBQVA5N2EyZjBBelVfN0tmOFhVejFuV3RjUlp3X2J0N28wT1V0eHBhQ0NFOFdwTDQ3WXhSclNUVzJnbU1QQ0NibXIxTlUyQ21fTGR3NFFXM0VWUHNPRTlBYm5KaHAxa1lsZ0tWbWJHcFNnREE?oc=5",
-      "snippet": "FXStreet",
-      "published": "2026-12-18T13:31:22+00:00"
+      "title": "Oil prices choppy as market assesses Middle East attacks and supply expectations",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+      "snippet": "Reuters Oil prices choppy as market assesses Middle East attacks and supply expectations Yahoo Finance Oil prices rise on supply worries stoked by Middle East attacks CNBC",
+      "published": "2026-12-21T18:46:17+00:00"
     },
     {
       "n": 16,
-      "title": "Japan's Economy Defies the Bears, but the Yen Refuses to Rally: USD/JPY, EUR/JPY",
-      "source": "FOREX.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGItT1hkN0lzRm5fQzBDRmVFVTdRTlA5XzNFbTBQb3BmdHFRaW12MS1jWkRWWE5WUTNPaGhENGlrM1RleU9BNXp6MUVIUVFaTjNOOVhodlJQZnNJc2F0M05Mdk1oNG5XckdJVzJ3UC1welJndi1XTkwzNUtvNkVvT0ZucGFsNVk2TUlyQWtNNk5GYXQ5dTM0cTNHLXNaTnNyNk9GOWV6UGVETmxJVElpSGpEVG0zbklTQm1ta1lmeS1RQdIBzgFBVV95cUxNcTBZdG8yNE1xNTdkNGVkaWtrV1lTRUI1aHVXeW9jVTJMOEdGM3BCVk9zdHl2Vm9QRHJWWEl6OUxyUTZDN0RLaEpsb0xEYlNrVE9ySDlFd29oeWVjRmRyNTlPc2VfeTAwV2J4S2R0WF9SbEd5TU5XUVY4eV9MQ0FVQ0xBUUYtN2ZUVmhhdGU3M0F0VTAybmMxSjhqMG5NTmtGSWl3Z2VSd05NMkRROVllblFjdVVrNERNaGNCTlpHV2hVRC1yUVhVSDN1ZWFjQQ?oc=5",
-      "snippet": "FOREX.com",
-      "published": "2026-12-15T22:31:25+00:00"
+      "title": "Copper prices rise above USD 12,000 amid supply concerns in Chile",
+      "source": "Evertiq",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaVlFTUZVRzNmTFAyQno1WWdyTU9SRG9FWUN2Q2RvWFczNlVkbl8xblBoTGNub1ZKR0FnX0Q1em04RHI0S1dKZllUenZOemJRQ1RSMjFMYmszZ2hhZFZhRl9tMlppeEszNWtPRGk3MGhHYmFjMHNGMW1EaXB0Q3EwQm9GSlNBaUpCWEw2Qlp6U2xtYzY0bjd1aVNEYlNGN3lPcEpKUg?oc=5",
+      "snippet": "Evertiq",
+      "published": "2026-12-21T08:15:00+00:00"
     },
     {
       "n": 17,
-      "title": "Market Minute: Don’t bet on falling oil prices to bolster stocks",
-      "source": "The Real Economy Blog",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQl9CckY5QU1sYUx1Y3VDRjJXbXpERTVHY1FSWHhwNkNLUHpKUS1FZ0FWYU1LVkNyZDJiSGMwbFFMRlF6YmhHbFZZdVVpX3JudnAxT1FyaFM3amU2VWtNTS1RZTYwdVNLb2tBaVN5WU5tcUNwdGNwN3B4ZzB2Z05IVm9FYnhSYTJwOW5DZmUtZm1BS0l3MEo4WQ?oc=5",
-      "snippet": "The Real Economy Blog",
-      "published": "2026-12-17T11:00:42+00:00"
+      "title": "From $1 to $21 a barrel: India's oil cos may see a sharp profit revival in FY28",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOakhJaDlQMzMxVWdDd2pWZXN1SkZuRHREaXVWUWFLbzJ1U3Y3X2pGLUJNRGU3UGxRNmNncFRCcDVuWnZiczFTM0J1UEJoMkM3SWdzV1dFemRQYkZ3YU1YakR0T0lzdlI5TW9jWk9KTTJyRnJyQjBCX0d6ZlRrcHZfcWxGWnJNaElScV9RVkNjR25udFNZZGVEUTVqZnVNNXFjT0s0WHhkcFN2d3o4R1hPZHJkY3Z6Ymt6SEI5aHBFY09YM1BLRk53V25tZ2ttY0RXalZ3Y2pLZG1LSkFiVUVmajAwVEp3X0ZB0gHuAUFVX3lxTE5WbkZ0YXhha0lvcFpZZFlLX0NrdUk1NHdUY2taN1lXd25VTTRLV0hzcDlGNFBfb29VaUs0WlNsd0diZkQtWXAzLWs2d1lpN1NScDhES01HcVRYbEE4cjdjR0kzMVF4Ri12X3lXdU1VWjNkYVdFMzl3QktHWjJqOEhWSUZaYlY4cFV1VU5Lc3FqaEc1dVVjVWphVmRwSzVURllwWU9OeDcxbXJYYmRwM1RDWW9TMWc2dTR6MzRaWTBfblh2Q05JVlAzRGRTMm13U0VDQU1PMjEwTncyV0R6aVlsUnhDeFJXajFyNGYwVUE?oc=5",
+      "snippet": "The Economic Times",
+      "published": "2026-12-21T11:36:15+00:00"
     },
     {
       "n": 18,
-      "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNODNPbTlrTDk3MmROaUdxTnNzSjZXNjFaR3VDMWZwMjlWMDh4NksyUUZBYVBfUWp0R0Z0WnZtcGVzVDQySW0xa1R6QTNVbzZWNmphU19sTE9PaV9vaXVVMlBCcW05RlVrNzRtTGI3NGVKTi05cWRETE1pSTFvZFBja2FHVEJyenhkR3N3SXFWbVBPdVZiUWZfVThnZEN0NTQ3WWtxVk05aWF3WlJm?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-15T20:57:00+00:00"
+      "title": "Canada’s TSX Futures Rose As Copper Prices Hit $12,000",
+      "source": "Finimize",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMVdlc1JhY0pqS082NkRhU3Ixb0tseVBhY1BoZmhiTXZEVEJwMmFnN0NsMkhQT3lCcDRzaGd2NGVoazRKV2VaXzM5SEc1dnAxUjJqQWV6M0M2bDdqc3ZuMml4cVo2N1NZNGQ2bmdEcGEybFJYdnlzRU5lNFBLeHRfVDd5WmgwbjQ?oc=5",
+      "snippet": "Finimize",
+      "published": "2026-12-21T11:34:26+00:00"
     },
     {
       "n": 19,
-      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
-      "snippet": "CNBC Oil prices up more than 3% as Middle East tanker attacks fan supply concerns Reuters Oil prices surge 3% as Iran escalates attacks on Middle East tankers CNBC Oil Prices to Trend Lower as Supplies Grow WSJ Oil prices will peak in 2027 – and then crash | Reuters Breakingviews Oil Prices Recover ",
-      "published": "2026-12-17T02:37:00+00:00"
+      "title": "Will lenders auction your gold jewellery as gold prices have fallen? Know why FM urged lenders to give bor",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOWElkbXVneF9yZTc5dVZ0SFJpXzloQ0ZQb3U3X0lvSW5GS3h1d3ZFd1lEYW5tMGNTd1R5SjQ4S1E0RTAtMHp6cno2SEd5MTk3dktLRVdfY0x5X3J4SEJ0VENNZEVXWlFVU0hzWlVTTm9PVEZkVm5NbDYwek9YMkIxZjQ1Mk93Q3ZqV1VGc09uVHZtbGc1aDlRbXBnSmNGVzd3YjBkeEdiYkxOMXdESDJOMlVVQ2Y1b0QxZFFQUGdPTTNPaWVJOW1WU0NiR1JYRWprZkROeVBydlV2dVNBQ0VxcWtaUmxRZE5jOUk1bkppb1NyS2NhTWFJQkFPZ0xGUmRpUEhJTzZlNm9GNlBIczRnREpMNVdoZ1Bq0gGeAkFVX3lxTFBUM2NMM1cxUTJSWWhFLWxaUUxoRUs5Q1QtTUl5QVRlM0JRSENyNUs1dGd1LTRQdnJDZHIzd0lOUTdLcTVNalU0TmtZck9hMmdfcjkzTlRCdEtBaXlfa2FLLWxBbDN5VEIwT0Z5RVh6ZDZlNGZUcnRsbUY5QmdOZUgyWi1leUN0ZHZsUF9qV1pYWldUTFVkdkFiVHZOUHhsRlFmQ1NOWDN6a29yQ0dsblc1SXhJakhVUzdSUGh0M294OGowd051Mm90ZTBGLWVQM3Z2YkVoWFc4NzJoU2MzangyVFNqbnlXYnF6M2ZtcG5kNmtjVkNNU0Rsc19uSEVHaUNkSFhQRWxXaDFNalJsdmJPY2s5SVllbmxkVmt5UFE?oc=5",
+      "snippet": "The Economic Times",
+      "published": "2026-12-21T12:14:20+00:00"
     },
     {
       "n": 20,
-      "title": "Oil prices rise more than 2% as U.S. crude inventories decline and Middle East tanker attacks renew supply concerns",
-      "source": "Oil & Gas 360",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQOXR4S2FhVnBkVVZocE1HTERYVExWN2s1QXZHV3ZaT0xQaTNBX01pajlaQ3FtTzNDaGtxLTlXMVhTSFE2VTFucmNGaUwzajdXX0hvNlEyVTBkM2h2OW9LQXFPVThBNld3S3hHenQ4UmxFRzNSbGloODlvRjJJeHRYUjFaYUJxamJ0UktHbmJrUnlkOUt2ZXVyNEM2UmQ4dWotZjRvSmtJeU4zMG9aZ0ZVLVExUU0tNk1ONC1iTVlIeXhKSzY3a2x5b3ZGSk5Eb1ZWTl9fOWRYc3JfNDQ?oc=5",
-      "snippet": "Oil & Gas 360",
-      "published": "2026-12-16T18:25:47+00:00"
+      "title": "Current price of gold as of December 21, 2026",
+      "source": "Fortune",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMEJoTm5Oa3cwLXNCWFRacTcyTkx4dTJWcEw2TGx0MmtjTHRuMUthaEZ4dkxJWVJKdEVFQnh2Q3NCb3JReDIzSEFpOThIR2RtbDk1UmJ3SWVqaFo1U1BZUnE2eWFrb0k4OUl0TEJR?oc=5",
+      "snippet": "Fortune",
+      "published": "2026-12-21T16:53:00+00:00"
     },
     {
       "n": 21,
-      "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
-      "source": "Kitco",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVzdKWHhYMVhLbEl2UWtjSWdMZVpCdHZJOExTdEJxZVo5RXFYWjdVaU1zZFlFYlZoUk43Yk1hUEJFVGVPaG5QTGJqMDhWaUpRWXJtSlUwTE42aGE3N0g0NUNqbGY2M1ZVbVpVcG0zZUc3UmhnejVoTnVibjRMdUVnYU9LanhwS3BWOWtSZEtydVY3a2tKVFVUT3dFWjlQeGd4TmdIOFpYU1dkZm9KMFp2SG54emVyTC1D?oc=5",
-      "snippet": "Kitco",
-      "published": "2026-12-16T22:14:12+00:00"
+      "title": "Silver Price Today: Silver Falls 1.92% on December 21, 2026",
+      "source": "USA Today",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlVxd0xPT2I4RXh1QVVJSGVDLUJGUV9EdkdzQmRnVlNjclJLeVhHeDRZS0E4amVvQXFCbV90X2tOTUt0cHpzLVRLUkNlSzlEQ1Qyd1hCTEFVem5aS1l3TFFmaEw2bG5nbTQtODlKS3JYWTBLWVd5dk1YRk4weWYwenRsVkRhUXpVOUpYX0toNGR5Nk1MaVBob0RyZ29GckVYNmNiZ2xB?oc=5",
+      "snippet": "USA Today",
+      "published": "2026-12-21T14:14:00+00:00"
     },
     {
       "n": 22,
-      "title": "Gold, Silver Rate Today Live Updates: Gold prices decline Rs 1,273 in futures trade; global rates also slip",
-      "source": "The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQU0NtODlUYnloQ0VqSGRXWE9JWXdKQ1RWM3VNekZ5b05VaUZGSTdfd3ZudDZfalYzR0VtZ0lSTVR0cTFrelZmVnUwN3dhN0ZpbkVmdDdkdzhSalNEQWxBVlVWMnBfTU5MdTd3eW5sUFdLRDZhR0JJSVBsc1ZWMFJyRFBGY2N1aVJVdkRBZ09JNzlIZEVWS1g5aWVHdVNnQ29kVE0xUzF2Q20ydWo0bFE3bEUwZDVyTFZ1MS1sRUNNa05tcTNZMFBPLTlEVktFT0c5eUJDV2hrZ3dvTzNyMGpPOU9Tbk9OMGN6V3ZEa2JRTEVaNFBqRmZXYlFxV1BWVnR2M2d6VlNFZExQWG1KcUVScW1mTXMyVlBZSHNERk5BRWhPRVYyTk84VGdSRDRSQkh6N3BLWFpGMW1YU1NnNFhkVlVQM2R6TEVWeFFDRnpVc0t3aHJHWGRuYnpIZjNJbFJDWXdjaS1FRVotbG4t0gHyAkFVX3lxTFA1ZXR0WWNjUDlwVHN1aGRKMVpLVHZSdm9RY0hSZHE5VnhSNngycWRsaENVM2xhRlIxWHRFNFZoUjhQNG9jQnI4QnhzUWdIZ3FPc1Nob1ZjalZ5Y29jbUxuVWloVi1aRFVxM0d3a01od2djX20zTm5FNDdRMDZJWng5SEh6a20zYlQzV3MzZTMteWhRNEFWU2dOck9EY0lDMzdseXBUd1N1V2NrbnZtRTByOC1pNHRFWDd0YnYtMW9qZU9oaUxzcXlucFptR2RyTGM0S0pkTTd0YW5GUHl4UkM0ZGIwbERIajJ4SU1aS2ZNTUxvUEJzV0FuNlpRcjAwRTE5RFBfeHVvbXRWVXN5UG9GU051cG5TQ3JqNkVWOEc1UjBNY21IeGpfdC12ZGtkMkxLcEEzcTJiSUxOR3V0MEtWRjVZUHA2TkRmSUhoNEMtX0ZfMnRzN2JsOFdnSWJnaWduRlV2MGJqZS1uaF9XQXJzbnc?oc=5",
-      "snippet": "The Times of India",
-      "published": "2026-12-18T15:00:00+00:00"
+      "title": "Corn Prices Rally on Brazilian Weather Concerns: Is This a Breakout or a Year-End Trap?",
+      "source": "Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNTMweDNaMlNQdXR2Z1E4ckx3OTZzb2cyem4wczZYYkNlcm5IVU1XYzhPa1B4dXpvRllaWmhXX2VPUVl2aURxamNtbTA0TElmbUhOLU5TM09KcHRuemdDNGl3clh4a0ctTkNRd3NjM25ERUtkRTZYcXUxSElWNmRjWklVcjVHNnJDRS1Db2Q1NFFYeGE0N2ZDQXRnOUhxa3laUXFxdmJoNTdVelpwbzN5UGxYLXVYRFdZcWpnT1NaZmhsNGxZRk1FTQ?oc=5",
+      "snippet": "Barchart.com",
+      "published": "2026-12-21T19:01:47+00:00"
     },
     {
       "n": 23,
-      "title": "Why Gold Miners Don’t Stop When the Price Falls",
-      "source": "FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB4bXdUOXNSb2hiVHpVY21ULS1iWUFhSGtHcEFaMG9QWkQ4RWhBSmEwcExPd3A0SzB4WFN4aFZ4bE1sbmpNVUEtX3dlbGNoMmJnajJEZjdYQXRueGVNVXFMZzlXRjA4dm1yN0RuSnliQWNEUkZiVXlvc0RneVZzUQ?oc=5",
-      "snippet": "FinanceFeeds",
-      "published": "2026-12-17T14:25:16+00:00"
+      "title": "Soybeans Approach $13 as Brazil's Dry Weather Lifts Chicago Corn and Wheat Futures",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd19LZ083VlZOU3dtdzBzZk05YWNER2JqUmZUbWdNU3NyQkd5YkxyZ1c2Z3NGV1VDNmZfc2QwaldjQmFsYWRLTmgxSlU1YldJV21yME5RM0duYldqUlhoUUEzQ0FnYURpSV9xcGhIbzdoM3MtZ25POUZPUk53aF9kSjItRXdSeUI3cDJ5QWFkTGlsZzFHUHZ4cHFJSGNhdjZPanlDcjR5ZmRab0Q5azdMalVDNndUMHM?oc=5",
+      "snippet": "AgroLatam",
+      "published": "2026-12-21T14:57:06+00:00"
     },
     {
       "n": 24,
-      "title": "Gold heads for second weekly decline on hawkish Fed signals, dollar strength",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmQ4TndaVWd1YWVmdDR4M0RpNWhuUmlxQ2ZlZG1iNGc0YkgySmViWXNGbVdxT0hHRmhkWGZNaFVLMnZvd3JaU3dKT1ZFWGdxS2tEakd2Nm9kX2VrUzBlbFRBelBTdlUtdlRibF8xaURNeDFOa04xcEtiUE5tTnpVUE5R0gGHAUFVX3lxTFBzWHR0X3lJcHFQTmI5MUZrRFJHQm51MVJKcF9kN3hvbWJSSjBXNHJkYVl5U3I1aEJ0Rno3a2IxSmFoQ2xieU8zOTBKcTZENUE2RWhRLXZQSjNHUjNHMk1oMzcyVEc2eUhndkV0TllrX1hsaGQxSU53NU10Nl9KcDdxVWM0aHFiSQ?oc=5",
-      "snippet": "CNBC Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report Kitco Gold Prices Today: What Investors Need to Know About Gold’s Latest Move Yahoo Finance",
-      "published": "2026-12-18T03:26:00+00:00"
+      "title": "Wheat Pushing Higher on Monday",
+      "source": "Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HckF3a0tDanV0bnBVcGpJMUVNRzJPU1NibDlXbEVmOHFQck1EMEQ1NF81YkhIci1PY0E5WVBtWnI1X3ZjbmE4NGQ4b0pFbFJZUW5oamdUVTN4NmhzaWx2NjV4bzNkMUtXSXMtaW8td20wZkNNTFBLUmdyWW1xZFU?oc=5",
+      "snippet": "Barchart.com",
+      "published": "2026-12-21T18:20:19+00:00"
     },
     {
       "n": 25,
-      "title": "Corn Prices Fall in Europe and Black Sea, 17 Dec 2026: EUR 0.16/kg FCA",
-      "source": "CMB News",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN0dWZXB1TUJyOUZ6UUYxY3JUazZGZl9SdTRsQzNLakFpT0xmNS1TNW1SZU1lQVRLWUY1SmhfelNvUkdwVnFCUUVYMm9QYUVOREVoSkN1UFF6ZjJNSk54V2NJOFQzbC15Nk90ZHU4RnZITUM1eDZTRnFIaDJ3WC0yY3lEZFdvMHRfQUJJWExCTVNlWVpGOGhZampOZHZwTWkxUF9YRFk5M2x5emU1eUpVdTZQLUFjOGRQdGliUQ?oc=5",
-      "snippet": "CMB News",
-      "published": "2026-12-17T07:49:47+00:00"
+      "title": "After the Bell | Soybean futures lifted by South American weather concerns",
+      "source": "Pro Farmer",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNVU2T0hyM01SWEhkdzBJSzRvdHBiM3VrOFFlUGFiTFNRRnZqcXNSRnZKcDhkbTVTa25LNUxuTGJzOVVWaDd0VFhqMHcybVpoS1FRZHhOenhwajI5YWo4U0ZSUHl1Y0xkWXhXcHdydkZKSDJnUnZBem1xbUFzNUVLS1huVVdJY0lid21FUUZ2emN6eXdUUkxnLUlOZVBWYWw5VFBuQnN2cDFNWmc?oc=5",
+      "snippet": "Pro Farmer",
+      "published": "2026-12-21T19:44:58+00:00"
     },
     {
       "n": 26,
-      "title": "Wheat futures rose on softer dollar as corn hit June lows.",
-      "source": "CME Group",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVXdaMXdiRDlfblU1WVFvYks0ZFU5QzhHOTRKQVVHSWZwdHZGcGRWRmRDRUxqam1yR2x6MzZUc3JuQ1RVM04zTjNoTFYyVm9JOEtYQU1UanhXc0dkSmp5NzB3OXpOeGpDMzdadXNHcHBTclFjdV9YanRxNUQ3bnZ2MTR2X1phdU5yZUxWaVF5S1k4Ry1vLXliRUV4RzZjWElzN3FZWlNTNWk3X1RhcUJnNjhfdGo2SDUyRjljXzBLRFBUWjlVYWdEd19mQjFja2RIazZOLUpUNlpELU8yYUJvUXdQYnl4di0xcHFIOXRfMUZQR2ZBSmNmVlJiTlduVTBPUFE?oc=5",
-      "snippet": "CME Group",
-      "published": "2026-12-15T23:43:42+00:00"
+      "title": "More than 30 gold miners killed by collapse in eastern Sudan",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-21T15:00:56+00:00"
     },
     {
       "n": 27,
-      "title": "Dr. Todd Hubbs: Wheat Markets Surge Amid Lower Production and Geopolitical Tensions",
-      "source": "Oklahoma Farm Report",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5fcFd2cW9KNWpSdm5mOHExb1ljQUlTV0Z5b0t6Ylc2eFA0YkVMQjIxNHR2SDRyNE9HS2lHc3RhU2xFQ2lKS0NwQ2lHTWIwSUdwb0tlTFpJZU5XWWJLaVJZ?oc=5",
-      "snippet": "Oklahoma Farm Report",
-      "published": "2026-12-18T08:28:17+00:00"
+      "title": "Sudan gold mine collapse kills at least 30 people",
+      "source": "Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOazloQWd6cHcyQ3k2MkRONEdueHE2OHl2R2hBU3NvNUVzZlRkVVJnNExUU2tEeDQ5TDJEMkVtRlJtNDU0eEcyZ1U4cjRjV19mZnZEYXBJNFJpT3dHWkhTdEhDd1NVcWRfQk9Fc3RIOUNxZVhqSHhaRzcxelVMc2pzQzhkWkVodk5jTk9ZWDZQLUFLczUxOUHSAZsBQVVfeXFMUElpX2pjWXcwNUduNnRtZWZYa1VTT2JhWEUyS1RkYUdEZXE4bGd0YXBvVkk4eThhbnY3WnRrTFRxWE94SExoTm5uY1VFX21tbDhUWEtETnlXTWNtQVlXTF9yMXNYZ1VLVW9VZUNiM3RtUHhNaG9kbEVXSEFXTHl1WnZCcnpmRndJM1I1YXdsQzlZMzhyZGdMOXd4SlU?oc=5",
+      "snippet": "Al Jazeera",
+      "published": "2026-12-21T17:43:42+00:00"
     },
     {
       "n": 28,
-      "title": "Wheat futures fall on dollar strength; U.S. ethanol production hits record high (WEAT:NYSEARCA)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUmtmYS0zdzlTeUtuOXZFdkVULVE4Y0l4QlUzOXM4c2NlOW1FNFFuMGlGcDZhS2E3Q0xmamwyWUc5WWYzanB0S0l3Wk1mU1hpd3BJdUwxV2xPR3A4ZmVpc0IwbnVZRnlZenQwVk5OaFYzMW93UHZQV0hZNVZSeWVKWlAwWnpPbVhQc2Zjb3lFR1RpM19kOVF1YzRRay1JRkt4RUVGdE9WSHFmdVRUdHM3UHlBSW4?oc=5",
-      "snippet": "Seeking Alpha",
-      "published": "2026-12-16T23:50:25+00:00"
+      "title": "Lumber Tariff Hangs Over Carney’s ‘Almost There’ Deal With Trump",
+      "source": "Wood Central",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NGtNWDkyQ25HVDQ2VEM3Qm5NNGN3Y2o4X1dJdnV4eVExYVFHWXlnWnRYb290VnV4YzhpSzJ3bTM4c0pNTUFzWEloY3RkbEdCVTRta2hPZ0RuTzFlejFmcnlpVnlUaWZuN1VF?oc=5",
+      "snippet": "Wood Central",
+      "published": "2026-12-20T17:18:31+00:00"
     },
     {
       "n": 29,
-      "title": "Soybean Prices Rise in China FOB, 17 Dec 2026: EUR 0.85/kg FOB",
-      "source": "CMB News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0ZIMWJaMDVXcVQ2emM1OEp4eHJNdmE5UE9JSENSRC1RdDFuNTFxeExsc25YWXFsNXV5WVVKVHBuaUdxNURfNWFnT3VhRVlCb2kxVlZYYm1YdkVZZ2I3QUk0UmU3ZDRyel9HRGNnRWxPc3pqUkFyQTJuLVQtLVhxdVJLNEliT1luWmlVdEs0dXBSb0xr?oc=5",
-      "snippet": "CMB News",
-      "published": "2026-12-17T07:48:24+00:00"
+      "title": "US Congress passes farm bill with up to US$220 million in sawmill loan guarantees",
+      "source": "Fordaq",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBhMEdDb3l0Vm1KbWktQnJRd3I1RDVNa3MxVFhUbXo4MF9zQXJlNWhzVWV5LV92R3R2d0ppMFpUbFVZY2NKVE84SjhKay1SVTFzc3ZUOE9HblR0eC1jRE5yam9LZlpxay01MDlrTTV5TzVOM2tvRXc4?oc=5",
+      "snippet": "Fordaq",
+      "published": "2026-12-21T11:07:53+00:00"
     },
     {
       "n": 30,
-      "title": "Soybean Futures Rise to About $12.70 per Bushel - News and Statistics",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY2kwM0Z1TXlRRUc5NTJpUTUybzZxR05IOWR1SUhEdXR5SmV4c1lTQ0lGQWpaVlE4RWpXTkJ4eG1hM2hNSk9yMG5CZXJTdDRtcVY3VVRZRERLWGJvMy1Zc09zLV9QUmdDRnc1clB4VnZNU3NFLVViYmdfRUlxX2llcVY1V1pmSENfSFQ3aU9R?oc=5",
-      "snippet": "IndexBox",
-      "published": "2026-12-18T13:11:53+00:00"
+      "title": "FSC Canada: What Would Success Look Like For Canada's New Forest Strategy?",
+      "source": "Wood Business",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlNSWVFYOU1mdDBTaG11d2lNcWFDRFROT3VUUTZ6SWZNMmtWQ2hnTk5sUW5GZFF2YVFkd2huM1hTMmUxcnNsSFlaRlhxQ3VDQ3l4QllHVXVZd1IxdEpzdHlFWnlPTmpJSzJDOFNOSHlxRmhILTVCUllYVEQ4RXBWaXlTRmRCSHBEZjIxNUtkbHI2VGdUSzRaNnZmSHoxUTN4ZEE?oc=5",
+      "snippet": "Wood Business",
+      "published": "2026-12-21T15:36:42+00:00"
     },
     {
       "n": 31,
-      "title": "Copper price rises from one-year low as supply worries offset demand concerns",
-      "source": "Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTc4ZzZoM04yU2wzSEdhTUNaSXg5azNJX2FOMlJyc0dxWng0VzY0TWJEMVF5ZWlBdm45bXRQVzMyRmJweVR3VVVMQm11bzhFT2E2VFFsVHlWalNTMVR3aFc3N3pKaGFnSnFweUU3MWJpT2dFUXY0aDVOd01Kb0FZYVJoR0NyZHo0MjFKVHAzNXdDQnZlcVk2S0NsbC0yLV8wN3RIT0g5X0Y?oc=5",
-      "snippet": "Mining.com",
-      "published": "2026-12-16T16:39:32+00:00"
+      "title": "Canfor Corporation (TSX:CFP) Agrees to Divest Two Georgia Sawmills to Langdale and Transfer Part of Prince George Forest Tenure to Lheidli T'enneh Partnership",
+      "source": "kalkine.ca",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQR1RzQkNnYm51ck5JQml5dTZLQXJmMEptM0pYNEpBcTdjTG9MSmhxbUFzYTl4QUEzVDhLcmp4ZExvc2ctaHFnU3Rid2pBSXNzcWEta3pCVWRiYjlndlJvLVFpY3Uxd0lCbW5KUU5Ndl9iVnpMbUlBM0xNMFRYS2hOd19NVE4yX2laTkZBN25udXQzZkl4bl84eVEzalFjRDg0QTNVajBhNGR0clBrQVBienVNN2dLNzB3Vzdpb3N3aUhiUlp4WmdCMVNkVFlWM1QwSkNtV3Jzd01uNk14MHF2bEpyLWVaemZOSjJucHJSc2YzRnk2aGNMUFJxNnFPekhiYlNLUTJMTktEbHZDWWZWQ3R6UVB2a0FidEE?oc=5",
+      "snippet": "kalkine.ca",
+      "published": "2026-12-21T10:33:00+00:00"
     },
     {
       "n": 32,
-      "title": "Copper Prices Jumped As Bears Rushed For The Exit",
-      "source": "Finimize",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM0poVGg2S1VCOGJrVXQzMlZOYzdiLWd6Q0ZrQ3FPR0VGdTZNSjFlSm53Y01oejNlclFNWmNTS3ltZjFYMmFuQ19wRE1ybFprZUNld3BjTElZV3VXTzBHSV9DS1g4WVkxSGdwRUl6RUsxTm80OGFoelNLRE9Uekgwc2xjZjM?oc=5",
-      "snippet": "Finimize",
-      "published": "2026-12-17T13:51:39+00:00"
+      "title": "Timberland’s Latest Premium 6-Inch Waterproof Boot Collaboration Features Some Major Upgrades",
+      "source": "WWD",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0U1QVRGdUFSd3kyYVZTbEd1SW15YktlUUlYVERXOW1VaW5SeThqbW1jX1AxOTVCV29SdERUODJtNl9HVDhkMGdGSHhtRUZidVVReHhJMVBuVU10Tll5RmpyUDFqdDBVY1ZjWTNOc1FmQkZLSkV6Znh4d2Y3UFo5dzNLakRLWk5iTUU0dUJXSHlTX09iaXZyZG92YzFteUlvOVlVb0NPRmRMVTJJOVFpTnVn?oc=5",
+      "snippet": "WWD",
+      "published": "2026-12-20T18:37:56+00:00"
     },
     {
       "n": 33,
-      "title": "Silver Price Today: Silver Falls 2.12% on December 18, 2026",
-      "source": "USA Today",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV29GaHpVSHV0Z0JvMkVad1VoMy1PSGVlcjNVU29NTTREOWVXZ1dER3BKMDlsZjhTUUY1M3hfaUlUd1M5RXZfYkZ2eVMtRnpXSElMMENLcUliSmZEVVh1WjVtajQ0RVF0V0N1dDFDNDNPVnA0eXQ5cmpqRnpGalAyV3RzS0pKZFhsMzJIaXE4U0laRU95REZQWFdEZWRMa2EwRnJmZV9B?oc=5",
-      "snippet": "USA Today",
-      "published": "2026-12-18T14:14:00+00:00"
+      "title": "Timberland’s $140 Leather Hiking Sneakers Are 64% Off",
+      "source": "Men's Journal",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTUzUEgtNDBVSlozd3lNQnRoVXFnNFp5b1JXUWJQUTNsOFFQSUpiYVJqT1hkUGlNay1rbWFpUUwxck5NMy1xZ2s0eGdYZVNrdm13V3gtdnZyWDRoc0RodjNiLXhkNWY2blpsUTg1dHYtSmZ3cjlST2Q2d29FS29PUUc3NHB0VWIya1BLalY0ZDI?oc=5",
+      "snippet": "Men's Journal",
+      "published": "2026-12-21T18:00:00+00:00"
     },
     {
       "n": 34,
-      "title": "Three mining stocks that could be strong buys during this tax-loss selling season",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNnN6cHlzc0ltc0R3X2hLRTNRZU02XzdNNlljS0RQN2d2dDZkUVc5ejJzZG45UDd5NUJOS180anZDX0NTMlEycTlYMVdwSjBiUk9iVlJoUmgwYkJzYjdMR0VsS1ZLT1BkdDdRTmZuMll1SmJJc3RQU1VTMUN4alY0OU9TdWhNZnZpdlktODlRTTMtU0FGbzZHZ0c4VDJwelZCS1I2TGxKNFN2TGpPMEdzWS03UHFkdmp5MEZtMjZpdDh2eWZyZUxzcElpSnE3djk5UllIMWhGVkNWUUk?oc=5",
-      "snippet": "The Globe and Mail",
-      "published": "2026-12-17T22:15:25+00:00"
+      "title": "As AI creates a cybersecurity nightmare for companies, these stocks could make a fortune: BofA",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQTlJQYWZIWHRfNDJEY3JYZlV3VXNRM3V4RGNlUl9mcHRVT0ZPZkY2T3dOUFZNM3VUVnBkSjVZelVkZVJvTWNkVjc2TU50NDQ5WnlNVS1oRFhBeHowU2Rwc0Z2NlpJbFR0ckxBc1BPNlRzVFVmNHNZTFF6dmtTdnllSVdCTVBrTkMwUkdYMXR2R0NaY21WSEctUW1ZeDVDMjdLMkQtVVdhbU01ODdwak5QOU9ROEJ0RWMwT1BvQ3FHdXNPVnMycjc0TkJjTFpKWDNEOEtwMmtaa29CMkhSMmJBWlpWZk43Y0FRcC1Jcw?oc=5",
+      "snippet": "Yahoo Finance",
+      "published": "2026-12-21T19:20:03+00:00"
     },
     {
       "n": 35,
-      "title": "Canadian softwood lumber producer prices fall 4.8% in November",
-      "source": "Lesprom Network",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVko5eWtzOEV1RHB0QzUyMG93TUU3Ul9aRG1TSkJsVnotdDVkX0U5MUJVUmpWOWFZMHFmNmdrZEgyLVl3bHk5MXpjaWRSdnRTcmVvblNuVXo2blFfRG5LY2tJNkJGZW5VcENoSXpXNThiZjBZVnRjdVg1bUlkOFpXRkFXR1ZIWWRZR1h3ekVsY1lOamd4RVBocHljWV9VNXByVklR?oc=5",
-      "snippet": "Lesprom Network",
-      "published": "2026-12-17T16:51:08+00:00"
+      "title": "Stock Market Today: Dow Up But This Viking Sinks; Cyber, Construction Plays Offers Entries (Live Coverage)",
+      "source": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMExwRl9ZbE1XMXpXR3dIcG9ZQUdXS0FFXy1ZYlhkRVNCVk14U0VMZi1uLWxTRWdzS2tRRHgtUXlTMEhJaXNTejBUbDl4RjVuNFE1QzNzUWpKaHJMYUdzeVRycENkc1JTeG5NVi1FUFZVNDFWQlp6dTJRbnNjRzlwNFpkZjZaelF3OGE5cEdvTXY3VGZOaGhWRU52TWo1aEszbVZ0bmplbHBwSTVvYzZwUTZnOHJkaHN3c1g0?oc=5",
+      "snippet": "Investor's Business Daily",
+      "published": "2026-12-21T19:20:00+00:00"
     },
     {
       "n": 36,
-      "title": "German pallet lumber prices edge down 0.3% in December",
-      "source": "Lesprom Network",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzlTR1BmY2M5RlZqRklfLVo3eExuMHdmQ0pRTm1mTUVKVUZJeEFTM0xJaGFDcnN4dGtHUVltcmxNVmlUaGFsMnc4cHdNeDFZYlo5UENZNUtIeVhVTnE5OEllZXg0UmRpWGlwUlZ4VnpQdjJNVlRzTFlpMWdMbDc3REJBdHB2RTdZdmNma3plWVJwZjBTUE9TYw?oc=5",
-      "snippet": "Lesprom Network",
-      "published": "2026-12-18T13:24:52+00:00"
+      "title": "Exclusive / Federal Reserve completes review of bank exposure to private credit",
+      "source": "Semafor",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3htbEpidTJLUER0SGltNTRsck1XWXdTcGEwbzVqNU9fQndPSlVPWUVtZGhtclRGaXlGRnRCRTZJZWkxUTJJMl9tWlB4RHBmeWE1Tmw1WFd4UG12UlRJMnVRZ05tU242eWMxbzlxUUowa2xGRDFuaXU0dUI1LUIxWEJSQXFjaGZOV2ZyVlZvTmItSFo0aktFanYxUmpPanNmanVqQWdBU0NtcmpPTmZr?oc=5",
+      "snippet": "Semafor",
+      "published": "2026-12-21T12:55:00+00:00"
     },
     {
       "n": 37,
-      "title": "UPM to sell Finnish sawmill and 34,000 hectares of forest",
-      "source": "PULPAPERnews.com",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc1dQcW1HLTNoWFI4WHBvc0tGdi1CVlpBa0ZWWmhWdFdyTXNJOVA4MWxJTjFmcTZqU1dQVGV1djFValVCaVRwd3pIQXY2cGZhZEd6NmtaR25uclVQUU0xRE1nUzRkdFB3YkRoZUZESUd4N2JoNHhsakJjTEhuRFpnQzB6UTlBM1c2WWN0NWlVUHh1ZE50Tl9qZk9n?oc=5",
-      "snippet": "PULPAPERnews.com",
-      "published": "2026-12-17T09:09:44+00:00"
+      "title": "Federal Reserve wants to wait, but markets and data could force January hike – Natixis’ Hodge",
+      "source": "Kitco",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXM5OEZpeElYUHpQdGo2VjNzcXNIUGNzMWxhN2M1TTI2U2lzeDAxTHdUcFN1bW1EcWJhUWZFeXJ3clNwZklic0tZSTJUdnVidktnZThYYm04MHVuNEdDQzdabWpzZWVNVXpnazRYbm5wWmtGUmlJd2VyTXNGWDE4RDIxV0ppM3VXVUpsZzlNcGoxY3ZURjFJdlZyb1dqVFNqdUp3M1gtZjFwMWNNaGU3MXh3MHg?oc=5",
+      "snippet": "Kitco",
+      "published": "2026-12-21T19:16:46+00:00"
     },
     {
       "n": 38,
-      "title": "NewForests acquires Oklahoma timberland for $104m from Weyerhaeuser",
-      "source": "IPE Real Assets",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSTFpYTNQZ2RwdDVhY2gwU1dKRS1qRTVjR1lSNWo4RUZjeG9oVUE0LUdSRlFCQzUweHZBSDQyTl9VN3Z3dlZoeFVEVnhlWnFLQUhMM3VPTDd3SHNteGx5c1lyMlhVLUtUZ3YxeHJyQzRZZkFQdFVpUW1RaW9pR01UdDJfdDVIVU00ZnVmODk2R2xCUG4tMUg0TVl1eHRtWnVEUE9vMlo0U2NZOVVzSFlib0pGTXB0Zw?oc=5",
-      "snippet": "IPE Real Assets",
-      "published": "2026-12-17T11:31:28+00:00"
-    },
-    {
-      "n": 39,
-      "title": "Timberland Is Selling Its $150 Chillberg Waterproof Snow Boots for $80 Ahead of Winter",
-      "source": "Men's Journal",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMXFlN0dmSXdyc0xtUDAyZVlycTVRME9OYnZXTFZyRWNUb0dhdVo5cTc2UDRUazNpVi0wM2xwZkxrUjIwWUhCbVZzTUotdHJDU0ZacW9zd095ZlQzbG0yMFE0ZmtMZ0dqb09xSnlSbEZSRGFFaXJwZnBHTWI2cEZWY0xTUFZXajgzbUZWQlVn?oc=5",
-      "snippet": "Men's Journal",
-      "published": "2026-12-17T01:15:00+00:00"
-    },
-    {
-      "n": 40,
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-12-18T14:59:00+00:00"
-    },
-    {
-      "n": 41,
-      "title": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
-      "source": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdURuRVp1Q0pNaXZKaDdLTjRpUk5IZFhwTTFuYlZRREEtWWcwVHh6TzI4SVY2STQ0eE56MG5iQkROT0FSRmVfTmJWVFgwYS1uTDlwVVRMRy12MTdxSTh5bmdUZ1lTS1U4Ync2VTVKTEtNNTh3T2xVTlJ0Ml85aHRnNkdXcWh4Nm5LWmZ4RmVBYk80SEdXRHAtWmVTX2xXZ2ptQ242NlBiVVRXeXJoOEhqZnJYZVFDbmVRMWUwZTExeXk?oc=5",
-      "snippet": "Investor's Business Daily",
-      "published": "2026-12-18T14:46:00+00:00"
-    },
-    {
-      "n": 42,
-      "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
-      "source": "24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM19qVWdGRnFZSG9JU01PYmRtOGluLWZBNEFTNTZRWWNOX1hfVy1fNmpWc1hOdmx5YmF1Y0FlUXN6WkpCcGF3THRjNXpVeTJ1c1d4Q1JKcGx1S2EwWUFnbFI4bVlYRm9qbF91ZEltaEZfaHJjLTNOeWIzcDItbk1yWEFyVm9IRjduMXFEbmcydzdSMmdWU2dId0hScHJDV0p5dUFfNWljRjhIeExoZm5B?oc=5",
-      "snippet": "24/7 Wall St.",
-      "published": "2026-12-18T15:09:00+00:00"
-    },
-    {
-      "n": 43,
-      "title": "Stock Market Today, Dec. 18: Micron Stock (MU) Slides Despite Q1 Earnings Beat, Weighing on Futures After Tech Rally",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTGNZQm1faW5yWEEtTjYtNV9Od293LXRRZl9mYl9lLWJla0F1RnczSHladE9iRXltQXlLZXpLNVU2T3FzV25rR012SDhlVDBZWHFNTnFjTWhtNFVlaUR5S3R2VlNSSDNiVzlzQ040alJyZ2V6VVBxSktpOGp4ZzdIWmUzcFBUZ3VtTkZjLTJ3NUpiazJSc2FTWjc2NnNkbExCRkVwemd0cWNpU0RnUEpvYXNCNkVob2RLd2xwbDc0R0Y1MHVJMHBNdkJrZDY5Q2s?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-18T10:32:10+00:00"
-    },
-    {
-      "n": 44,
-      "title": "An Independent Federal Reserve Still Needs Accountability",
-      "source": "National Review",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX2t1aHN6S1ZiTFEzcHJST0Q5ZU5MWHc3dW1RMTRJSkNyNHA0c2I0eXFPYWlSSGNBUHBOYi1xVF9YaHBTcDk4VDNfV1UyRkpnbll0WWtGbjdWcXcyQ21acXNJWWZEVjA0X3RBMlI3ak1idGVFQ3lURDJnNzBoZ21SR2RtWWx2TW85ZnlJNHNLOEk4M0FxQWxpU2ZqcFU?oc=5",
-      "snippet": "National Review",
-      "published": "2026-12-18T11:00:00+00:00"
-    },
-    {
-      "n": 45,
-      "title": "Federal Reserve Bank of Atlanta at risk of losing vote on interest rates",
-      "source": "95.5 WSB",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUm53c0Q4VHBtQWMtbmQ0OTUybk80U1Y3dGZXLWFIVnRpajZFa0d6WnVQWHlyQ3A0dUxtSFBKVG1BLVFVUDNJVG1uWF9na1Rtb1B4Q1h3QWY5aXBDbWJBd0tsbl9zUURuQkxEa1VqMko1UWhzTXpOVWJHbTg4bV93SWRIUHhfTWdZcXRVeks5bGFDcjgzUXNpeEpEUnpDREJlLVhRNUJPaDZxcklKLTFPZHRSVlN5NndZWmNYVjRjZVHSAdQBQVVfeXFMUFZpZUcwOVpjbmNZMFZibkdYc0RTdmZjNmZCNHd2UnE1cEFNcHNQVmR3eGlvUGlKVXRkMHNHZEx0Z1FXaklIOWhqaEk2Q3JfaVFOUEdiY2ZxTzRyQXc5OXVneUxUS0NOYkFZQ1BPN3hJRl9CUmlRdmVmQU4zNVZaVm9pVW5oNUtDX3lkVVF6Rkh5LW9fZWROUGoyaWdOYWQ3OER1Y0I2Ry10Q0hHbU9LdGZGLXIycmJLdV9jcVhoMHZ1a0VpUXVmamZtTHFOMjROcmVxaGg?oc=5",
-      "snippet": "95.5 WSB",
-      "published": "2026-12-18T14:56:54+00:00"
-    },
-    {
-      "n": 46,
-      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "source": "CNBC",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
-      "snippet": "CNBC",
-      "published": "2026-12-18T15:02:49+00:00"
+      "title": "The Top Reads of 2026",
+      "source": "Federal Reserve Bank of Boston",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnVjQ25rUGs4V2ticmNZYlB5aEp3d2huU3pMM010VVhrNzljSGNvbTRaQTEyUF9FVlBIalR5bmZtY1JvVXVYRm1KUWZ3WFIyUFRmM2d0QUdwX3dhdDZLM1JGUkw2ZlhIM0t1Sy1HRXlEaVFpV2dIYmZTTTA3NE1rdWIybnFNOEdta3RZQUZGTmtuaW1yMXdqd2tJYk1IanNEakQxZmVHRk9TWnB1QnhZ?oc=5",
+      "snippet": "Federal Reserve Bank of Boston",
+      "published": "2026-12-21T15:10:21+00:00"
     }
   ],
   "cited": [
+    2,
+    3,
     5,
-    6,
-    7,
-    8,
     10,
-    12,
-    20,
+    15,
+    16,
+    18,
     21,
+    22,
+    23,
+    24,
+    25,
     26,
-    27,
     28,
-    30,
-    31,
-    32,
-    38,
-    39
+    29
   ],
   "invalid_citations": [],
-  "example_prompt": "Move: S&P 500 rose 1.34% to 7292.85.\n\nHeadlines:\n[1] CNBC, Dec 17 10:38 AM ET: S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates\n    CNBC Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing Yahoo Finance Stock Market Today: Dow, Nasdaq Jump on Tech Optimism — Live Updates WSJ\n[2] MarketWatch, Dec 18 10:56 AM ET: Stock Market Today: S&P 500 up 1%, Dow and Nasdaq climb as stocks rally for third day; Micron slides\n    MarketWatch\n[3] Yahoo Finance, Dec 17 11:45 AM ET: Stock market today: Dow, S&P 500, Nasdaq surge as chip stocks rally, Lutnick faces Senate hearing\n    Yahoo Finance Stock Market Today: Nasdaq, S&P 500 Soar as Nvidia Paces AI Rally; Dow Jumps More Than 700 Points Investopedia S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates CNBC S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus Reute\n[4] Yahoo Finance, Dec 18 11:10 AM ET: Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings\n    Yahoo Finance Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound CNBC Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide WSJ\n\nWrite the subheading and body.",
+  "example_prompt": "Move: S&P 500 rose 0.49% to 7336.9.\n\nHeadlines:\n[1] Yahoo Finance, Dec 21 12:44 PM ET: Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week\n    Yahoo Finance Stock Market Today: Dow rises 200 points, S&P 500 set to climb for 4th day and Nasdaq wavers; Anthropic slumps after joining key tech index: live updates MarketWatch Stocks rise to start holiday week as tech shares continue comeback: Live updates CNBC\n[2] qz.com, Dec 21 02:23 PM ET: The S&P 500 fell nearly 12% from its October record, then rebounded\n    qz.com\n[3] Bloomberg.com, Dec 21 02:22 PM ET: Morgan Stanley’s Wilson Says Path Clear for Robust S&P 500 Rally\n    Bloomberg.com\n[4] WSJ, Dec 21 02:38 PM ET: Stock Market Today: Dow Rises as Stocks Extend Winning Streak — Live Updates\n    WSJ\n\nWrite the subheading and body.",
   "retrieval": [
     {
       "move": "S&P 500",
@@ -534,19 +469,19 @@
       "hits": [
         {
           "n": 1,
-          "similarity": 0.773
+          "similarity": 0.738
         },
         {
           "n": 2,
-          "similarity": 0.766
+          "similarity": 0.714
         },
         {
           "n": 3,
-          "similarity": 0.76
+          "similarity": 0.706
         },
         {
           "n": 4,
-          "similarity": 0.75
+          "similarity": 0.692
         }
       ]
     },
@@ -556,19 +491,19 @@
       "hits": [
         {
           "n": 5,
-          "similarity": 0.792
+          "similarity": 0.718
         },
         {
           "n": 6,
-          "similarity": 0.781
+          "similarity": 0.7
+        },
+        {
+          "n": 1,
+          "similarity": 0.693
         },
         {
           "n": 7,
-          "similarity": 0.778
-        },
-        {
-          "n": 8,
-          "similarity": 0.771
+          "similarity": 0.68
         }
       ]
     },
@@ -577,64 +512,64 @@
       "query": "Why did Treasury yields bond market rise",
       "hits": [
         {
+          "n": 8,
+          "similarity": 0.78
+        },
+        {
           "n": 9,
-          "similarity": 0.808
+          "similarity": 0.726
         },
         {
           "n": 10,
-          "similarity": 0.795
+          "similarity": 0.684
         },
         {
           "n": 11,
-          "similarity": 0.794
-        },
-        {
-          "n": 12,
-          "similarity": 0.769
+          "similarity": 0.61
         }
       ]
     },
     {
       "move": "USD/JPY",
-      "query": "Why did yen dollar Bank of Japan fall",
+      "query": "Why did yen dollar Bank of Japan rise",
       "hits": [
         {
+          "n": 12,
+          "similarity": 0.72
+        },
+        {
           "n": 13,
-          "similarity": 0.743
+          "similarity": 0.707
         },
         {
           "n": 14,
-          "similarity": 0.742
+          "similarity": 0.645
         },
         {
-          "n": 15,
-          "similarity": 0.741
-        },
-        {
-          "n": 16,
-          "similarity": 0.732
+          "n": 11,
+          "similarity": 0.63
         }
       ]
     },
     {
       "move": "Crude Oil",
-      "query": "Why did oil prices crude OPEC fall",
+      "query": "Why did oil prices crude OPEC rise",
       "hits": [
         {
+          "n": 15,
+          "similarity": 0.683
+        },
+        {
+          "n": 16,
+          "similarity": 0.618
+        },
+        {
           "n": 17,
-          "similarity": 0.715
+          "similarity": 0.614
         },
         {
           "n": 18,
-          "similarity": 0.714
-        },
-        {
-          "n": 19,
-          "similarity": 0.705
-        },
-        {
-          "n": 20,
-          "similarity": 0.699
+          "similarity": 0.603
         }
       ]
     },
@@ -643,20 +578,20 @@
       "query": "Why did gold prices fall",
       "hits": [
         {
+          "n": 19,
+          "similarity": 0.697
+        },
+        {
+          "n": 10,
+          "similarity": 0.681
+        },
+        {
+          "n": 20,
+          "similarity": 0.656
+        },
+        {
           "n": 21,
-          "similarity": 0.782
-        },
-        {
-          "n": 22,
-          "similarity": 0.76
-        },
-        {
-          "n": 23,
-          "similarity": 0.746
-        },
-        {
-          "n": 24,
-          "similarity": 0.741
+          "similarity": 0.651
         }
       ]
     }
@@ -667,58 +602,56 @@
       "name": "Agriculture",
       "moves": {
         "Corn": {
-          "last": 439.0,
-          "change": -2.5,
-          "pct": -0.57,
+          "last": 448.25,
+          "change": 7.0,
+          "pct": 1.59,
           "unit": "cents/bu"
         },
         "Wheat": {
-          "last": 550.25,
-          "change": -2.25,
-          "pct": -0.41,
+          "last": 557.25,
+          "change": 6.75,
+          "pct": 1.23,
           "unit": "cents/bu"
         },
         "Soybeans": {
-          "last": 1261.5,
-          "change": 2.0,
-          "pct": 0.16,
+          "last": 1292.75,
+          "change": 21.5,
+          "pct": 1.69,
           "unit": "cents/bu"
         }
       },
       "sources": [
-        25,
-        26,
-        27,
-        28,
-        29,
-        30
+        22,
+        23,
+        24,
+        25
       ],
       "retrieval": [
         {
           "label": "Corn",
-          "query": "Why did corn prices crop harvest fall",
+          "query": "Why did corn prices crop harvest rise",
           "hits": [
             {
-              "n": 25,
-              "similarity": 0.76
+              "n": 22,
+              "similarity": 0.705
             },
             {
-              "n": 26,
-              "similarity": 0.689
+              "n": 23,
+              "similarity": 0.669
             }
           ]
         },
         {
           "label": "Wheat",
-          "query": "Why did wheat prices grain harvest fall",
+          "query": "Why did wheat prices grain harvest rise",
           "hits": [
             {
-              "n": 27,
-              "similarity": 0.743
+              "n": 24,
+              "similarity": 0.672
             },
             {
-              "n": 28,
-              "similarity": 0.708
+              "n": 23,
+              "similarity": 0.669
             }
           ]
         },
@@ -727,49 +660,49 @@
           "query": "Why did soybean prices exports China rise",
           "hits": [
             {
-              "n": 29,
-              "similarity": 0.823
+              "n": 23,
+              "similarity": 0.676
             },
             {
-              "n": 30,
-              "similarity": 0.718
+              "n": 25,
+              "similarity": 0.656
             }
           ]
         }
       ],
-      "headline": "Agricultural Markets Shift Amid Global Economic Uncertainty",
-      "body": "The recent price movements in corn, wheat, and soybeans are largely driven by global economic uncertainty and geopolitical tensions [26, 27, 28, 30]."
+      "headline": "Weather Concerns Boost Corn and Soybean Prices",
+      "body": "Weather concerns in Brazil are causing a rally in corn and soybean prices, with many traders watching to see if this is a breakout or a year-end trap [22, 23, 25]. The dry weather in Brazil is also affecting wheat prices, with futures pushing higher on Monday [24, 25]."
     },
     {
       "slug": "mining",
       "name": "Mining",
       "moves": {
         "Copper": {
-          "last": 5.45,
-          "change": 0.04,
-          "pct": 0.73,
+          "last": 5.49,
+          "change": 0.11,
+          "pct": 2.0,
           "unit": "$/lb"
         },
         "Silver": {
-          "last": 42.73,
-          "change": -0.59,
-          "pct": -1.37,
+          "last": 42.28,
+          "change": -0.46,
+          "pct": -1.08,
           "unit": "$/oz"
         },
         "Gold miners": {
-          "last": 76.99,
-          "change": -0.27,
-          "pct": -0.35,
+          "last": 76.42,
+          "change": -0.65,
+          "pct": -0.85,
           "unit": "GDX ETF"
         }
       },
       "sources": [
-        31,
-        32,
+        16,
+        18,
         21,
-        33,
-        23,
-        34
+        10,
+        26,
+        27
       ],
       "retrieval": [
         {
@@ -777,12 +710,12 @@
           "query": "Why did copper prices mine supply rise",
           "hits": [
             {
-              "n": 31,
-              "similarity": 0.796
+              "n": 16,
+              "similarity": 0.786
             },
             {
-              "n": 32,
-              "similarity": 0.719
+              "n": 18,
+              "similarity": 0.721
             }
           ]
         },
@@ -792,11 +725,11 @@
           "hits": [
             {
               "n": 21,
-              "similarity": 0.767
+              "similarity": 0.748
             },
             {
-              "n": 33,
-              "similarity": 0.75
+              "n": 10,
+              "similarity": 0.7
             }
           ]
         },
@@ -805,61 +738,62 @@
           "query": "Why did gold mining stocks miners fall",
           "hits": [
             {
-              "n": 23,
-              "similarity": 0.736
+              "n": 26,
+              "similarity": 0.684
             },
             {
-              "n": 34,
-              "similarity": 0.68
+              "n": 27,
+              "similarity": 0.67
             }
           ]
         }
       ],
-      "headline": "Copper Price Rises Amid Supply Worries",
-      "body": "Copper prices have risen as supply concerns outweigh demand worries, causing a one-year low to be broken [31, 32]. The price increase is a result of investors rushing to buy copper before potential supply chain disruptions [31, 32]. Gold and silver prices have also declined, with the US dollar reaching yearly highs and Wall Street rebounding [21]."
+      "headline": "Copper prices rise above $12,000",
+      "body": "Copper prices have surged above $12,000, driven by concerns over supply in Chile [16, 18]. This increase is causing a ripple effect in the mining industry, with gold miners also experiencing a decline in value [10, 26]. Meanwhile, silver prices have fallen, adding to the volatility in the mining sector [21, 26]."
     },
     {
       "slug": "timber",
       "name": "Timber",
       "moves": {
         "Lumber": {
-          "last": 531.5,
-          "change": -2.5,
-          "pct": -0.47,
+          "last": 530.0,
+          "change": 6.0,
+          "pct": 1.15,
           "unit": "$/1,000 bd ft"
         },
         "Timber stocks": {
-          "last": 58.4,
-          "change": 0.11,
-          "pct": 0.19,
+          "last": 58.6,
+          "change": 0.39,
+          "pct": 0.66,
           "unit": "WOOD ETF"
         },
         "Weyerhaeuser": {
-          "last": 19.21,
-          "change": 0.08,
-          "pct": 0.39,
+          "last": 18.81,
+          "change": -0.17,
+          "pct": -0.9,
           "unit": "WY"
         }
       },
       "sources": [
-        35,
-        36,
-        37,
-        38,
-        39
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
       ],
       "retrieval": [
         {
           "label": "Lumber",
-          "query": "Why did lumber prices sawmills housing fall",
+          "query": "Why did lumber prices sawmills housing rise",
           "hits": [
             {
-              "n": 35,
-              "similarity": 0.713
+              "n": 28,
+              "similarity": 0.627
             },
             {
-              "n": 36,
-              "similarity": 0.706
+              "n": 29,
+              "similarity": 0.624
             }
           ]
         },
@@ -868,34 +802,38 @@
           "query": "Why did timber forestry stocks paper rise",
           "hits": [
             {
-              "n": 37,
-              "similarity": 0.656
+              "n": 30,
+              "similarity": 0.617
+            },
+            {
+              "n": 31,
+              "similarity": 0.613
             }
           ]
         },
         {
           "label": "Weyerhaeuser",
-          "query": "Why did Weyerhaeuser timberland REIT rise",
+          "query": "Why did Weyerhaeuser timberland REIT fall",
           "hits": [
             {
-              "n": 38,
-              "similarity": 0.702
+              "n": 32,
+              "similarity": 0.607
             },
             {
-              "n": 39,
-              "similarity": 0.613
+              "n": 33,
+              "similarity": 0.568
             }
           ]
         }
       ],
-      "headline": "Timber Stocks Rise Amid Lumber Decline",
-      "body": "The decline in lumber prices is causing timber stocks to rise as investors become more optimistic about the industry's future [38, 39]."
+      "headline": "Lumber Tariff Hangs Over Deal",
+      "body": "The US Congress has passed a farm bill with loan guarantees for sawmills, which could impact lumber prices [29]. However, the deal is still dependent on a trade agreement with the US, which is being held up by a lumber tariff [28]."
     }
   ],
   "stats": {
-    "headlines_fetched": 92,
-    "headlines_new": 82,
-    "index_size": 838,
+    "headlines_fetched": 88,
+    "headlines_new": 87,
+    "index_size": 839,
     "desk_searches": 9,
     "llm_calls": 10
   }
