@@ -364,6 +364,13 @@
    "found": 30,
    "new": 6,
    "cumulative": 290
+  },
+  {
+   "date": "2026-12-22",
+   "shown": 8,
+   "found": 42,
+   "new": 6,
+   "cumulative": 296
   }
  ],
  "deals": {
@@ -545,8 +552,8 @@
    "acquirer": "Williams",
    "target": "Momentum Midstream",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-11-12",
-   "stage": "Announced",
+   "last_seen": "2026-12-22",
+   "stage": "Rumored",
    "value": "$5.5 Billion",
    "usd": 5500000000.0
   },
@@ -2991,7 +2998,7 @@
    "acquirer": "Advent",
    "target": "Definitive Healthcare",
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "stage": "Announced"
   },
   "dupont|nelipak": {
@@ -3018,11 +3025,57 @@
    "first_seen": "2026-12-21",
    "last_seen": "2026-12-21",
    "stage": "Completed"
+  },
+  "bitgo|galaxy digital": {
+   "acquirer": "BitGo",
+   "target": "Galaxy Digital",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "stage": "Terminated",
+   "value": "$100 Million",
+   "usd": 100000000.0
+  },
+  "arcline|sifco": {
+   "acquirer": "Arcline",
+   "target": "SIFCO",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "stage": "Announced",
+   "value": "$230 Million",
+   "usd": 230000000.0
+  },
+  "volaris|viva aerobus": {
+   "acquirer": "Volaris",
+   "target": "Viva Aerobus",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "stage": "Pending approval"
+  },
+  "aar|mro holdings": {
+   "acquirer": "AAR",
+   "target": "MRO Holdings",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "stage": "Completed"
+  },
+  "sap|pigment": {
+   "acquirer": "SAP",
+   "target": "Pigment",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "stage": "Rumored"
+  },
+  "italy|eu backed ai gigafactory": {
+   "acquirer": "Italy",
+   "target": "EU-backed AI gigafactory",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "stage": "Rumored"
   }
  },
  "totals": {
-  "deals": 290,
-  "with_usd_value": 148,
-  "usd": 1162622700000.0
+  "deals": 296,
+  "with_usd_value": 150,
+  "usd": 1162952700000.0
  }
 }
