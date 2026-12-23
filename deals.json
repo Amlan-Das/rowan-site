@@ -1,87 +1,47 @@
 {
-  "date": "Tuesday, December 22",
-  "generated_at": "2026-12-22T18:08:09.353753+00:00",
+  "date": "Wednesday, December 23",
+  "generated_at": "2026-12-23T18:03:22.136415+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Several high-profile deals were announced or completed today, including a $230 million acquisition by Arcline, a $1.15 billion all-cash deal by Advent, and the completion of AAR's acquisition of MRO Holdings.",
+  "lede": "SAP is reportedly in talks to buy Pigment for $3 billion, while Altria is buying Imperial in a deal valued at an undisclosed amount.",
   "deals": [
     {
-      "acquirer": "BitGo",
-      "target": "Galaxy Digital",
-      "value": "$100 Million",
+      "acquirer": "SAP",
+      "target": "Pigment",
+      "value": "$3 billion",
       "pinned": false,
-      "stage": "Terminated",
+      "stage": "Rumored",
       "articles": 3,
       "outlets": 3,
-      "latest": "2026-12-22T17:30:00+00:00",
+      "latest": "2026-12-23T08:18:18+00:00",
       "sources": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "stripped": [],
-      "headline": "BitGo and Galaxy Digital Deal Terminated",
-      "body": "BitGo and Galaxy Digital's deal has been terminated [1, 2, 3]. The deal was terminated after a $100M ruling was made in favor of BitGo [4, 5]. Galaxy Digital will appeal the $100M damages ruling [3].",
+      "headline": "SAP to Buy Pigment",
+      "body": "SAP is in talks to buy Pigment [1, 2, 3]. The deal is reportedly worth $3 billion [1, 2, 3]. The stage of the deal is rumored [1, 2, 3].",
       "found": [
         {
           "n": 1,
-          "acquirer": "BitGo",
-          "target": "Galaxy",
-          "stage": "Completed"
+          "acquirer": "SAP",
+          "target": "Pigment",
+          "stage": "Rumored"
         },
         {
           "n": 2,
-          "acquirer": "BitGo",
-          "target": "Galaxy Digital",
-          "stage": "Completed"
+          "acquirer": "SAP",
+          "target": "Pigment",
+          "stage": "Rumored"
         },
         {
           "n": 3,
-          "acquirer": "BitGo",
-          "target": "Galaxy Digital",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Advent",
-      "target": "Definitive Healthcare",
-      "value": "",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-22T17:25:34+00:00",
-      "sources": [
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "stripped": [],
-      "headline": "Advent to Acquire Definitive Healthcare",
-      "body": "Private equity firm Advent is acquiring Definitive Healthcare [6, 7, 8]. Definitive Healthcare will be acquired by Advent in an all-cash deal [9, 10, 11]. The deal is valued at $1.15 per share [10].",
-      "found": [
-        {
-          "n": 6,
-          "acquirer": "Advent",
-          "target": "Definitive Healthcare",
-          "stage": "Announced"
-        },
-        {
-          "n": 7,
-          "acquirer": "Advent International",
-          "target": "Definitive Healthcare",
-          "stage": "Completed"
-        },
-        {
-          "n": 8,
-          "acquirer": "Advent",
-          "target": "Definitive Healthcare",
+          "acquirer": "SAP",
+          "target": "Pigment",
           "stage": "Announced"
         }
       ]
@@ -89,133 +49,109 @@
     {
       "acquirer": "Arcline",
       "target": "SIFCO",
-      "value": "$230 Million",
+      "value": "$230 million",
       "pinned": false,
       "stage": "Announced",
       "articles": 3,
       "outlets": 3,
-      "latest": "2026-12-22T17:05:00+00:00",
+      "latest": "2026-12-22T18:19:23+00:00",
       "sources": [
+        7,
+        8,
+        9,
+        10,
+        11,
         12,
-        13,
-        14,
-        15,
-        16
+        13
       ],
       "stripped": [],
-      "headline": "Arcline to buy SIFCO",
-      "body": "Arcline is buying SIFCO for $230 million [12, 13, 14]. The deal is expected to be completed in a cash transaction [15]. SIFCO shareholders will receive a 90% premium for their shares [13, 14].",
+      "headline": "Arcline to Take SIFCO Private",
+      "body": "Arcline is taking SIFCO private in a $230 million aerospace buyout [12, 13]. SIFCO shareholders will receive a 90% premium in the deal [8, 9, 11]. The deal is valued at $230 million, with SIFCO agreeing to a 90% premium [7, 10, 12].",
       "found": [
         {
-          "n": 12,
+          "n": 7,
+          "acquirer": "Arcline",
+          "target": "SIFCO Industries",
+          "stage": "Announced"
+        },
+        {
+          "n": 8,
           "acquirer": "Arcline",
           "target": "SIFCO",
           "stage": "Announced"
         },
         {
-          "n": 13,
+          "n": 9,
           "acquirer": "Arcline",
           "target": "SIFCO",
           "stage": "Announced"
-        },
-        {
-          "n": 14,
-          "acquirer": "Arcline",
-          "target": "SIFCO",
-          "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Volaris",
-      "target": "Viva Aerobus",
-      "value": "",
-      "pinned": false,
-      "stage": "Pending approval",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-22T13:49:15+00:00",
-      "sources": [
-        17,
-        18,
-        19
-      ],
-      "stripped": [],
-      "headline": "Volaris and Viva Aerobus Merger Approved",
-      "body": "Volaris and Viva Aerobus merger has been approved by Mexico [17, 18, 19]. The deal will create the country's largest airline group [17, 18, 19]. The merger is now pending final approval [17, 18, 19].",
-      "found": [
-        {
-          "n": 17,
-          "acquirer": "Volaris",
-          "target": "Viva Aerobus",
-          "stage": "Completed"
-        },
-        {
-          "n": 18,
-          "acquirer": "Volaris",
-          "target": "Viva",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "AAR",
-      "target": "MRO Holdings",
-      "value": "",
-      "pinned": false,
-      "stage": "Completed",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-22T13:25:39+00:00",
-      "sources": [
-        20,
-        21
-      ],
-      "stripped": [],
-      "headline": "AAR Acquires MRO Holdings",
-      "body": "AAR acquires controlling interest in MRO Holdings [20, 21]. The deal is now completed [20, 21].",
-      "found": [
-        {
-          "n": 20,
-          "acquirer": "AAR",
-          "target": "MRO Holdings",
-          "stage": "Completed"
-        },
-        {
-          "n": 21,
-          "acquirer": "AAR",
-          "target": "MRO Holdings",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "SAP",
-      "target": "Pigment",
+      "acquirer": "Santa Lucía",
+      "target": "Elliott’s Medvida Partners",
       "value": "",
       "pinned": false,
       "stage": "Rumored",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-22T12:16:00+00:00",
+      "latest": "2026-12-23T16:58:33+00:00",
       "sources": [
+        14,
+        15
+      ],
+      "stripped": [],
+      "headline": "Santa Lucía to Buy Medvida Partners",
+      "body": "Santa Lucía is in talks to buy Elliott’s Medvida Partners [14, 15]. The deal is still in the rumored stage [14].",
+      "found": [
+        {
+          "n": 14,
+          "acquirer": "Santa Lucía",
+          "target": "Elliott’s Medvida Partners",
+          "stage": "Rumored"
+        },
+        {
+          "n": 15,
+          "acquirer": "Santa Lucía",
+          "target": "Elliott’s Medvida",
+          "stage": "Rumored"
+        }
+      ]
+    },
+    {
+      "acquirer": "Altria",
+      "target": "Imperial",
+      "value": "£31bn",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-23T14:38:26+00:00",
+      "sources": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
         22,
         23
       ],
       "stripped": [],
-      "headline": "SAP to Buy Pigment",
-      "body": "SAP is in talks to buy French enterprise planning company Pigment [22, 23]. The deal is still in its early stages [22, 23]. No further details have been disclosed [22, 23].",
+      "headline": "Altria and Imperial Deal",
+      "body": "Altria and Imperial are in a deal where Altria is buying Imperial [21, 22, 23]. The deal was announced [16, 17]. The bid was increased [19, 22]. The bid was rejected [18, 22].",
       "found": [
         {
-          "n": 22,
-          "acquirer": "SAP",
-          "target": "Pigment",
+          "n": 16,
+          "acquirer": "Altria",
+          "target": "Imperial",
           "stage": "Announced"
         },
         {
-          "n": 23,
-          "acquirer": "SAP",
-          "target": "Pigment",
+          "n": 17,
+          "acquirer": "Altria",
+          "target": "Imperial Brands",
           "stage": "Announced"
         }
       ]
@@ -228,249 +164,142 @@
       "stage": "Rumored",
       "articles": 2,
       "outlets": 1,
-      "latest": "2026-12-22T09:36:05+00:00",
+      "latest": "2026-12-23T09:39:23+00:00",
       "sources": [
         24,
         25
       ],
       "stripped": [],
       "headline": "Williams to Buy Momentum Midstream",
-      "body": "Williams is in talks to buy Momentum Midstream for $5.5 billion [24, 25]. The deal is confirmed by both parties [25]. No further information is available [24].",
+      "body": "Williams is in talks to buy Momentum Midstream for $5.5 billion [24, 25]. Williams has agreed to buy Momentum Midstream [25]. No further information is available [24].",
       "found": [
         {
           "n": 24,
           "acquirer": "Williams",
           "target": "Momentum Midstream",
-          "stage": "Pending approval"
+          "stage": "Rumored"
         },
         {
           "n": 25,
           "acquirer": "Williams",
           "target": "Momentum Midstream",
-          "stage": "Completed"
+          "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Italy",
-      "target": "EU-backed AI gigafactory",
+      "acquirer": "Narmada Macplast",
+      "target": "VFPL",
       "value": "",
       "pinned": false,
       "stage": "Rumored",
       "articles": 1,
       "outlets": 1,
-      "latest": "2026-12-22T17:41:14+00:00",
+      "latest": "2026-12-23T15:51:14+00:00",
       "sources": [
         26,
         27
       ],
       "stripped": [],
-      "headline": "Italy and EU-backed AI gigafactory",
-      "body": "Italy's bid for an EU-backed AI gigafactory is at risk due to opposition from state-backed firms [26]. The EU's bid for an AI gigafactory is moving forward despite opposition from some state-backed firms [27]. The deal's status remains unchanged as no new information is available [26, 27].",
+      "headline": "Narmada Macplast to Acquire VFPL",
+      "body": "Narmada Macplast is proposing to acquire Virtual Filaments (VFPL) for Rs 276 crore [26, 27]. The deal is still in its early stages and has not been confirmed [26, 27].",
       "found": [
         {
           "n": 26,
-          "acquirer": "Italy",
-          "target": "EU-backed AI gigafactory",
+          "acquirer": "Narmada Macplast",
+          "target": "VFPL",
           "stage": "Rumored"
+        }
+      ]
+    },
+    {
+      "acquirer": "Narmada Macplast",
+      "target": "Virtual Filaments",
+      "value": "",
+      "pinned": false,
+      "stage": "Rumored",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2026-12-23T15:51:13+00:00",
+      "sources": [
+        27,
+        26
+      ],
+      "stripped": [
+        1
+      ],
+      "headline": "Narmada Macplast to Acquire Virtual Filaments",
+      "body": "Narmada Macplast proposes Rs 276 crore acquisition of Virtual Filaments [26, 27].",
+      "found": [
+        {
+          "n": 27,
+          "acquirer": "Narmada Macplast",
+          "target": "Virtual Filaments",
+          "stage": "Rumored"
+        }
+      ]
+    },
+    {
+      "acquirer": "D. Boral Acquisition I Corp.",
+      "target": "6K Inc.",
+      "value": "",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2026-12-23T15:15:00+00:00",
+      "sources": [
+        28,
+        29,
+        30
+      ],
+      "stripped": [],
+      "headline": "D. Boral Acquisition I Corp. and 6K Inc. Deal",
+      "body": "D. Boral Acquisition I Corp. and 6K Inc. have announced a definitive business combination agreement [28, 29, 30]. The deal has been announced [28, 29, 30]. No further updates are available [29, 30].",
+      "found": [
+        {
+          "n": 28,
+          "acquirer": "D. Boral Acquisition I Corp.",
+          "target": "6K Inc.",
+          "stage": "Announced"
         }
       ]
     }
   ],
   "also": [
     {
-      "n": 28,
-      "note": "Commerzbank CEO to step down amid takeover by UniCredit [28]."
-    },
-    {
-      "n": 29,
-      "note": "Marvell Technology Inc Stock (MRVL) Moved Down by 9.57% on Dec 22: What Investors Need To Know [29]."
-    },
-    {
-      "n": 30,
-      "note": "Chubb agrees $1.2 billion all-cash deal to acquire ASSA Seguros [30]."
+      "n": 31,
+      "note": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? [31]."
     }
   ],
-  "brief": "Several high-profile deals were announced or completed today, including a $230 million acquisition by Arcline, a $1.15 billion all-cash deal by Advent, and the completion of AAR's acquisition of MRO Holdings.\n\nBitGo / Galaxy Digital (Terminated): BitGo and Galaxy Digital Deal Terminated. BitGo and Galaxy Digital's deal has been terminated [1, 2, 3]. The deal was terminated after a $100M ruling was made in favor of BitGo [4, 5]. Galaxy Digital will appeal the $100M damages ruling [3].\nAdvent / Definitive Healthcare (Announced): Advent to Acquire Definitive Healthcare. Private equity firm Advent is acquiring Definitive Healthcare [6, 7, 8]. Definitive Healthcare will be acquired by Advent in an all-cash deal [9, 10, 11]. The deal is valued at $1.15 per share [10].\nArcline / SIFCO (Announced): Arcline to buy SIFCO. Arcline is buying SIFCO for $230 million [12, 13, 14]. The deal is expected to be completed in a cash transaction [15]. SIFCO shareholders will receive a 90% premium for their shares [13, 14].\nVolaris / Viva Aerobus (Pending approval): Volaris and Viva Aerobus Merger Approved. Volaris and Viva Aerobus merger has been approved by Mexico [17, 18, 19]. The deal will create the country's largest airline group [17, 18, 19]. The merger is now pending final approval [17, 18, 19].\nAAR / MRO Holdings (Completed): AAR Acquires MRO Holdings. AAR acquires controlling interest in MRO Holdings [20, 21]. The deal is now completed [20, 21].\nSAP / Pigment (Rumored): SAP to Buy Pigment. SAP is in talks to buy French enterprise planning company Pigment [22, 23]. The deal is still in its early stages [22, 23]. No further details have been disclosed [22, 23].\nWilliams / Momentum Midstream (Rumored): Williams to Buy Momentum Midstream. Williams is in talks to buy Momentum Midstream for $5.5 billion [24, 25]. The deal is confirmed by both parties [25]. No further information is available [24].\nItaly / EU-backed AI gigafactory (Rumored): Italy and EU-backed AI gigafactory. Italy's bid for an EU-backed AI gigafactory is at risk due to opposition from state-backed firms [26]. The EU's bid for an AI gigafactory is moving forward despite opposition from some state-backed firms [27]. The deal's status remains unchanged as no new information is available [26, 27].\n\nAlso worth knowing:\n- Commerzbank CEO to step down amid takeover by UniCredit [28].\n- Marvell Technology Inc Stock (MRVL) Moved Down by 9.57% on Dec 22: What Investors Need To Know [29].\n- Chubb agrees $1.2 billion all-cash deal to acquire ASSA Seguros [30].",
+  "brief": "SAP is reportedly in talks to buy Pigment for $3 billion, while Altria is buying Imperial in a deal valued at an undisclosed amount.\n\nSAP / Pigment (Rumored): SAP to Buy Pigment. SAP is in talks to buy Pigment [1, 2, 3]. The deal is reportedly worth $3 billion [1, 2, 3]. The stage of the deal is rumored [1, 2, 3].\nArcline / SIFCO (Announced): Arcline to Take SIFCO Private. Arcline is taking SIFCO private in a $230 million aerospace buyout [12, 13]. SIFCO shareholders will receive a 90% premium in the deal [8, 9, 11]. The deal is valued at $230 million, with SIFCO agreeing to a 90% premium [7, 10, 12].\nSanta Lucía / Elliott’s Medvida Partners (Rumored): Santa Lucía to Buy Medvida Partners. Santa Lucía is in talks to buy Elliott’s Medvida Partners [14, 15]. The deal is still in the rumored stage [14].\nAltria / Imperial (Announced): Altria and Imperial Deal. Altria and Imperial are in a deal where Altria is buying Imperial [21, 22, 23]. The deal was announced [16, 17]. The bid was increased [19, 22]. The bid was rejected [18, 22].\nWilliams / Momentum Midstream (Rumored): Williams to Buy Momentum Midstream. Williams is in talks to buy Momentum Midstream for $5.5 billion [24, 25]. Williams has agreed to buy Momentum Midstream [25]. No further information is available [24].\nNarmada Macplast / VFPL (Rumored): Narmada Macplast to Acquire VFPL. Narmada Macplast is proposing to acquire Virtual Filaments (VFPL) for Rs 276 crore [26, 27]. The deal is still in its early stages and has not been confirmed [26, 27].\nNarmada Macplast / Virtual Filaments (Rumored): Narmada Macplast to Acquire Virtual Filaments. Narmada Macplast proposes Rs 276 crore acquisition of Virtual Filaments [26, 27].\nD. Boral Acquisition I Corp. / 6K Inc. (Announced): D. Boral Acquisition I Corp. and 6K Inc. Deal. D. Boral Acquisition I Corp. and 6K Inc. have announced a definitive business combination agreement [28, 29, 30]. The deal has been announced [28, 29, 30]. No further updates are available [29, 30].\n\nAlso worth knowing:\n- Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? [31].",
   "sources": [
     {
       "n": 1,
-      "title": "Galaxy ordered to pay BitGo $100M over terminated merger",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVHpXOFBDRnhDTUIxVVc3bV8tV1lSNXo1THhPTkdYWnZYSEJ1Y1MxejQwNG1ranJ5bWFtcXFJYjZWblpBRU5IQWwwc0pnME9JbnlvMkNMYzQ0TFZJODg2alhmQjQtamk1Q3dRR1UtWHdVdmZsaXc2NUZSTWozU3pfQXRR?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-22T17:30:00+00:00"
+      "title": "SAP enters exclusive talks to buy Pigment in a deal reported at $3 billion",
+      "source": "Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPX01ZNTFGeEl2NktQcUMtVU5ZaWc1dU90UFlqQUZmQTJrNTZ4UVhZNFkzdU1oSFNrTkRxM0dHRkZvYnE0M3lhSGt0QU1QTlBvOUx6X2xXWXRUMjFQUVNmR2Foc1hRRlc4VmhsWG5tWkRPYzZXcmVMbnlRVjBqNUlIM0xpRUhXa3VoRV94UDllWF80eGZkci1hX0ltWGhiN2xIX2ZV?oc=5",
+      "snippet": "Startup Fortune",
+      "published": "2026-12-23T08:18:18+00:00"
     },
     {
       "n": 2,
-      "title": "Galaxy Digital Faces $100 Million Ruling Over Failed Bitgo Merger",
-      "source": "Mena FN",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc1YxcTR3ZFFLSm96RTl4eXdFbW8xMzI2ODZ3NUtnNDRqNGlJVzVsZk10RU9peUsxaE11VVY4akREbFZqUnYwMzVab1lqQXNVZ3lydG4ySVVoUFNHTS02WmxQbE1GMG14SnVXdG93WGZaUGJkWXlIZ0JVYjVZSENmV25pVndaQ3pMZ20zZG9waDFIMm50R1lIbndR?oc=5",
-      "snippet": "Mena FN",
-      "published": "2026-12-22T17:20:46+00:00"
+      "title": "SAP opens talks to buy French AI company Pigment in potential €3 billion deal",
+      "source": "PRESS Insider",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OSmZ6VEgyVVRCZWczV2UtbmpVSktwdXFWQ3B6bWZsNUpRZ1I2eHg0Zm94VFk1OWZ2TVJZNktoTTktWHdrblp3MFh3Z1VDYVF0YWF3UGgyekxsLTdJcXlXM2dTSHZmaGJNMDJfaXZ3eFZ4MGxN?oc=5",
+      "snippet": "PRESS Insider",
+      "published": "2026-12-23T05:35:00+00:00"
     },
     {
       "n": 3,
-      "title": "Galaxy Digital to Appeal $100 Million Damages Ruling Over Failed BitGo Acquisition",
-      "source": "bloomingbit",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsNEVxY0VBNGN3dWF1bExSUjQ5QnpYc2wtTjV6OFd3MXhtVXZFTlFoODA2Ym5iSEt0c0lScFdUMDlTSDJvYUxsVDlSUnNCQXBmWWxDVA?oc=5",
-      "snippet": "bloomingbit",
-      "published": "2026-12-22T15:44:52+00:00"
+      "title": "SAP agrees to buy Pigment for $3 billion",
+      "source": "Axios",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE10d2pteU9USmFuQ3Q1NmF3dGQxX2Z1STNfYjdCTDM3TnRtUENxODQ5SWZJNjdxaU0zY0FOcVhvX0lxNnR1RHRJSG1lYzZ4TUdHa3E2WFlORnVHdVd4?oc=5",
+      "snippet": "Axios",
+      "published": "2026-12-22T20:01:30+00:00"
     },
     {
       "n": 4,
-      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbVVYY0VQVXpGa1BuNTYxTk1OU2dtejFaWVVRSm5FUHgyeXkxd0RiWHNSVkpaUXZHRHdWal90bUVtTkl4LVB6SGJMcnZQaldvaktUNllwZGhVMEJNWFVlc0VUcm1sZFJzNmNpN0xCMnMtZjJMT0RvY0ZnMjdCME9Fc0VWYW5TdndOVDM4MFAyN244TXJ6TDJidnJOUlZ3eDBZcmtfdGJQLW9vdmZObE5qbWJ5Uk8yVmtvU19sUVA5M3UyNWprRi1Z?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-22T03:36:00+00:00"
-    },
-    {
-      "n": 5,
-      "title": "Galaxy Digital Faces $100M Ruling Over Failed Bitgo Merger",
-      "source": "Mena FN",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEthc05XT244WW9TNWNUekZ6Rzc2dzh4Rm1JTUIzVjN3Uk9uZGZqbnNwUGRqYkVFdnkxektHeHJLMTlqYmprUlpqalp5NVg4ZWVsREhPV2phZE1NQkRGelZyM2cwZHhWU2prSXlMT21lRDFtMkt0T0dMTXM5WFNwSDBaeXU3TmQtVUZHUG9CLWc?oc=5",
-      "snippet": "Mena FN",
-      "published": "2026-12-22T07:00:10+00:00"
-    },
-    {
-      "n": 6,
-      "title": "Private equity firm Advent to acquire Definitive Healthcare",
-      "source": "Modern Healthcare",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjFqS0o4QkZudXlKeGZ5U2tnVXhwX2lDZVdWYkhJdnNKU3hKTmM0dmxaU0FmN0hhellacmxfMlZJdVIxT1BwY1gxUjBERng0c3UzVG8tQk50UHVuTHVkNjdDSDN5YWdBenBSRnQyU040dmRGdDdPY251Q2twZllwYXFXUUJRX1VrLW8ybXVoR1NqVDBXbHVn?oc=5",
-      "snippet": "Modern Healthcare",
-      "published": "2026-12-22T17:25:34+00:00"
-    },
-    {
-      "n": 7,
-      "title": "Definitive Healthcare accepts Advent International go-private offer",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUGhoOHVqS3g3N2piNlBaREluaVZOSFE3bEJLcURJOUxXay05LW02eVZFOWl2dS1pTThNbzdnUXNqZVl2T2dRcjB0UkdMRkl3dF9hM0JBV3F4aWNzczZscWlObFRYNmY5ZFFHbUhpUklHajRaeHZheGVOTFVHWFl6WTE4eS1WTE51aVZjTGdhZGo4cHYxVUdrWGVKOHNfNjV4XzRPVkRn?oc=5",
-      "snippet": "The Business Journals",
-      "published": "2026-12-22T11:01:00+00:00"
-    },
-    {
-      "n": 8,
-      "title": "M&A: Definitive Healthcare Agrees to Go Private in All-Cash Acquisition by Advent -",
-      "source": "HIT Consultant",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmw1YVcxcjlQeF9sUW9qd3R0NVlCcUR6SWxuRnpfeVR3d3FsTDFnUC12YWpXVkR0MGVaTE4xZWZuWGhhMldGdzdZb0Nib2UxMmpOaHF0TDE0WHhmQW5FdHFWRno3SlpiWWVuemh4d05FeV9GUzE3SGhIeDZ0SDZKTmd4MkN4TzBVbzBHR3gzM2ZTMGlJZ1VSdml6YzRfUnhqRjdn?oc=5",
-      "snippet": "HIT Consultant",
-      "published": "2026-12-22T00:41:49+00:00"
-    },
-    {
-      "n": 9,
-      "title": "Definitive Healthcare Corp. Agrees to Be Acquired by Advent",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaU4tT3pJczE2ZlBkNmxNQmFMRDVpdE1YWFVXcmRMWklCeTZsZW9RMm9mXzNCN0I4M0RnQXZ4bVk2QVpsRno4TF9VNkRIQzR0MWRBdlJtem03N3dPakFJZG1MX0JfT3F3V0ppNlY1NlE0bTZHZUFpNUVDZ1kyaVF0R2NlUWJlZDBaS2dlUw?oc=5",
-      "snippet": "Nasdaq",
-      "published": "2026-12-21T13:19:00+00:00"
-    },
-    {
-      "n": 10,
-      "title": "DH: Definitive Healthcare agrees to $1.15 per share cash buyout by Advent",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnRIM1NscENWLUtwM0d2REpaWEhnZ2NaeU9BMHBoNEp5bmhiSjhDcGttZWtnZmRrVmtlX0FicHJVd3BRNy11ckx5X204QlN6RmFuN1VCeEl0bVR1S0tYRkpDVTZwMlJYSWtEWktKbTNFRy0tM0l2YW5ka0NTYVA0RFZ3TzB6Z2w1anc1dzhnNzBEZ0ZMWjJKMHk1Yw?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-21T14:24:34+00:00"
-    },
-    {
-      "n": 11,
-      "title": "Advent to take Definitive Healthcare private at $1.15 a share",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbExYMGpHd2NMbzJZVUlkeUFTYVlCX1MtdGhmMmQ5UXMxWlBIZ2c3bzJ2ME5NVjNXMVJfM1BJVkkwV1hDRnRnVjk1ek04a2haQTRUMlZBcEdrUVM0aXhkT1JjSGh4TjFnc1J1ZGxlWW9QLWJHMEl2VTd2b1hMMmZaSzJQWGJVUFpiN2RnLUpGWkNvc2s5RkFfX1lB?oc=5",
-      "snippet": "Dealroom",
-      "published": "2026-12-21T12:11:57+00:00"
-    },
-    {
-      "n": 12,
-      "title": "SIFCO to Go Private in $230 Million Arcline Buyout at 90% Premium",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtUUhiS1VGeDhOc1A5SlNXb3U2VnN4TnFVamlDbE9NOUFJWmZxT2FzRkNMNk80bTFqWGppanAxWWgxS2FKdmhWaVRpMmdaT2tSUkhldjNPTG4xaV9QeEppVmJGZi1XX3NTSDB6TGZYUzRlR0FiNFE?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-12-22T17:05:00+00:00"
-    },
-    {
-      "n": 13,
-      "title": "SIFCO Shareholders to Receive 90% Premium in Arcline Buyout",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa0tmcEM5MG9SaXU3OC05ekgtYVNCWmk1Rmt4ODUxejY2azdKYV95YzdoV0cwc29kaDBfZF81UGJHZnZiakFYMUZRYjVNdkJQLTdhakItTmdsX29jRmVzc1NBX3VwMjV6UnlOMlItTzN6dFQtVDJ1VDVMZWI1dFNMSTdobUkwaWlTSkRGT2gxR3JpbDRWZ1VXckRvN09fQjZpbUVNTG96TjFncndQT2poZ3hxd0dJZXdha0lR?oc=5",
-      "snippet": "Benzinga",
-      "published": "2026-12-22T16:45:58+00:00"
-    },
-    {
-      "n": 14,
-      "title": "Arcline to take SIFCO private in $230M aerospace buyout",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONDB1T2FNckNPZkJZMjdlWkFMLV9vUUpwaEs0R3lyRkZVOWdZTktmVzhhcDU2T1V1b3RVVjN1TldvV1phVmZFQ2dKUUp5YXROQTFxM1luM1pwbzRzeXpVZGFjZnNXcUJremc2ZEZ5V3ZDTUQ5dlMxV0dHUWMzMXg3ekZUaElNZ2xNWWRkeVJ2WWU4QQ?oc=5",
-      "snippet": "Dealroom",
-      "published": "2026-12-22T13:26:13+00:00"
-    },
-    {
-      "n": 15,
-      "title": "SIFCO Industries, Inc. Enters Into Merger Agreement to Be Acquired by Affiliates of Arcline Investment Management for $32.34 Per Share in Cash",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkFZNU1fWldMOTJRYWJxRV82RHRPMm1YNnQzTkdqQ2NnSzdmVDBEUk84WlRyR09UaEZBcDQ5QlRkWS04ek5UYm1iOE9NQmN5ZDJyOUMyX3VwUnpKOVdmc3MxOWJvZ1N6NXM5a2U0NmtfbV9Bano2bEdPbk8zVTlxdXpiRUkzYlBPWC1oX2VqdE5iSnJfZkdWMnhycG91dGpkbUdTY0ZDQkExU2VUekFwZi1yOHNCSFlrc3c?oc=5",
-      "snippet": "Nasdaq",
-      "published": "2026-12-22T13:59:00+00:00"
-    },
-    {
-      "n": 16,
-      "title": "SIFCO stock surges on $230M acquisition offer from Arcline",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaFBoN00zcDZhbG5aUTFhY1dsOGlLUmFEeDZhQkZYUTRXY0M4eXZYbzg2UG5QZjJlbjMwa0dlMHh5Rk1ISnJHcUpTczQ2dERPaXpTb21rdHlyeUh2dDJvZDkyckszWHVBcGVScjNwQUZQT1Y1Y2JQX1A0WFZlYjhDMFFmRlQ0ZDdkTnJJSll1RzNzMlRpRnRJdHg5Y18zcmpraTgzWkZkMlpRbDBsM2d3dDRSX2JzWTZUWUhrVg?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-22T14:05:08+00:00"
-    },
-    {
-      "n": 17,
-      "title": "Mexico approves Volaris-Viva Aerobus merger, creating country’s largest airline group",
-      "source": "https://internationalfinance.com/",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX0wtWmNWRFd5R0NxSTRHWmRQSU02ekdpbU5qVHlabkpFQ0ZoVDVrS3dKMGNpOGN6MnpfN0hGT181LTJVZC1nVEkyWUN2dUY2aU9WOTlUVnNRVzVhV21JcjNwOHlLMWdOQ2lGYndYQl9fcUFuV282TUtWVW94N0lSRXBDa2otUlFILUprLWt5VlFUYUJQeUZ0TG9uNVZ5TVdmYnlLMUlOMjVNdFFSXzZFekJ6S3J3OVk1dmdwVHZnRUJ0UkNv?oc=5",
-      "snippet": "https://internationalfinance.com/",
-      "published": "2026-12-22T13:49:15+00:00"
-    },
-    {
-      "n": 18,
-      "title": "Volaris (NYSE:VLRS) Gets Conditional Viva Merger Approval",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTVqVlJERnFWWG5obi1rcVdLWU1raEwyamtZRlNNVW5pLWw5QUU3THZFZmZDbEhmdERhWUJqWlh6VmRrYkZOLXFLeUNJMEhVR2pEc01QaHZRdmNIR0RkYUQyTHB6ZGpfT3dabjROOUZWSUx0b1NjNjN0b0ZFZElSdzFMMms4UmVPUWg2dnJLRG9HZ21nOEtESWh6YVpyUjA?oc=5",
-      "snippet": "grafa.com",
-      "published": "2026-12-22T13:00:00+00:00"
-    },
-    {
-      "n": 19,
-      "title": "One Company, Two Airlines: Mexico Conditionally Approves the Volaris-Viva Aerobus Merger",
-      "source": "Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHh2UWRRT0lvcDdRRmNtVTNheGFWTnJ2NWJNaUNUclZxZVlvZUxTS1pJSWJ4bF94VjIyRVBmTVJqeFo1OTVDUEd5dlE3TDJ0TElGcDhRSUlWaHdCcVNFeE5VRmdUbmRha1AxbUx5aU9XX2tVVEt5QVQxS21SRVpUVlVBMHV1WENIM2pKWjVNbDM?oc=5",
-      "snippet": "Latin Times",
-      "published": "2026-12-22T14:29:47+00:00"
-    },
-    {
-      "n": 20,
-      "title": "AAR completes acquisition of controlling interest in MRO Holdings",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaERpeEItX3ctd0NoXzdad19OYlJraWx4eGJRU2lmSXVqcUZnWG15TjdEcU5xOGF4NG9jcHNVbVNCcFlhdDZQY1RId1NJVEtlTTJsQnJlODdoTXZRZXBFenViMWZ5Tm94NGtMaEFPNzRpSnY5QUw2QVhvaVd5NTAwRkMwWUR6WUI5a2ZxekFNMnVmU0tmZGNhX0xtdjBfclNvR010OTJPUl9TOFdt?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-22T13:25:39+00:00"
-    },
-    {
-      "n": 21,
-      "title": "AAR Closes Deal for 65% Stake in MRO Holdings",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDhHTmFOSjNiZjlhX2tMd2JTZ1hqSlFMcVVwcmoxU1FETExsdHBtWU45eWFEVHhaejdzYnFxN3VSQnlCbkJReHNVaEFDOVN5eFh0UW9mWlNqd0o5dXh6MEh0cmhCMFNVM0NxOW9vVTN1LWtuZmdodWVtamxfVnNnR0Z0VGNZaUxZN0tkdWVZRnYzTnI0eDJ3OVdUbm5MMV9PNmJMYTk5V2ZXblR6eVJZ?oc=5",
-      "snippet": "StockTitan",
-      "published": "2026-12-22T13:16:00+00:00"
-    },
-    {
-      "n": 22,
-      "title": "SAP in Exclusive Talks to Buy French Excel Challenger Pigment",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdXRFYnlpUzdVN1pqTi1mQXY5WDg2cG11OHdFemZtbG16UVhJQjluZUxGQWx1RzJWdEJBS1kxRURuTThLbGN2dGVaQXJOa0VNQk1WdkhRNFh4T2FqOV8ydy02MGxZS1lYbXJKTWczNzhFdzNYbTUtcTNqZnY4TGF4WllGWVJoVFg3WUprMXBfN292SGRWNmtXUnlMOU1GY0hlNUlhNERLMnF4NWJ6THBKQ3B3?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-12-22T12:16:00+00:00"
-    },
-    {
-      "n": 23,
       "title": "SAP enters exclusive talks to acquire French enterprise planning company Pigment",
       "source": "Tech.eu",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVEdRX1FhendHdzJ0RTdJU2RXZkQtWHA4SXlwMG5aRTJBYXQxTUxyWEFsb3dvSnpVVVJFNzRMNFlfMklHMEplN2hoMDdKOFd6VnppaVZWc1dOOG96Y0xaYzFaS2NybFF3b3dFckJrOG00NGRrVFBlYjh4MlBnWXVKYk8xbVRiODFFc3p3NjRaVGtfcXRpZFVvN1JENzhLcXRHeDUzOXF2V0pOQTZW?oc=5",
@@ -478,12 +307,164 @@
       "published": "2026-12-22T09:55:20+00:00"
     },
     {
+      "n": 5,
+      "title": "SAP Moves to Buy Paris AI Start-Up Pigment for $3 Billion",
+      "source": "www.trendingtopics.eu",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mNzlyc3otc09iLTVFUEJwZ3E1M1lTTW0wSm5ScE03Wk9xampod3VjLXBMMzc0TVpJWkdjV2pnT1VLb2VYSEV0MVEyM0dYUFBiOHgwejhCbW1KN2R6bzdHVENPMUJBXzJlbW1meg?oc=5",
+      "snippet": "www.trendingtopics.eu",
+      "published": "2026-12-22T12:22:18+00:00"
+    },
+    {
+      "n": 6,
+      "title": "Why is SAP betting $3 billion on Pigment? How the deal could transform business planning and decision-making",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYl83czR6Q2VlZm5CTGdxOU1HNG1WNzlGekdtSjRjXzN3QzU1TGdFOXdjQXVvaEp5dHJmZnZqSFI3aDVPOXFlaFJSS2xUblR2VVNOOEl5MzF3TFlQNjNHYmUwd2Z2TS13NkpXQUpKd3pXY0xCajgwQ2k5X0FKX1FtZkRONzVISWVsQ1gxV0dXdkZNazRWYWV3N29XeWJvV210QzRUcXpPa2NHRWNHUDNCSHJlb1AtZ3JvM1V2Z3UzeWRxZk94MW96ZkllZkFxS0ZXUjFZcFlFNW9GUllJWUdQVVhlVk8zUVo0RHI0MUpfM2pibUxWN21fUtIB_gFBVV95cUxPX0dMa2NGR1lqaGVJekZhMWlWTU43UXJSS1JKWXhsT2c1aW5sQ3RKNWprbzhlbEhTT1ZhbjAya1EwQVBjdHlDZ0ZBZjdPM2VCVy1WbFlhZ2pyb1Jwb3VnbFZsbnJzN3FCZThvb1hpQnItNFphdGlraVc0eWptbHVVazRyNG9yZ1JqSTk4eFNGem5fSU1OX0x2VXVpMk1JRHJiX0VNS1FsUmFEbEJHSmNvSEZwTmdidGRyb0FjZ3NSaEVWdzc3dGctOXZhMXhlRThUM1VtaHpOVU9wTlhOSFlQRE5QMlhIYU9hMF84aG5JQlk2Uy1FUW95bHdBeWdEdw?oc=5",
+      "snippet": "Livemint",
+      "published": "2026-12-23T03:56:08+00:00"
+    },
+    {
+      "n": 7,
+      "title": "SIFCO Industries agrees to $230 million takeover by Arcline at a 90% premium",
+      "source": "Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNExHbXhhNWRhUmdqQ3BWdVNBSzBkR25Oa2wzaUFWbjVybW9JTVBucnhnb0tFN3VjN1BlTnFtRFZGdDhSX3E3dEZNaXZpWVh3SE85SkxYNHNhQTViMkk0LXJVNTNaelA3NG1IY01scnYtTE0zTXlvM1VveGhmWElKQmxBeXk5ZWg1cU80RmxOQnROaWpjdC1iTVFHeFJ1V1d0aGFWcw?oc=5",
+      "snippet": "Startup Fortune",
+      "published": "2026-12-22T18:19:23+00:00"
+    },
+    {
+      "n": 8,
+      "title": "SIFCO Shareholders to Receive 90% Premium in Arcline Buyout",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa0tmcEM5MG9SaXU3OC05ekgtYVNCWmk1Rmt4ODUxejY2azdKYV95YzdoV0cwc29kaDBfZF81UGJHZnZiakFYMUZRYjVNdkJQLTdhakItTmdsX29jRmVzc1NBX3VwMjV6UnlOMlItTzN6dFQtVDJ1VDVMZWI1dFNMSTdobUkwaWlTSkRGT2gxR3JpbDRWZ1VXckRvN09fQjZpbUVNTG96TjFncndQT2poZ3hxd0dJZXdha0lR?oc=5",
+      "snippet": "Benzinga",
+      "published": "2026-12-22T16:45:58+00:00"
+    },
+    {
+      "n": 9,
+      "title": "SIFCO agrees to $32.34-a-share cash sale to Arcline, a 90% premium",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaUR1eVhlUXNCSzB3UWk5bXBlWWo2djdNMkFXdDYxZXp4c1JRRkZINzlaekxTT0tPOUtHeDFzekhzY3N5RlZsZ2E1dVgyM3BWMzZ1OHZ4a0dlM2tCWjhJWlRUWDctVFExazRvQ0dCYURZbmtBazhCeHlOdG9sbGYyLTRjRWlHYjZqQ0tZ?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-22T15:08:57+00:00"
+    },
+    {
+      "n": 10,
+      "title": "SIFCO Industries, Inc. Enters Into Merger Agreement to Be Acquired by Affiliates of Arcline Investment Management for $32.34 Per Share in Cash",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVkFZNU1fWldMOTJRYWJxRV82RHRPMm1YNnQzTkdqQ2NnSzdmVDBEUk84WlRyR09UaEZBcDQ5QlRkWS04ek5UYm1iOE9NQmN5ZDJyOUMyX3VwUnpKOVdmc3MxOWJvZ1N6NXM5a2U0NmtfbV9Bano2bEdPbk8zVTlxdXpiRUkzYlBPWC1oX2VqdE5iSnJfZkdWMnhycG91dGpkbUdTY0ZDQkExU2VUekFwZi1yOHNCSFlrc3c?oc=5",
+      "snippet": "Nasdaq",
+      "published": "2026-12-22T13:59:00+00:00"
+    },
+    {
+      "n": 11,
+      "title": "SIFCO stock surges on $230M acquisition offer from Arcline",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaFBoN00zcDZhbG5aUTFhY1dsOGlLUmFEeDZhQkZYUTRXY0M4eXZYbzg2UG5QZjJlbjMwa0dlMHh5Rk1ISnJHcUpTczQ2dERPaXpTb21rdHlyeUh2dDJvZDkyckszWHVBcGVScjNwQUZQT1Y1Y2JQX1A0WFZlYjhDMFFmRlQ0ZDdkTnJJSll1RzNzMlRpRnRJdHg5Y18zcmpraTgzWkZkMlpRbDBsM2d3dDRSX2JzWTZUWUhrVg?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-22T14:05:08+00:00"
+    },
+    {
+      "n": 12,
+      "title": "Arcline to take SIFCO private in $230M aerospace buyout",
+      "source": "Dealroom",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONDB1T2FNckNPZkJZMjdlWkFMLV9vUUpwaEs0R3lyRkZVOWdZTktmVzhhcDU2T1V1b3RVVjN1TldvV1phVmZFQ2dKUUp5YXROQTFxM1luM1pwbzRzeXpVZGFjZnNXcUJremc2ZEZ5V3ZDTUQ5dlMxV0dHUWMzMXg3ekZUaElNZ2xNWWRkeVJ2WWU4QQ?oc=5",
+      "snippet": "Dealroom",
+      "published": "2026-12-22T13:26:13+00:00"
+    },
+    {
+      "n": 13,
+      "title": "SIFCO to Go Private in $230 Million Arcline Buyout at 90% Premium",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtUUhiS1VGeDhOc1A5SlNXb3U2VnN4TnFVamlDbE9NOUFJWmZxT2FzRkNMNk80bTFqWGppanAxWWgxS2FKdmhWaVRpMmdaT2tSUkhldjNPTG4xaV9QeEppVmJGZi1XX3NTSDB6TGZYUzRlR0FiNFE?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-22T17:05:00+00:00"
+    },
+    {
+      "n": 14,
+      "title": "Santa Lucía in talks to buy Elliott’s Medvida Partners, Bloomberg reports",
+      "source": "Investing.com Canada",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdjhWZEVRR09XVTJJeWpYMkVQRXBqR3lUdHlmZk0tdDlGZk5fZl9aNTR0MkdTbXlYaEMtTmRPVzRTYldKRF96QzVoY0liV0lMV2sxZ0s4UXlWRm9ac0dLMUtXQjk4cm5LRVlmTXEyVl96WnRBd0NqNVMzRGpvODBzX2M2WURSeG9HLTJMc0Y4MWFVc1IySVJ1V1Fha0RvTHdOWXpiNWJBZ25BZEpJQW1hRXFtd0VFUHU1a0ROQWRjWEZlV1ZtTXc?oc=5",
+      "snippet": "Investing.com Canada",
+      "published": "2026-12-23T16:58:33+00:00"
+    },
+    {
+      "n": 15,
+      "title": "Insurer Santa Lucía is Said in Talks to Buy Elliott’s Medvida",
+      "source": "Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbzc2NzZpNXlBM01Sd3QtQUJVUEVGTXFHSEdfb041Wkk1bm1pbW1uRmQ0djFfeE1kV0ltOG1mNWxKNDBKUzVmeDBUSF84RnJyOGJfczVnclJWVk9pckZMdkJncGtSS3dUT1J0bEVoYUNrcWE4aWhNY3RSUmpHcXlrV0lMMEtIQ1FSUV9yemkxNm5sNnlyckU2SEZOQ0ZValFveE5IcVp2MGl4VlBlYUVSWGJ3?oc=5",
+      "snippet": "Bloomberg.com",
+      "published": "2026-12-23T16:11:46+00:00"
+    },
+    {
+      "n": 16,
+      "title": "Altria and Japan Tobacco make ‘final’ £31bn offer for Imperial",
+      "source": "The Times",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmVnVlNvbWRNZUdIZnRUa1p4Y3h5bFNiQWtVdkdTY2FLSmtGbUJST0dIa3p1N2hRTVhPY0xzT2d1SG1Tcmw2YTM0VkRLNFlIUkhDTnFxUUpsTWhYSU1ydnZpYjQzWGhFYUljY0RJSFN4UF9yTHNUOEFEbi1QZ0xzQVk3NTBuOFdWQk5GNWtqeUZuZlBvUXhwYWxsaHdSbFpQNXZDQ1R2X3Y5di1Idm1iUHNXcThwenRDMDVHSW9BeEZjZzg?oc=5",
+      "snippet": "The Times",
+      "published": "2026-12-23T14:38:26+00:00"
+    },
+    {
+      "n": 17,
+      "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+      "source": "Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUhOWXZ0ZnVhbG5seV8ydkhPekxyejZnSUkxbG4tNUlZVndpZTJCUnpnZXZPcmttMWV5eTlVOFFEVGJzVGg5YUdoU3J3Tmo4b2xiOEZoSGVQUUlSbXFfMGJmeDlxeTVsOVVUM2RKOUc?oc=5",
+      "snippet": "Financial Times",
+      "published": "2026-12-23T13:37:25+00:00"
+    },
+    {
+      "n": 18,
+      "title": "Altria weighs $30B takeover bid for Imperial Brands",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTQ1aDJ0RkFoekJxUUowTlhMOTR3V2U0TXgzS2hTaWVZaktSc2NibVRxMjZmakRLOElvT0xiUkpEYnI0REtsRkFDNS1nNFZPYXFlRW9oTGlxUTkxLWpNQ0xIdlpnZFhQVk9Iay05T3hheTdIS2hQNGNrMXc5X3JYYnp4b1luZw?oc=5",
+      "snippet": "Yahoo! Finance Canada",
+      "published": "2026-11-27T13:43:00+00:00"
+    },
+    {
+      "n": 19,
+      "title": "Altria and Japan Tobacco Increase Imperial Brands Takeover Bid to $36.4 Billion",
+      "source": "Goa Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSlk5VVc2akVva1Q3bHdNUkFMYmlTSFRrcVVjRVB1MG5yRXRRNWVBSTlpc25YSXJNZFJZUFpnRmE1dWRxeFFDeGxEYnM5SkZEaHRMU3NkR2xjMXh6VE5DV21Fc0JnUC1CS1cya0JrMHN1YlgwS3k2Q2VHZmJXSDEzVFdrZUJrVFFlM1RNZmh4NldNQmktOFZaSGZGdjBhR2NSVXFIUHN2Yw?oc=5",
+      "snippet": "Goa Chronicle",
+      "published": "2026-12-17T04:30:00+00:00"
+    },
+    {
+      "n": 20,
+      "title": "Altria and Japan Tobacco submit fourth takeover bid for Imperial Brands at £38.50 per share",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLVJTVG1MVkhsVE1QaGk4RGFtSTdsZFo2TFU2Y29jWldnY0o2RThmdTRGUVVsY2RwdDVzTWZaZnkyZkw1b2dUWm1zTzBKS1hOdGMzRUFrQ3lqS1RUMUFqUFYySE55dkdSODczXzRxV3RDX3dtLTZpcVRPcFlyR3h4V084LTNnZlZYNmZ6RUc2MHJNZlVUQ2pzWUVuZ3FTNG4wbk5BT0dObkI2Y3I1Q1RiM0pyMXh5VlJhbGQxZVBPVUlTSzlJOE45Wk5nM09vTjFTbFU2eS1SOEZndjBpRHhIclRZVWZoUzl1?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-21T07:54:00+00:00"
+    },
+    {
+      "n": 21,
+      "title": "Marlboro maker Altria exploring Imperial Brands takeover in Big Tobacco mega deal",
+      "source": "New York Post",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlp5ZXZ2ZlQ5TVU4aEFMMV9fQk9jR1dtcWpQS3RvNXFnZnlzNmlJeURXRUlmaVppc2lJdGFWWmJycE9RNWp3YWdKYi1jTWI3TXF0OVNNQmpQd1FweEdQRk85VFZ4Y2lndHJiQThXWDlRbDJReEpFRGlEYThrYjV4LVpvWTJUeGs5QWd0cVBON2pVUkcwU3l2YVRVaFBxMXNqS2I4Q3lfeHVVZlBDazVtN0otT0lpME9rcXlwZkV3?oc=5",
+      "snippet": "New York Post",
+      "published": "2026-11-26T18:19:00+00:00"
+    },
+    {
+      "n": 22,
+      "title": "Imperial Brands Weighs Fresh $37B Takeover Offer From Altria, Japan Tobacco After Rejecting Three Previous Bids",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbjdTbzk4ZVV4RE9WRVdicEZTMUNGUzVQT2pPcC1aeE9Sam9hbmRFckFVSUQwRzFKMXpRUDRJV2doWC1NRU5tWmcyVmlyc2M4UHV6TVpiYnN1dUo4bHFzcnVxVXR5cE9wV3M0VjVLeHVfREdaR0w1X1FlUl9OUVhucC1FRHM5bkpzdnRCZGxlYWdERnZsTUlqZUpZbjUwRUlZdm5aQUtMR2FXNTlNYlZiLUxOOXhGQUxjTmN4QVd0YTk2Nmt6Skl3QjlwcVZaWnJ6eGRlb095cUxWaXNSVWl4N1RmUTR6X3R3UGtma0RZWVFzMXYtNEgzLUJqcGlUbGs?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-21T12:58:48+00:00"
+    },
+    {
+      "n": 23,
+      "title": "Altria, Japan Tobacco raise Imperial Brands takeover bid to £29bn",
+      "source": "Galaxy Television",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlpTYTZIcC1BTk9YR3g4bTVoSVdhNEJuWGFzYmVpMmpCeE5sRmdfSnd5aDYtOVBjQWd4ZFZfMHFvb0syV0pRSGE1U2dLTlVMVmN2a000UndfV0RwYTVYaVhBUTZ1NzFaUUdZSU9zbUJZY1FTdktVY0dIZjcwdkxDVGU3QVZocjRSZVkxNUdqRFdieWZXaHVDX1VWOTg3Slc1WU9vSTRfUXo3enFRanBpU25n?oc=5",
+      "snippet": "Galaxy Television",
+      "published": "2026-12-21T10:53:09+00:00"
+    },
+    {
       "n": 24,
       "title": "IN TALKS: Williams in Talks on $5.5 Billion Deal for Momentum Midstream – Report",
       "source": "EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHpBam9nR19ndUxwZi1NSFo3LU5FSWNMc2MxenRSR05WY0hhWEVVcENMU2lzemUydDhtM0pXVS1vVVQyWV9hUldzWVgtR2dlQ2M3MEJCaVRJUDVsRmJrX2daVENPUVdpVnpJWE02WDRQRVRJR0t2MEwwN202dTFhMElxOXB1YXlxZkxSZnlRZnU1alRLdS1OOFhFN3FKS2Y5cWpWRjdJbU56TGc?oc=5",
       "snippet": "EnergyNow.com",
-      "published": "2026-12-22T09:36:05+00:00"
+      "published": "2026-12-23T09:39:23+00:00"
     },
     {
       "n": 25,
@@ -491,96 +472,117 @@
       "source": "EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHh5Rkhxdmw3U0lqSFJyQll3NTRmR1gzR2J6M2pxeHhCckRCOWlsdWdHRHdCRDlUZHk2bURFb3RiVXhWOVF0el93andESkVKUkVfZ2V4SUE2QXg0bVdOakxsWWJPRVY3Vkc3dnlzT0FHWGdBaVVrVmJ4VEdFWWFTNXpZb0xVQVhicVl6ZnY4LXRHZw?oc=5",
       "snippet": "EnergyNow.com",
-      "published": "2026-12-21T22:29:10+00:00"
+      "published": "2026-12-22T18:38:59+00:00"
     },
     {
       "n": 26,
-      "title": "Exclusive-Italy's bid for EU-backed AI gigafactory at risk as state-backed firms balk, sources say",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZE90UTJlaE54a2l5YkZNaldZYW16YWZsTWVORjNVcHIyU1VXSzhRN0ZqZXA4R21Gc3JDVVN3NmYtdVdNWTkzY2IzOFdabWRYQzQ1cHNBNW9tdXdIRjFqWTAtU1VVVkk2eU5nYlJ3U3htV0doREZTbVAzUjNjS080Y0t5emsxQ1ZMM05RdHNvSTRRWEExdm1QUlhB?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-22T17:41:14+00:00"
+      "title": "Narmada Macplast proposes Rs 276 crore VFPL acquisition",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZlRrejZWQ3pOYThSX2RDcmlabWlCeHZCQWNqMWY1cEU4a3h2YXotZVRTSGxDNEozbHNEcmdQYXNzSEZGWWpCajYyRDJoaENucVhsVXR4MjZOV2RQdVAyOThfYk9kWDJmbC1zZ0hxZFFFMzB4S3VObFMzZHBvUFlRbWM3ZlJHRUZYbWwyZ3M0ODY5UWthQW1J?oc=5",
+      "snippet": "Multibagg AI",
+      "published": "2026-12-23T15:51:14+00:00"
     },
     {
       "n": 27,
-      "title": "Nvidia Wins EU Court Challenge Over Run:ai Acquisition Review After Italy Misses Referral Deadline",
-      "source": "Lawyer Monthly",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55ZkltRzFUOUgxMEM1RU5nYnRxZjBrd21BTl9zRVFod2JtWE9ST1IxN01zOEtfT1AyNk1YMDR0c1RRaUZON2FDdHZKbkkyV183V0dDTm8xWTN6NFNVVmQ2aUJRUU8yOU5BUG93ZzlSWWJIZ182UVlMU0p3?oc=5",
-      "snippet": "Lawyer Monthly",
-      "published": "2026-12-16T11:54:39+00:00"
+      "title": "Narmada Macplast proposes Rs 276 crore Virtual Filaments deal",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT1VaWmRuZGpWNjlsaUQybU1BY3JtQjQ4eDNTcGNiNVI3akd6TThSamsyOGJBRDNRSF9BalgwT0ZfZGxEeUFLbFpBbHNMd0x1c050Q25TdmxvVDI2LWV2VTFKRDNEWmkzYjZnbmFZT3paNkhxNHh2REFWYkd0QWxpM084TGRGay1PNjl0TmN0b0pHLXNrWC1mWUltcXV6ZDBRVmNuazNwNFRtZw?oc=5",
+      "snippet": "Multibagg AI",
+      "published": "2026-12-23T15:51:13+00:00"
     },
     {
       "n": 28,
-      "title": "Commerzbank CEO to step down amid takeover by UniCredit",
-      "source": "Sharjah24",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORjY3OGRhbDBNdmd5MDA4T0VrSkNfRE5LSmFTU3ZvQ2Y0TUx6YUNBbkRRSkVBZGd0MXJxT2RnVnZMVmlfRUVWek1rUTc5QWtycF9xcWFESU1jX1VvVXI1MDRFMklfdnZxWnFhem1OLTdJSWFFbVR5QTZzS0o0MUZWZEpfeHN6WE5odVdRRm5yTUlXb3ZVSzFjUnJRdF9kWnZ5?oc=5",
-      "snippet": "Sharjah24",
-      "published": "2026-12-22T17:30:58+00:00"
+      "title": "D. Boral Capital Acted as Underwriter to D. Boral Acquisition I Corp. (Nasdaq: DBCA) which Announced Its Definitive Business Combination Agreement with 6K Inc.",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaDdHcWxreHBwdWVmd0d0azJsZEZDLVpMX1o3Qjh5UFhLQVNNYmRhS1N5N2F1YjVRUUQtRl9OZUhCamtGWktMQ0RMYkpTWFkxMTlHT3ZRa0RIZC1XZFRjZjJ1QlIxOS1Ea0VILTdrNWlqX1RQandZTDlSVWVlR1NQdFBFX3ljdGNSZWc?oc=5",
+      "snippet": "Yahoo! Finance Canada",
+      "published": "2026-12-23T15:15:00+00:00"
     },
     {
       "n": 29,
-      "title": "Marvell Technology Inc Stock (MRVL) Moved Down by 9.57% on Dec 22: What Investors Need To Know",
-      "source": "TradingKey",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQemo4V25yYmtUa0tLR3FGZW55cUdtOTU1R3hZYjdubGxWMVFTVFNQS0RtelBnUlJHX2hhZGN6M1Y3eUhxek9oSFpaWmtBUzRMd0lhT3NwTzdQb1p4VXp3eDVaOG01NUVRMVNWNFdRRzRHb1RjU2I0TlJKejAwVmVjdXNOc0RJazRfUEFR?oc=5",
-      "snippet": "TradingKey",
-      "published": "2026-12-22T17:15:34+00:00"
+      "title": "D. Boral Acquisition I Signs Merger Deal With 6K",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaWVXYUp6WkNVaXF0WVZpWnM5Q2VEMHdDbHVQb0FuWERIVE5tU3JIQkZzYk4yT01yWjBzdXFlRU82TGwzaXdWMWh1cnlfLVZJUHFjOUVfbDZoUFdaUU1JOUFnMG84UVVMcDBHMlZvcTZSZGJJQjNqbVUzTzMwcWlGQUdOcUN2QnpOMWhFN3JvQ3Nkc2xCNlpsamlXMmN4MFRCN1YyMkRaWFY0MlA0QU40b1N5akVudHZfdHc?oc=5",
+      "snippet": "StockTitan",
+      "published": "2026-12-17T23:03:00+00:00"
     },
     {
       "n": 30,
-      "title": "Chubb agrees $1.2 billion all-cash deal to acquire ASSA Seguros",
-      "source": "The Insurer",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEVVZkN2a1pJdTBrZ3htYW9JcDhYR3BhdFFtT3lQZldpRVJwdTlYdnFZNG5tSGd4QzFwWHRHOGJhMnpLbnBlaHFybVNvOFhoSjlOVV8yZ2NSMUxJQTRKUjVCbDBLdnY4U0labkJ1VHV5ejNpZWlSNVVUekZpWDBPMXhjellFeUhsa2FudDQ5d0lkWm9nZ1VBMnVXXzV3dmtxU25LYWR2UmpfRThX?oc=5",
-      "snippet": "The Insurer",
-      "published": "2026-12-22T16:50:34+00:00"
+      "title": "6K Inc. agrees to go public through merger with D. Boral Acquisition I Corp.",
+      "source": "VoxelMatters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlZEVkl1R0I4c0pZRVVrQUdRM2phU0FneFQyMlF0R05aUE5LeWhtd0xQcDZSTTVybDQ4QVh0UExMSTFHaFBDeUpLTTI1Uk9MRkNMdzZLRVQ3eGJjRlRKbUltY1JCSXdrVHE0NFJUazUxOG1GOEJRZndvU3h3dk14YnZkTWpKN04zT0QtckhsZzJlcUFfSlZWN1QwV3BfNEpTMVlld29R0gGrAUFVX3lxTE9pdXc0a2MxaFNuMnE4cm5DZ2JwWkM4M1k0S25meEt4Z2h0cElyVzNoSElaUjF4VEFqcnE4MXRxeDBDZTRGY1hXWnlrTXVRU3pBTXZ5Umswcy16djhUUVNjSHFMbXV0b1ktbnNTTlpHNFB4RDZrOGVBcFk1WTRObmlYUWFQMTVXOF9iYXdLa3lzTXF3enZmdnVPVFNSYmQyaVE1R2JuNWdUZkJqTQ?oc=5",
+      "snippet": "VoxelMatters",
+      "published": "2026-12-22T10:54:57+00:00"
     },
     {
       "n": 31,
-      "title": "Truth Social Stock Crashing Precipitously After Merger With Fusion Energy Company",
-      "source": "Futurism",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2dndlJzcEpPQXRhaFZxdFhhTktMZDNRZlAyNU1IY1FXNWxzWGdkeDRNV3ZEc2g5ZU1ld2g5OW1Id2w0cUVzd2tKbDh2NGNFdV95UGZoMGFBcmhyVlNJd1JMVV90bm1ySmZvTFpwOEZpNmtWX0lRNm1WbHc5amwyRkE4Z3c4Rk9pV3J2MXlKcldHQ3BJbDB4ZWlEc3RjR00?oc=5",
-      "snippet": "Futurism",
-      "published": "2026-12-22T16:43:06+00:00"
+      "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPbG1SbUhTSlVnNDdkRWVzbjhvNzNUbk5ZWDUxa2d2Z3NQR0VDd1JWMXNiUS04MUxPbExib19lRFdENV9ZeXF6VExuWmhTdzNERkFZRlZMUFlkd21YMXhKb2R1UVZHdXMxYUxWRi1HWUc0RlppUXp1RUQtUmFVci1kR2c4OHFXbkN2TWx1Z0RxTmVHMlpHWEdqb28wZjhJSlVuRU9GZFQwRnRGQkRCTGt4Ty0yY2pLMnRKYVlNZ3hlUUxaRTVDYzM4U09wQmVsczhEbmg0M1F4aHliSVZMcHRLSWFDdExwQ2x1REtPTHEzRHpOMEU?oc=5",
+      "snippet": "24/7 Wall St.",
+      "published": "2026-12-23T16:55:00+00:00"
     },
     {
       "n": 32,
-      "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObGQ2azc2c3dOa1ZjTl9PeVVzT2dPajBERkpOcVFNNFhWWWwwS1VXLVlwQlQweHFGZk9kSWJYdk1YOGRsR3Vma3BRVnVmMzNBUkY1aDhLUUl0UWJfdE1scDVfTWtLTWdITFF0dDc2dVFMQUdXaFRpS0c4aFRtbm5qckI4djVSOU5ObDlScS1wRUdBZXc?oc=5",
-      "snippet": "The New York Times",
-      "published": "2026-12-22T16:05:00+00:00"
+      "title": "Who Is Len Blavatnik? Warner Music Group Owner Agrees to Buy Roberts’s Versant Stake",
+      "source": "The Profile | Polina Pompliano",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tWVd2U2xTcnN0amRfOHFsbjdpU3RVSTYxdWpjaE0xOEx5cXhpSGZMQmZTWnJVd1c3bk1DNFpMRmJhUEtFQk1TNTNjTlVwcEhERVVady0yNUd6Vl9KTjc2RGkzQQ?oc=5",
+      "snippet": "The Profile | Polina Pompliano",
+      "published": "2026-12-23T16:28:52+00:00"
     },
     {
       "n": 33,
-      "title": "Altria's Imperial Brands gamble offers global reach, but not without risks",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNHVzMFh4VklaRzU2VEo1SU93YWRUVzN6RWJxYlRHdEd3amp5ZWEzSWlTM2JORjVud2JjZEtvcTl5NWEwRFJkZ2ZtT3gwOEFubWFmamhYa2RfZmFZUHRxM2NfaXFBQjE3S2R6Y2kzcDJDRDF2TFNpbDAtcEtyNGhPb0hETV9aZnI4YXpKNmtlOTBqWEZKZmFGeXFqeVN3M19BQTRiQXpwSlpZZVdKS29NbzFBMWJ5UTR1T0hQSDZ4YVMwUQ?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-22T15:27:13+00:00"
+      "title": "Tesla (NASDAQ: TSLA) Ends 2026 Down 10% As Merger Collapse, Robotaxi Wins, And A Flying Roadster Shape A Turbulent Year",
+      "source": "Foreign Policy Journal",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORGp1UTJOS1FIcmtHYlVuTWpPWnBCbjBaTktNcU0ybElsSHUwYUZsMkRXYmhaY05MNDlrUnhmM3ZMLXcwTzIyODl3SktqekhlY09ZN3JUOXBEUXROUVNld1dkZTZUYnVJNFFFdTNTeWNIOHZxZGp5ajEtWHdvWlpJRFJEVFNDZloyNDA3dEdBTlZkTU90amdiS24wN1RoVXdwWk5mVFFhc3BYajlLU3U3ZFdGZWZHWWNxSnMxOXVBVkN0dGVsTmlEVU1CNFZsMDBzM1V4UnpwTzJjUUJzZmJJWG05dGpLN2tVWFpZU3k5dUdOcGRX?oc=5",
+      "snippet": "Foreign Policy Journal",
+      "published": "2026-12-23T16:14:00+00:00"
     },
     {
       "n": 34,
-      "title": "DoorDash Gets DOJ Request for More Information on Instacart Deal",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORndESWtRVFVGUkJvcEhQX2ZsRkJvbnZnUVpmMHpLVVhPWEFGSUd3b2owbHRCRVlRWG1fQ19CZmdoS1BPT0xCMlVlY092ZWhvSmtucmQ1ZWppRU1UdDhGbzZ5cXdQR0VxT0FpYnlwb1laMzRBdDhTZ0dETkNrMjc2UlFFTkpJOWhQTi01SFZCeXA3NGpYWGdIbkZpT1dRQ3JockJvR2J3OHJCMjktTVBVZVdfRXVldw?oc=5",
-      "snippet": "Bloomberg.com",
-      "published": "2026-12-22T15:21:27+00:00"
+      "title": "Mexico OKs Volaris-Viva airline merger with consumer safeguards",
+      "source": "upi",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVi04X2ZIbTU5QnBtdEVFM2ZJd1dsRzFBRjNpZmhxWkpsU08yeUo2akgyeEg1NGdpWkl3YmFCMDRTTC04UXZjckY0TWEycFdTalRYdlRBM08xWW16NGdLMmVFMnNhMWQzRENEVDNOYUNGV1U2ZHdObTVSaV9tSmZycnpId1JIcm9VaFNibW81YlhHdWxfdF9oX19NUmZUZ3fSAaQBQVVfeXFMTWZtUnJrT0J2WDhoVTN5UHFlWmpQRkdYNm5XR2l5VUxsSUtWY1pLRE5DM2d5UkZ6eDNYelhNTW41aDZEWC1XRXJhaEY3QnFXNEZLMjkwb2RzYnFkeTB1OXJtSUZmd0hZNmtteWVJSjdnUjNiblp5a2R6bDd2X3k0LUZYdGRuRE40UDBEYkV3YkFEaE0tNXJ1OEtac1FXTGhKaUoyU1c?oc=5",
+      "snippet": "upi",
+      "published": "2026-12-23T16:08:29+00:00"
     },
     {
       "n": 35,
-      "title": "Op-Ed: Critical minerals are still China’s trump card with Trump",
-      "source": "Mining.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXpMNUVkRGxCSTFERHVzSTJyYkF4SWxwcFNiN3g1SW9XcFNvekpZSDhuZ1Z2TWZraXNDYnlfZWdrMWd2ZDJia1FjTzhzeVkxeHVnWHlVbXBONWdTcWVTdVB0VEp3dUZzOE8tajFnenBzX0w2R0d3bm9CampXMEYxQ3NaN3JyWTJPbUhpM3RPWGJndkJJ?oc=5",
-      "snippet": "Mining.com",
-      "published": "2026-12-22T15:13:49+00:00"
+      "title": "Toyota and Nissan reportedly in talks on engine cooperation",
+      "source": "CNBC",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnU3TU1ZVVFlenZTNG5MU25ZNkhfcFR3VkI4YmloWTdaT1NSS1M3RGxqZzdjRGN5dFZ6anV6cXZkUDc5LWpXTkhkY212eW5MM2steDJUeEVMLXl2MHdUY1hqWHJVeEVtUWZmTkdEbTVTRG9qcDJrcjdNOUtweWJnTGNLVzRTVTRVa1F0YUhCLUNJSERNcjdUOFZUUmzSAaIBQVVfeXFMTVFQdFRPTGJvM2tLaXA5NjExR2tEVE9CSDBOY1RBSkNkVWZ4ZGJJaFJyQXdsQlZNdldfQWk5b0p5MDlUT21NWFZGRUtkd0RPcEhDci1tRUhjVHo0ek9PZ0VFU3MxbFZ0UVZQSnZOaDNZb1pWbGtGaVQ0VGFVaERCMXo1T0R3TFRuaGQxaVF4czBHUkpwM1ZZX1paWEZXYkxFYnhR?oc=5",
+      "snippet": "CNBC",
+      "published": "2026-12-23T16:07:23+00:00"
+    },
+    {
+      "n": 36,
+      "title": "Nike weighed cutting ties with LeBron James: source",
+      "source": "Taipei Times",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nb2xoQm9tMEhkZUJ1Z2VVSHpWLWJCUDBKUUdvbHBpcUp0MDJ0aVY1RllEbWhaaExRMDcxN25FMGZyN2R2SVJqZS1JbE9BUWw2YmcxeTlvLTJLNWM0WWpBeHllZkt5SDNhbEd6YW9hQ3o1YkhLZHkzUQ?oc=5",
+      "snippet": "Taipei Times",
+      "published": "2026-12-23T16:00:00+00:00"
+    },
+    {
+      "n": 37,
+      "title": "Supermassive black holes may be sent hurtling through galaxies after a violent merger",
+      "source": "Earth.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNEdvZTVwVUlMZDkyMW1ack5fTVpVVjdBSGR3T045ZzhHbmt6b3EyNmI4Y3hDb2FoMWdWOC0zbVNZd2x1eFIwM3J4TEdJdVMza19ldFpzNFpHazd1MFJ0NnRrOGFPT1d4aUtKcnVJdE5pcV92MnJPUmVaNDRoTzkxZ0JoRDc5bnVWSVJFd3Q5WmZOMlRCRXQ1THVmeHNiRVJGTmhPUkdPMUFmMVNsOFcza2VzWFc?oc=5",
+      "snippet": "Earth.com",
+      "published": "2026-12-23T15:23:59+00:00"
+    },
+    {
+      "n": 38,
+      "title": "Why Your Next Car Search Could Be Big Business for Capital One",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTktBZ0dWWnJFOHBWR0JKU2d1aVJETFNVNUwzOF9JUXJUTTN3M2FkU05JaXI0VUhET2pXXzNxNWtDaXRtaXBiOGxsTEdqcl9TOXZXanFaX2pRYnM3M1R6UEhBVmJ1aGpjUEwxWkdDc1RHTWMweU9kdC1aZzJlRFZhb1FDMVVQOXl0V2ZXYzdVSmtKM0pl?oc=5",
+      "snippet": "Yahoo Finance",
+      "published": "2026-12-23T14:55:00+00:00"
     }
   ],
   "cited": [
     1,
     2,
     3,
-    4,
-    5,
-    6,
     7,
     8,
     9,
@@ -590,10 +592,10 @@
     13,
     14,
     15,
+    16,
     17,
     18,
     19,
-    20,
     21,
     22,
     23,
@@ -603,56 +605,41 @@
     27,
     28,
     29,
-    30
+    30,
+    31
   ],
-  "invalid_citations": [],
-  "example_prompt": "Deal: BitGo and Galaxy Digital.\nStage: Terminated.\n\nHeadlines:\n[1] Yahoo Finance, Dec 22 12:30 PM ET: Galaxy ordered to pay BitGo $100M over terminated merger\n    Yahoo Finance\n[2] Mena FN, Dec 22 12:20 PM ET: Galaxy Digital Faces $100 Million Ruling Over Failed Bitgo Merger\n    Mena FN\n[3] bloomingbit, Dec 22 10:44 AM ET: Galaxy Digital to Appeal $100 Million Damages Ruling Over Failed BitGo Acquisition\n    bloomingbit\n[4] TradingView, Dec 21 10:36 PM ET: BitGo wins $100M ruling against Galaxy Digital over failed merger\n    TradingView\n[5] Mena FN, Dec 22 02:00 AM ET: Galaxy Digital Faces $100M Ruling Over Failed Bitgo Merger\n    Mena FN\n\nWrite the subheading and sentences.",
+  "invalid_citations": [
+    1
+  ],
+  "example_prompt": "Deal: SAP and Pigment.\nStage: Rumored.\n\nHeadlines:\n[1] Startup Fortune, Dec 23 03:18 AM ET: SAP enters exclusive talks to buy Pigment in a deal reported at $3 billion\n    Startup Fortune\n[2] PRESS Insider, Dec 23 12:35 AM ET: SAP opens talks to buy French AI company Pigment in potential €3 billion deal\n    PRESS Insider\n[3] Axios, Dec 22 03:01 PM ET: SAP agrees to buy Pigment for $3 billion\n    Axios\n[4] Tech.eu, Dec 22 04:55 AM ET: SAP enters exclusive talks to acquire French enterprise planning company Pigment\n    Tech.eu\n[5] www.trendingtopics.eu, Dec 22 07:22 AM ET: SAP Moves to Buy Paris AI Start-Up Pigment for $3 Billion\n    www.trendingtopics.eu\n[6] Livemint, Dec 22 10:56 PM ET: Why is SAP betting $3 billion on Pigment? How the deal could transform business planning and decision-making\n    Livemint\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "BitGo / Galaxy Digital",
-      "query": "BitGo Galaxy Digital acquisition merger deal",
+      "deal": "SAP / Pigment",
+      "query": "SAP Pigment acquisition merger deal",
       "hits": [
         {
-          "n": 4,
-          "similarity": 0.788
-        },
-        {
-          "n": 2,
-          "similarity": 0.776
-        },
-        {
-          "n": 5,
-          "similarity": 0.775
-        }
-      ]
-    },
-    {
-      "deal": "Advent / Definitive Healthcare",
-      "query": "Advent Definitive Healthcare acquisition merger deal",
-      "hits": [
-        {
-          "n": 9,
-          "similarity": 0.813
-        },
-        {
-          "n": 8,
+          "n": 1,
           "similarity": 0.794
         },
         {
-          "n": 10,
+          "n": 2,
+          "similarity": 0.783
+        },
+        {
+          "n": 4,
           "similarity": 0.773
         },
         {
+          "n": 3,
+          "similarity": 0.765
+        },
+        {
+          "n": 5,
+          "similarity": 0.734
+        },
+        {
           "n": 6,
-          "similarity": 0.758
-        },
-        {
-          "n": 11,
-          "similarity": 0.751
-        },
-        {
-          "n": 7,
-          "similarity": 0.726
+          "similarity": 0.725
         }
       ]
     },
@@ -661,66 +648,72 @@
       "query": "Arcline SIFCO acquisition merger deal",
       "hits": [
         {
-          "n": 15,
+          "n": 10,
           "similarity": 0.862
         },
         {
-          "n": 16,
+          "n": 11,
           "similarity": 0.832
         },
         {
-          "n": 14,
-          "similarity": 0.814
+          "n": 7,
+          "similarity": 0.829
         },
         {
           "n": 12,
-          "similarity": 0.795
+          "similarity": 0.814
         },
         {
           "n": 13,
+          "similarity": 0.795
+        },
+        {
+          "n": 8,
           "similarity": 0.78
         }
       ]
     },
     {
-      "deal": "Volaris / Viva Aerobus",
-      "query": "Volaris Viva Aerobus acquisition merger deal",
+      "deal": "Santa Lucía / Elliott’s Medvida Partners",
+      "query": "Santa Lucía Elliott’s Medvida Partners acquisition merger deal",
       "hits": [
         {
-          "n": 17,
-          "similarity": 0.785
+          "n": 14,
+          "similarity": 0.869
+        },
+        {
+          "n": 15,
+          "similarity": 0.838
+        }
+      ]
+    },
+    {
+      "deal": "Altria / Imperial",
+      "query": "Altria Imperial acquisition merger deal",
+      "hits": [
+        {
+          "n": 18,
+          "similarity": 0.792
         },
         {
           "n": 19,
-          "similarity": 0.758
-        }
-      ]
-    },
-    {
-      "deal": "AAR / MRO Holdings",
-      "query": "AAR MRO Holdings acquisition merger deal",
-      "hits": [
+          "similarity": 0.777
+        },
         {
           "n": 20,
-          "similarity": 0.803
+          "similarity": 0.774
         },
         {
           "n": 21,
-          "similarity": 0.783
-        }
-      ]
-    },
-    {
-      "deal": "SAP / Pigment",
-      "query": "SAP Pigment acquisition merger deal",
-      "hits": [
-        {
-          "n": 23,
-          "similarity": 0.773
+          "similarity": 0.772
         },
         {
           "n": 22,
-          "similarity": 0.697
+          "similarity": 0.77
+        },
+        {
+          "n": 23,
+          "similarity": 0.768
         }
       ]
     },
@@ -739,25 +732,57 @@
       ]
     },
     {
-      "deal": "Italy / EU-backed AI gigafactory",
-      "query": "Italy EU-backed AI gigafactory acquisition merger deal",
+      "deal": "Narmada Macplast / VFPL",
+      "query": "Narmada Macplast VFPL acquisition merger deal",
       "hits": [
         {
           "n": 26,
-          "similarity": 0.796
+          "similarity": 0.848
         },
         {
           "n": 27,
-          "similarity": 0.682
+          "similarity": 0.745
+        }
+      ]
+    },
+    {
+      "deal": "Narmada Macplast / Virtual Filaments",
+      "query": "Narmada Macplast Virtual Filaments acquisition merger deal",
+      "hits": [
+        {
+          "n": 27,
+          "similarity": 0.819
+        },
+        {
+          "n": 26,
+          "similarity": 0.783
+        }
+      ]
+    },
+    {
+      "deal": "D. Boral Acquisition I Corp. / 6K Inc.",
+      "query": "D. Boral Acquisition I Corp. 6K Inc. acquisition merger deal",
+      "hits": [
+        {
+          "n": 29,
+          "similarity": 0.881
+        },
+        {
+          "n": 30,
+          "similarity": 0.828
+        },
+        {
+          "n": 28,
+          "similarity": 0.811
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 210,
-    "headlines_new": 144,
-    "index_size": 2550,
-    "deals_found": 42,
+    "headlines_fetched": 212,
+    "headlines_new": 104,
+    "index_size": 2501,
+    "deals_found": 39,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19

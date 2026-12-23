@@ -371,6 +371,13 @@
    "found": 42,
    "new": 6,
    "cumulative": 296
+  },
+  {
+   "date": "2026-12-23",
+   "shown": 8,
+   "found": 39,
+   "new": 5,
+   "cumulative": 300
   }
  ],
  "deals": {
@@ -552,7 +559,7 @@
    "acquirer": "Williams",
    "target": "Momentum Midstream",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "stage": "Rumored",
    "value": "$5.5 Billion",
    "usd": 5500000000.0
@@ -3039,9 +3046,9 @@
    "acquirer": "Arcline",
    "target": "SIFCO",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
    "stage": "Announced",
-   "value": "$230 Million",
+   "value": "$230 million",
    "usd": 230000000.0
   },
   "volaris|viva aerobus": {
@@ -3062,8 +3069,10 @@
    "acquirer": "SAP",
    "target": "Pigment",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "stage": "Rumored"
+   "last_seen": "2026-12-23",
+   "stage": "Rumored",
+   "value": "$3 billion",
+   "usd": 3000000000.0
   },
   "italy|eu backed ai gigafactory": {
    "acquirer": "Italy",
@@ -3071,11 +3080,48 @@
    "first_seen": "2026-12-22",
    "last_seen": "2026-12-22",
    "stage": "Rumored"
+  },
+  "santa luc a|elliott s medvida partners": {
+   "acquirer": "Santa Luc\u00eda",
+   "target": "Elliott\u2019s Medvida Partners",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "stage": "Rumored"
+  },
+  "altria|imperial": {
+   "acquirer": "Altria",
+   "target": "Imperial",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "stage": "Announced",
+   "value": "\u00a331bn",
+   "usd": null
+  },
+  "narmada macplast|vfpl": {
+   "acquirer": "Narmada Macplast",
+   "target": "VFPL",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "stage": "Rumored"
+  },
+  "narmada macplast|virtual filaments": {
+   "acquirer": "Narmada Macplast",
+   "target": "Virtual Filaments",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "stage": "Rumored"
+  },
+  "d boral acquisition i corp|6k inc": {
+   "acquirer": "D. Boral Acquisition I Corp.",
+   "target": "6K Inc.",
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "stage": "Announced"
   }
  },
  "totals": {
-  "deals": 296,
-  "with_usd_value": 150,
-  "usd": 1162952700000.0
+  "deals": 300,
+  "with_usd_value": 151,
+  "usd": 1165952700000.0
  }
 }
