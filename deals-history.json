@@ -378,6 +378,13 @@
    "found": 39,
    "new": 5,
    "cumulative": 300
+  },
+  {
+   "date": "2026-12-24",
+   "shown": 8,
+   "found": 32,
+   "new": 5,
+   "cumulative": 305
   }
  ],
  "deals": {
@@ -1364,8 +1371,8 @@
    "acquirer": "Organigram",
    "target": "Aurora Cannabis",
    "first_seen": "2026-11-03",
-   "last_seen": "2026-11-04",
-   "stage": "Announced",
+   "last_seen": "2026-12-24",
+   "stage": "Pending approval",
    "value": "$561",
    "usd": null
   },
@@ -3092,17 +3099,17 @@
    "acquirer": "Altria",
    "target": "Imperial",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "stage": "Announced",
-   "value": "\u00a331bn",
-   "usd": null
+   "value": "$38.5 billion",
+   "usd": 38500000000.0
   },
   "narmada macplast|vfpl": {
    "acquirer": "Narmada Macplast",
    "target": "VFPL",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "stage": "Rumored"
+   "last_seen": "2026-12-24",
+   "stage": "Pending approval"
   },
   "narmada macplast|virtual filaments": {
    "acquirer": "Narmada Macplast",
@@ -3117,11 +3124,50 @@
    "first_seen": "2026-12-23",
    "last_seen": "2026-12-23",
    "stage": "Announced"
+  },
+  "ares|xplr infrastructure": {
+   "acquirer": "Ares",
+   "target": "XPLR Infrastructure",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "stage": "Announced",
+   "value": "$11",
+   "usd": null
+  },
+  "haveli|commerce": {
+   "acquirer": "Haveli",
+   "target": "Commerce",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "stage": "Announced",
+   "value": "$380M",
+   "usd": 380000000.0
+  },
+  "quarterhill|conduent tolling solutions business": {
+   "acquirer": "Quarterhill",
+   "target": "Conduent Tolling Solutions Business",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "stage": "Completed"
+  },
+  "niks technology|dev satya infra": {
+   "acquirer": "Niks Technology",
+   "target": "Dev Satya Infra",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "stage": "Announced"
+  },
+  "multibagg ai|cesc limited": {
+   "acquirer": "Multibagg AI",
+   "target": "CESC Limited",
+   "first_seen": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "stage": "Completed"
   }
  },
  "totals": {
-  "deals": 300,
-  "with_usd_value": 151,
-  "usd": 1165952700000.0
+  "deals": 305,
+  "with_usd_value": 152,
+  "usd": 1167832700000.0
  }
 }
