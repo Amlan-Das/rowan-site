@@ -385,6 +385,13 @@
    "found": 32,
    "new": 5,
    "cumulative": 305
+  },
+  {
+   "date": "2026-12-25",
+   "shown": 8,
+   "found": 41,
+   "new": 5,
+   "cumulative": 307
   }
  ],
  "deals": {
@@ -566,8 +573,8 @@
    "acquirer": "Williams",
    "target": "Momentum Midstream",
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-23",
-   "stage": "Rumored",
+   "last_seen": "2026-12-25",
+   "stage": "Announced",
    "value": "$5.5 Billion",
    "usd": 5500000000.0
   },
@@ -3129,7 +3136,7 @@
    "acquirer": "Ares",
    "target": "XPLR Infrastructure",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "stage": "Announced",
    "value": "$11",
    "usd": null
@@ -3138,7 +3145,7 @@
    "acquirer": "Haveli",
    "target": "Commerce",
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "stage": "Announced",
    "value": "$380M",
    "usd": 380000000.0
@@ -3163,11 +3170,52 @@
    "first_seen": "2026-12-24",
    "last_seen": "2026-12-24",
    "stage": "Completed"
+  },
+  "haveli|bigcommerce": {
+   "acquirer": "Haveli",
+   "target": "BigCommerce",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "stage": "Announced",
+   "value": "$380 Million",
+   "usd": 380000000.0
+  },
+  "centerspace|independence realty trust": {
+   "acquirer": "Centerspace",
+   "target": "Independence Realty Trust",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "stage": "Announced"
+  },
+  "japan tobacco|imperial brands": {
+   "acquirer": "Japan Tobacco",
+   "target": "Imperial Brands",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "stage": "Announced",
+   "value": "$38bn",
+   "usd": 38000000000.0
+  },
+  "quarterhill|conduent tolling business": {
+   "acquirer": "Quarterhill",
+   "target": "Conduent Tolling Business",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "stage": "Completed",
+   "value": "$400M",
+   "usd": 400000000.0
+  },
+  "aditya birla group|sprng energy": {
+   "acquirer": "Aditya Birla Group",
+   "target": "Sprng Energy",
+   "first_seen": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "stage": "Completed"
   }
  },
  "totals": {
-  "deals": 305,
-  "with_usd_value": 152,
-  "usd": 1167832700000.0
+  "deals": 307,
+  "with_usd_value": 153,
+  "usd": 1168232700000.0
  }
 }

@@ -1,9 +1,9 @@
 {
-  "date": "Thursday, December 24",
-  "generated_at": "2026-12-24T17:52:00.228633+00:00",
+  "date": "Friday, December 25",
+  "generated_at": "2026-12-25T17:55:06.843171+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Ares is acquiring XPLR Infrastructure in an all-cash deal valued at $11 per unit, while Altria is set to buy Imperial in a deal worth $38.5 billion.",
+  "lede": "Ares is taking XPLR Infrastructure private in an all-cash buyout valued at $11 per unit, while Haveli is buying BigCommerce for $380 million and taking it private.",
   "deals": [
     {
       "acquirer": "Ares",
@@ -11,36 +11,37 @@
       "value": "$11",
       "pinned": false,
       "stage": "Announced",
-      "articles": 5,
-      "outlets": 5,
-      "latest": "2026-12-24T16:56:17+00:00",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-25T14:35:37+00:00",
       "sources": [
         1,
         2,
         3,
         4,
-        5
+        5,
+        6
       ],
       "stripped": [],
-      "headline": "Ares to Buy XPLR Infrastructure",
-      "body": "Ares is acquiring XPLR Infrastructure in an all-cash deal [1, 2, 3]. The deal is valued at $11 per unit [1, 2, 4]. The acquisition is expected to be completed in the coming days [5].",
+      "headline": "Ares to Take XPLR Infrastructure Private",
+      "body": "Ares is offering $11 per unit to take XPLR Infrastructure private [1, 3, 4]. The deal will be an all-cash buyout [1, 3, 4]. XPLR Infrastructure's units are expected to surge as a result [2, 5, 6].",
       "found": [
         {
           "n": 1,
           "acquirer": "Ares",
           "target": "XPLR Infrastructure",
-          "stage": "Completed"
+          "stage": "Announced"
         },
         {
           "n": 2,
           "acquirer": "Ares",
           "target": "XPLR Infrastructure",
-          "stage": "Completed"
+          "stage": "Announced"
         },
         {
           "n": 3,
           "acquirer": "Ares",
-          "target": "XPLR",
+          "target": "XPLR Infrastructure",
           "stage": "Completed"
         },
         {
@@ -48,61 +49,102 @@
           "acquirer": "Ares",
           "target": "XPLR Infrastructure",
           "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "Haveli",
+      "target": "BigCommerce",
+      "value": "$380 Million",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-24T22:28:18+00:00",
+      "sources": [
+        7,
+        8
+      ],
+      "stripped": [],
+      "headline": "Haveli to Buy BigCommerce",
+      "body": "Haveli is buying BigCommerce for $380 million [8]. BigCommerce will be taken private [8]. The deal is valued at $4.15 a share [7].",
+      "found": [
+        {
+          "n": 7,
+          "acquirer": "Haveli",
+          "target": "BigCommerce",
+          "stage": "Completed"
         },
         {
-          "n": 5,
-          "acquirer": "Ares",
-          "target": "XPLR Infrastructure",
+          "n": 8,
+          "acquirer": "Haveli Investments",
+          "target": "BigCommerce",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Centerspace",
+      "target": "Independence Realty Trust",
+      "value": "",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-24T21:37:24+00:00",
+      "sources": [
+        9,
+        10
+      ],
+      "stripped": [],
+      "headline": "Centerspace and Independence Realty Trust Merger",
+      "body": "Centerspace and Independence Realty Trust are merging [9, 10]. The merger is set to take place on January 4 [9]. Centerspace also declared a dividend in connection with the merger [10].",
+      "found": [
+        {
+          "n": 9,
+          "acquirer": "Centerspace",
+          "target": "Independence Realty Trust",
+          "stage": "Completed"
+        },
+        {
+          "n": 10,
+          "acquirer": "Centerspace",
+          "target": "Independence Realty Trust",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Altria",
-      "target": "Imperial",
-      "value": "$38.5 billion",
+      "acquirer": "Japan Tobacco",
+      "target": "Imperial Brands",
+      "value": "$38bn",
       "pinned": false,
       "stage": "Announced",
-      "articles": 4,
-      "outlets": 3,
-      "latest": "2026-12-24T15:13:04+00:00",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-24T10:44:00+00:00",
       "sources": [
-        6,
-        7,
-        8,
-        9,
-        10,
         11,
         12,
-        13
+        13,
+        14,
+        15,
+        16,
+        17
       ],
-      "stripped": [
-        1
-      ],
-      "headline": "Altria and Imperial Deal",
-      "body": "Altria and Imperial are in a deal to be bought by Altria and Japan Tobacco [13, 6, 7]. The deal has been provisionally backed by Imperial [6]. The offer price is $38.5 billion [6, 8].",
+      "stripped": [],
+      "headline": "Imperial Brands Takeover Bid",
+      "body": "Imperial Brands is being considered for a takeover bid by Japan Tobacco and Altria [11, 12, 13]. The takeover bid is worth $38 billion [12, 14, 15]. The deal has been announced [17].",
       "found": [
         {
-          "n": 6,
-          "acquirer": "Altria, Japan Tobacco",
-          "target": "Imperial",
+          "n": 11,
+          "acquirer": "Japan Tobacco",
+          "target": "Imperial Brands",
           "stage": "Announced"
         },
         {
-          "n": 7,
-          "acquirer": "Altria",
-          "target": "Imperial",
-          "stage": "Announced"
-        },
-        {
-          "n": 8,
-          "acquirer": "Altria",
-          "target": "Imperial",
-          "stage": "Completed"
-        },
-        {
-          "n": 9,
-          "acquirer": "Altria",
+          "n": 12,
+          "acquirer": "Japan Tobacco",
           "target": "Imperial Brands",
           "stage": "Announced"
         }
@@ -114,178 +156,117 @@
       "value": "$380M",
       "pinned": false,
       "stage": "Announced",
-      "articles": 3,
-      "outlets": 3,
-      "latest": "2026-12-23T22:31:41+00:00",
-      "sources": [
-        15,
-        16,
-        17
-      ],
-      "stripped": [],
-      "headline": "Haveli to take Commerce private",
-      "body": "Haveli is acquiring Commerce for $380M in cash [15, 16, 17]. The deal was announced on December 23 [15, 16, 17]. The acquisition is expected to be completed in the future [15, 16, 17].",
-      "found": [
-        {
-          "n": 15,
-          "acquirer": "Haveli",
-          "target": "Commerce",
-          "stage": "Completed"
-        },
-        {
-          "n": 16,
-          "acquirer": "Haveli-backed buyer",
-          "target": "Commerce",
-          "stage": "Completed"
-        },
-        {
-          "n": 17,
-          "acquirer": "Haveli Investments",
-          "target": "Commerce",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Organigram",
-      "target": "Aurora Cannabis",
-      "value": "",
-      "pinned": false,
-      "stage": "Pending approval",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-23T21:41:20+00:00",
+      "latest": "2026-12-23T22:31:41+00:00",
       "sources": [
         18,
         19,
-        20,
-        21,
-        22,
-        23
+        20
       ],
       "stripped": [],
-      "headline": "Organigram and Aurora Cannabis Deal",
-      "body": "Organigram and Aurora Cannabis have agreed to be acquired [21, 22, 23]. The deal is now pending approval [18, 19, 20].",
+      "headline": "Haveli to take Commerce private",
+      "body": "Haveli is acquiring Commerce in a $380M cash buyout [18, 19, 20]. The deal is valued at $380M [18, 19, 20]. Commerce will be taken private [18, 19, 20].",
       "found": [
         {
           "n": 18,
-          "acquirer": "Organigram",
-          "target": "Aurora Cannabis",
-          "stage": "Completed"
+          "acquirer": "Haveli",
+          "target": "Commerce",
+          "stage": "Announced"
         },
         {
           "n": 19,
-          "acquirer": "Organigram",
-          "target": "Aurora Cannabis",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Narmada Macplast",
-      "target": "VFPL",
-      "value": "",
-      "pinned": false,
-      "stage": "Pending approval",
-      "articles": 2,
-      "outlets": 1,
-      "latest": "2026-12-24T13:35:40+00:00",
-      "sources": [
-        24,
-        25
-      ],
-      "stripped": [],
-      "headline": "Narmada Macplast to Acquire VFPL",
-      "body": "Narmada Macplast is acquiring VFPL [24, 25]. The deal is pending approval [24]. The EGM is scheduled for 16 January [24].",
-      "found": [
-        {
-          "n": 24,
-          "acquirer": "Narmada Macplast",
-          "target": "VFPL",
-          "stage": "Pending approval"
-        },
-        {
-          "n": 25,
-          "acquirer": "Narmada Macplast",
-          "target": "VFPL",
+          "acquirer": "Haveli-backed buyer",
+          "target": "Commerce.com",
           "stage": "Announced"
         }
       ]
     },
     {
       "acquirer": "Quarterhill",
-      "target": "Conduent Tolling Solutions Business",
-      "value": "",
+      "target": "Conduent Tolling Business",
+      "value": "$400M",
       "pinned": false,
       "stage": "Completed",
-      "articles": 1,
+      "articles": 2,
       "outlets": 1,
       "latest": "2026-12-24T17:13:00+00:00",
       "sources": [
-        26,
-        27
+        21,
+        22,
+        23
       ],
       "stripped": [],
-      "headline": "Quarterhill Acquires Conduent Tolling Solutions",
-      "body": "Quarterhill has acquired Conduent Tolling Solutions Business [26, 27]. The deal is now completed [26, 27].",
+      "headline": "Quarterhill Acquires Conduent Tolling Business",
+      "body": "Quarterhill has completed its acquisition of Conduent's tolling business [21, 22, 23]. The deal targets over $400 million in annual revenue [21, 22]. The acquisition is part of Quarterhill's expansion into tolling solutions [21, 22].",
       "found": [
         {
-          "n": 26,
+          "n": 21,
           "acquirer": "Quarterhill",
-          "target": "Conduent Tolling Solutions Business",
+          "target": "Conduent Tolling Business",
+          "stage": "Completed"
+        },
+        {
+          "n": 22,
+          "acquirer": "Quarterhill",
+          "target": "Conduent Tolling Business",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "Niks Technology",
-      "target": "Dev Satya Infra",
-      "value": "",
+      "acquirer": "Williams",
+      "target": "Momentum Midstream",
+      "value": "$5.5 Billion",
       "pinned": false,
       "stage": "Announced",
-      "articles": 1,
+      "articles": 2,
       "outlets": 1,
-      "latest": "2026-12-24T15:28:46+00:00",
+      "latest": "2026-12-24T16:26:31+00:00",
       "sources": [
-        28
+        24,
+        25
       ],
       "stripped": [],
-      "headline": "Niks Technology Invests in Dev Satya Infra",
-      "body": "Niks Technology invests ₹15 crore in subsidiary Dev Satya Infra [28]. The deal was announced on December 24 [28].",
+      "headline": "Williams to Buy Momentum Midstream",
+      "body": "Williams is buying Momentum Midstream for $5.5 Billion [24, 25]. The deal was announced on December 24 [24, 25]. No further information is available [24, 25].",
       "found": [
         {
-          "n": 28,
-          "acquirer": "Niks Technology",
-          "target": "Dev Satya Infra",
-          "stage": "Announced"
+          "n": 24,
+          "acquirer": "Williams",
+          "target": "Momentum Midstream",
+          "stage": "Completed"
+        },
+        {
+          "n": 25,
+          "acquirer": "Williams",
+          "target": "Momentum Midstream",
+          "stage": "Rumored"
         }
       ]
     },
     {
-      "acquirer": "Multibagg AI",
-      "target": "CESC Limited",
+      "acquirer": "Aditya Birla Group",
+      "target": "Sprng Energy",
       "value": "",
       "pinned": false,
       "stage": "Completed",
       "articles": 1,
       "outlets": 1,
-      "latest": "2026-12-24T15:23:22+00:00",
+      "latest": "2026-12-25T11:06:56+00:00",
       "sources": [
-        29,
-        30,
-        31,
-        32,
-        33,
-        34
+        26,
+        27,
+        28
       ],
       "stripped": [],
-      "headline": "Multibagg AI and CESC Limited Deal",
-      "body": "Multibagg AI has completed its acquisition of CESC Limited [29, 30, 31]. The deal marks Multibagg AI's largest acquisition to date [30, 31]. The acquisition was completed after delays [29]. No further information is available [30, 31, 32].",
+      "headline": "Aditya Birla Group Acquires Sprng Energy",
+      "body": "Aditya Birla Group has acquired Sprng Energy [26]. Grasim Industries has acquired shares of Aditya Birla Capital [27, 28].",
       "found": [
         {
-          "n": 29,
-          "acquirer": "Multibagg AI",
-          "target": "CESC Limited",
+          "n": 26,
+          "acquirer": "Aditya Birla Group",
+          "target": "Sprng Energy",
           "stage": "Completed"
         }
       ]
@@ -293,46 +274,38 @@
   ],
   "also": [
     {
-      "n": 35,
-      "note": "Nissan is restarting merger talks with Honda after burning $3.1bn in cash [35]."
+      "n": 29,
+      "note": "S-400, F-35, CAATSA talks with US at 'important stage': Turkish official [29]."
     },
     {
-      "n": 36,
-      "note": "Saipem and Subsea 7 backers have extended their merger pact into 2027 [36]."
+      "n": 30,
+      "note": "Mexico's Wires And Cables Market Insights, Future Outlook [30]."
     },
     {
-      "n": 37,
-      "note": "DoorDash risks a $1.25bn fee as the US digs into its Instacart deal [37]."
+      "n": 31,
+      "note": "Why did NVIDIA’s attempted acquisition of Arm Ltd. fail? [31]."
     }
   ],
-  "brief": "Ares is acquiring XPLR Infrastructure in an all-cash deal valued at $11 per unit, while Altria is set to buy Imperial in a deal worth $38.5 billion.\n\nAres / XPLR Infrastructure (Announced): Ares to Buy XPLR Infrastructure. Ares is acquiring XPLR Infrastructure in an all-cash deal [1, 2, 3]. The deal is valued at $11 per unit [1, 2, 4]. The acquisition is expected to be completed in the coming days [5].\nAltria / Imperial (Announced): Altria and Imperial Deal. Altria and Imperial are in a deal to be bought by Altria and Japan Tobacco [13, 6, 7]. The deal has been provisionally backed by Imperial [6]. The offer price is $38.5 billion [6, 8].\nHaveli / Commerce (Announced): Haveli to take Commerce private. Haveli is acquiring Commerce for $380M in cash [15, 16, 17]. The deal was announced on December 23 [15, 16, 17]. The acquisition is expected to be completed in the future [15, 16, 17].\nOrganigram / Aurora Cannabis (Pending approval): Organigram and Aurora Cannabis Deal. Organigram and Aurora Cannabis have agreed to be acquired [21, 22, 23]. The deal is now pending approval [18, 19, 20].\nNarmada Macplast / VFPL (Pending approval): Narmada Macplast to Acquire VFPL. Narmada Macplast is acquiring VFPL [24, 25]. The deal is pending approval [24]. The EGM is scheduled for 16 January [24].\nQuarterhill / Conduent Tolling Solutions Business (Completed): Quarterhill Acquires Conduent Tolling Solutions. Quarterhill has acquired Conduent Tolling Solutions Business [26, 27]. The deal is now completed [26, 27].\nNiks Technology / Dev Satya Infra (Announced): Niks Technology Invests in Dev Satya Infra. Niks Technology invests ₹15 crore in subsidiary Dev Satya Infra [28]. The deal was announced on December 24 [28].\nMultibagg AI / CESC Limited (Completed): Multibagg AI and CESC Limited Deal. Multibagg AI has completed its acquisition of CESC Limited [29, 30, 31]. The deal marks Multibagg AI's largest acquisition to date [30, 31]. The acquisition was completed after delays [29]. No further information is available [30, 31, 32].\n\nAlso worth knowing:\n- Nissan is restarting merger talks with Honda after burning $3.1bn in cash [35].\n- Saipem and Subsea 7 backers have extended their merger pact into 2027 [36].\n- DoorDash risks a $1.25bn fee as the US digs into its Instacart deal [37].",
+  "brief": "Ares is taking XPLR Infrastructure private in an all-cash buyout valued at $11 per unit, while Haveli is buying BigCommerce for $380 million and taking it private.\n\nAres / XPLR Infrastructure (Announced): Ares to Take XPLR Infrastructure Private. Ares is offering $11 per unit to take XPLR Infrastructure private [1, 3, 4]. The deal will be an all-cash buyout [1, 3, 4]. XPLR Infrastructure's units are expected to surge as a result [2, 5, 6].\nHaveli / BigCommerce (Announced): Haveli to Buy BigCommerce. Haveli is buying BigCommerce for $380 million [8]. BigCommerce will be taken private [8]. The deal is valued at $4.15 a share [7].\nCenterspace / Independence Realty Trust (Announced): Centerspace and Independence Realty Trust Merger. Centerspace and Independence Realty Trust are merging [9, 10]. The merger is set to take place on January 4 [9]. Centerspace also declared a dividend in connection with the merger [10].\nJapan Tobacco / Imperial Brands (Announced): Imperial Brands Takeover Bid. Imperial Brands is being considered for a takeover bid by Japan Tobacco and Altria [11, 12, 13]. The takeover bid is worth $38 billion [12, 14, 15]. The deal has been announced [17].\nHaveli / Commerce (Announced): Haveli to take Commerce private. Haveli is acquiring Commerce in a $380M cash buyout [18, 19, 20]. The deal is valued at $380M [18, 19, 20]. Commerce will be taken private [18, 19, 20].\nQuarterhill / Conduent Tolling Business (Completed): Quarterhill Acquires Conduent Tolling Business. Quarterhill has completed its acquisition of Conduent's tolling business [21, 22, 23]. The deal targets over $400 million in annual revenue [21, 22]. The acquisition is part of Quarterhill's expansion into tolling solutions [21, 22].\nWilliams / Momentum Midstream (Announced): Williams to Buy Momentum Midstream. Williams is buying Momentum Midstream for $5.5 Billion [24, 25]. The deal was announced on December 24 [24, 25]. No further information is available [24, 25].\nAditya Birla Group / Sprng Energy (Completed): Aditya Birla Group Acquires Sprng Energy. Aditya Birla Group has acquired Sprng Energy [26]. Grasim Industries has acquired shares of Aditya Birla Capital [27, 28].\n\nAlso worth knowing:\n- S-400, F-35, CAATSA talks with US at 'important stage': Turkish official [29].\n- Mexico's Wires And Cables Market Insights, Future Outlook [30].\n- Why did NVIDIA’s attempted acquisition of Arm Ltd. fail? [31].",
   "sources": [
     {
       "n": 1,
-      "title": "XPLR Infrastructure Soars 97% on All-Cash $11-a-Unit Ares Buyout",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGpDam9mOUgtNG56SHNBYTlUQzRaOEZ2aXpOZ0JLUVRaQjhjNEplTnRiQm5FUi1abG56RXV3Wmx0Nk1SLXhSczhBNmo1VEFxUHVGeTRyQWRQQTlRNUhwY3haQ3A2YVFiaFhXbk1WQ3pYMTlIM2w4bFhKM2VGbklXUmpHb0NBVjEtbnlOWnpCODFOVnpTNmFIWTA5Q3JablE?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-24T16:56:17+00:00"
+      "title": "Ares offers $11 per unit to take XPLR Infrastructure private",
+      "source": "energynews.pro",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSVUwR1plM3FIeFFHRVFVTGd3cDFhR0tWS180UlVlS0VEekY0UllJT2ZlWFVBcWU5b2xYRlRRR0NvUTZ2QWs4aEpBRTRHME5ZRnROQ1JYVmRUWTBBUGsxN0RDTTk4a3U2Y3NxN1VxX3JFZ0dpUXRSaVMxOGNWOGVwaU1aMUw2ZXEyQmc?oc=5",
+      "snippet": "energynews.pro",
+      "published": "2026-12-25T14:35:37+00:00"
     },
     {
       "n": 2,
-      "title": "XPLR Infrastructure Units Nearly Double as Ares Agrees to $11-a-Unit Buyout",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UGVkeldRMC1Zd3k0YUd6dUp2SDFiMUNwRGEtcVdBZTFfRjhkaEJQNGFnaE9KNzNtZFRlNEdZX0tESkJ6VXVkRE4weVJUUTktT0hzSE9kejF3VDlnZzFiUEI1T191T25FMGg0WEhpU1k0dzlMM3c?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-12-24T16:25:00+00:00"
+      "title": "XPLR Infrastructure units surge as Ares agrees to buy public units for $11 each in cash",
+      "source": "PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckJIQnZZRGlOTE5Bd0MzcHhCMFBkTWxxcHZ1cHI5MHpvVTdPNnJpTm9iSG1SdGNRM0dqaGw1SWVkMHg4WnJzSVo4NloyZWpDd0Rhd2lTdV91RUlILTRsUGVtMFAwXy0yaVIyUGZVdzF6UUJ0cExnTFRFUGJkWVhmYzY1UWlIVHY3ZjlkUjI5Q3JoVXZKRmhEUlBtazVWNVhxTHdORkVfbzVOWHc?oc=5",
+      "snippet": "PrimeXBT",
+      "published": "2026-12-24T14:02:20+00:00"
     },
     {
       "n": 3,
-      "title": "XPLR to Buy Ares",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdF9RYk5HTF8tMFdST01XZ2Y0VldUSGRLc3k5T3EyMGdZenJkanVfX1lOeURjWkF5Q3BvT2p1MGpkcGVWRmFhdzlqSFJtM1N4VGdubjdFSmdyX2J2bnNmU2dzNWVJSXdnY295M0xnWS1IU19XRFNaV3lDYlNMaHl2SWhR?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-24T15:31:50+00:00"
-    },
-    {
-      "n": 4,
       "title": "Ares to Take XPLR Infrastructure Private in $11.00 Cash Buyout",
       "source": "Securities.io",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUJfR0RUT3l2bFhWQzJqQTBucTlmVWtZUURGMFowQlFDcGZfbWw5emllWlBycDBhTkJKb3I2eS1zN0V5Y1JoX29NOTFMajFtbFgwT1dyV2EzTlZUZ3lPY1VaYlZ3cHFmV19kRTJBcm9ucVFWZHVMZW1ZT1A1LTZ1a0hicVpVWlMyeFBWaXhsU2V2QQ?oc=5",
@@ -340,7 +313,7 @@
       "published": "2026-12-24T12:49:01+00:00"
     },
     {
-      "n": 5,
+      "n": 4,
       "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
       "source": "PR Newswire",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzg2TXF0VDA0WkF2ZHlxT1hlVlpWSnVwXzJtS0JBdnRuQW1FWUlLQkplcTVmMjhLS0FmcXI2Umd5UkdiaWs0SjdvN0VwblhsbFVOT3dIMHVWSF9WMjk1ZUd2M1RiUmlaQUQtRmdpNlVZc0pQdzhsSTZxSlBNcF9yeXo5VVk2VUl2Q1RjM1NEM2VoMjFKcG5sRld6OG5XTnk0eEZ2RXVOeGltMWcwWHNSZjNrcFBkZWFLRG11Sm80WlI2U1hIbzh4TVQydlI?oc=5",
@@ -348,68 +321,76 @@
       "published": "2026-12-24T12:30:00+00:00"
     },
     {
+      "n": 5,
+      "title": "XPLR Infrastructure Soars 97% on All-Cash $11-a-Unit Ares Buyout",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUGpDam9mOUgtNG56SHNBYTlUQzRaOEZ2aXpOZ0JLUVRaQjhjNEplTnRiQm5FUi1abG56RXV3Wmx0Nk1SLXhSczhBNmo1VEFxUHVGeTRyQWRQQTlRNUhwY3haQ3A2YVFiaFhXbk1WQ3pYMTlIM2w4bFhKM2VGbklXUmpHb0NBVjEtbnlOWnpCODFOVnpTNmFIWTA5Q3JablE?oc=5",
+      "snippet": "Yahoo Finance",
+      "published": "2026-12-24T16:56:17+00:00"
+    },
+    {
       "n": 6,
-      "title": "Imperial provisionally backs 'final' $38.5 billion Altria, Japan Tobacco takeover offer",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYmxQZHRjZEJzTGs2dVpZTHlySXZrZ3JYalFOV2dXcEFYVVVTUDZSNFZKZkpXVlllRTNGdUY4R1pQbHB1NV9FdXhpQW4yYkFmaVVmaTVCcU56bGliejV3N25ldlMyMlN2azlXYlJOOEtPc19rMVY5X2owbTljcjV5R0dSOUlzV2t2ejl4VWppamtqLUdXVzJhLW5RODJ2V3pER19IWWZXME5rWjA0emd5eUpIUjdqWkFvVUZhbWZUaldVLThfTWc?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-24T15:13:04+00:00"
+      "title": "XPLR Infrastructure Units Nearly Double as Ares Agrees to $11-a-Unit Buyout",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UGVkeldRMC1Zd3k0YUd6dUp2SDFiMUNwRGEtcVdBZTFfRjhkaEJQNGFnaE9KNzNtZFRlNEdZX0tESkJ6VXVkRE4weVJUUTktT0hzSE9kejF3VDlnZzFiUEI1T191T25FMGg0WEhpU1k0dzlMM3c?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-24T16:25:00+00:00"
     },
     {
       "n": 7,
-      "title": "Altria, Japan Tobacco make ‘final’ £40/share cash offer to buy Imperial (update)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdUxoMG12cGlnSERkN25ITEQyTmt3NGx5dDFWZHFGREV6SGE2T3lvTXZPREFoWm91N3BjZHBMRmE3bzdra01jdGNablZGZ25Gb1UwczdsWDBBRW1rMjdGVkZYZGxsZ0FrVXBpS3pxYzQ1aUczaVc1MElIRWdpb2g4MDY4OHVybE44U2VlVTRiNFk3akh1c0JRTXZ0WlFTbmxWSUt1TE4tNXM?oc=5",
-      "snippet": "Seeking Alpha",
-      "published": "2026-12-23T17:44:53+00:00"
+      "title": "BigCommerce owner agrees to a $4.15 a share cash buyout from Haveli",
+      "source": "Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYno3MVZhdFdjWW1QSk1pOU9aNHhLSEs2TXFIRkVQSmtVakRFQmNxQ0VMM0VIY2tSLW5lRWItZXJzSUFtNzJOMG1BWUFzNjd2ZFlqcjN6QzlsdmltclNZZ21sNHc1ZVBLU1JxdFZIVjhmR2pMYnJmV2I3M3hscXdQbUkxS1pPVG9LLTRTdUZDTzVSYS05V0l3Uw?oc=5",
+      "snippet": "Startup Fortune",
+      "published": "2026-12-24T22:28:18+00:00"
     },
     {
       "n": 8,
-      "title": "Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-23T17:19:48+00:00"
+      "title": "Haveli Investments to Take BigCommerce Parent Private in $380 Million Deal",
+      "source": "Distribution Strategy Group",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQU9KTW1tdUs5UGIwVmxLM1NMY05oZFpab0RLYnBFYm9pQy1NeVJ4Z2wyclRYN1MzemtORnZlbk9fd19vZ0VlcXlOVzlsZ0xxV1ctZUdobW5ZS1RQeEVZX0dKUjRYanJIM0hUWlRsLTNuaGVzV3dKRVpJM1FEUVBNQi1IOF9mb0hJQklfMVRCeTc5TnQ5MS02U1ZqNTBZOFJ3d2RDaTBnZ0VnTlB6ZDNDNDZWWVZOQQ?oc=5",
+      "snippet": "Distribution Strategy Group",
+      "published": "2026-12-24T01:49:11+00:00"
     },
     {
       "n": 9,
-      "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
-      "source": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUhOWXZ0ZnVhbG5seV8ydkhPekxyejZnSUkxbG4tNUlZVndpZTJCUnpnZXZPcmttMWV5eTlVOFFEVGJzVGg5YUdoU3J3Tmo4b2xiOEZoSGVQUUlSbXFfMGJmeDlxeTVsOVVUM2RKOUc?oc=5",
-      "snippet": "Financial Times",
-      "published": "2026-12-23T13:37:25+00:00"
+      "title": "Centerspace merger with Independence Realty Trust set for Jan. 4",
+      "source": "StreetInsider",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRzdFQWZhWjhHcVdDYWdCSEVnYUdaUU9VMjVkdjZHTGg4R1NqekhFckFnUXY0aGNiUXpjNV96bEtRWVVzUElla1lDVVV5YjVkRjdDbFR2elFraWpuVHg5YkxFTDFuUXF0bTZKcWVQV2UzNVFIeDl6QXo4OFZ1cVVxbzRFd3FsTVVCcGpleklwX29PcWRpbTU0TUwwVnY0Y3RvMkxxaERkMkh2SjVCMndTS05WbUJhM0RaWExDeHBjNzM?oc=5",
+      "snippet": "StreetInsider",
+      "published": "2026-12-24T21:37:24+00:00"
     },
     {
       "n": 10,
-      "title": "Altria weighs $30B takeover bid for Imperial Brands",
-      "source": "Yahoo! Finance Canada",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWTQ1aDJ0RkFoekJxUUowTlhMOTR3V2U0TXgzS2hTaWVZaktSc2NibVRxMjZmakRLOElvT0xiUkpEYnI0REtsRkFDNS1nNFZPYXFlRW9oTGlxUTkxLWpNQ0xIdlpnZFhQVk9Iay05T3hheTdIS2hQNGNrMXc5X3JYYnp4b1luZw?oc=5",
-      "snippet": "Yahoo! Finance Canada",
-      "published": "2026-11-27T13:43:00+00:00"
+      "title": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+      "source": "PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRlVKX0lqX055akNDbVVSeVhXWWlWM0ZIVmw4M1A5VXBSdE5nVkpYZnctWElETTk3T0F0dnk5ZXBBTjZ6TEhISFI2LTZoVUMta3JuTVNCY1ZHUUpKUDJVMVlOTHBxczhNRUJIT3JpZXRONXRvbmRPNjdpdkFRbjN0ZFRKbllLeUQwMTc0cWNaZWVBdnR5ZnFHMkgtc1YybnVkdWNJaFIyeEFleGtaQ0tSdW1EeHVrMEZhRXBWODhzcUxHUlgwVGpTR3NmaUtPTVk4eE04dUVZYjdQb2pVT0d4NFgtV3hlUlZINWhocmFKYWZWUGU3c0lHY0F4SkprbE5tREl0SXZnSWFiNzZDNk84SWlRQ3hTRnBxZWtLYmhlcFE?oc=5",
+      "snippet": "PR Newswire",
+      "published": "2026-12-24T18:05:00+00:00"
     },
     {
       "n": 11,
-      "title": "Altria and Japan Tobacco Increase Imperial Brands Takeover Bid to $36.4 Billion",
-      "source": "Goa Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSlk5VVc2akVva1Q3bHdNUkFMYmlTSFRrcVVjRVB1MG5yRXRRNWVBSTlpc25YSXJNZFJZUFpnRmE1dWRxeFFDeGxEYnM5SkZEaHRMU3NkR2xjMXh6VE5DV21Fc0JnUC1CS1cya0JrMHN1YlgwS3k2Q2VHZmJXSDEzVFdrZUJrVFFlM1RNZmh4NldNQmktOFZaSGZGdjBhR2NSVXFIUHN2Yw?oc=5",
-      "snippet": "Goa Chronicle",
-      "published": "2026-12-17T04:30:00+00:00"
+      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjRSN2JmNE5feWFWR28zWktua1YwUF9mZ3RQUkJFempHSnIteW16OVZpRVdKUzlWZFZ0cGVzWVVTZC1ITzZHWGkwM204WWN6X09FbXVpRElSQ1Z5bm0zNzNXdjh4ZlFJd25icnZuRk9CWUFvbkU5Y0lKVmMzX3Y3RHFaRXJyWHdjdFRuM21mZHRSNGZtWEkxQ3A3YWttR0MzNjllMnk3NU5oV3hJUV9xRzlwd3FhMi1Lclc2eTRR?oc=5",
+      "snippet": "WSJ",
+      "published": "2026-12-24T10:44:00+00:00"
     },
     {
       "n": 12,
-      "title": "Altria and Japan Tobacco submit fourth takeover bid for Imperial Brands at £38.50 per share",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLVJTVG1MVkhsVE1QaGk4RGFtSTdsZFo2TFU2Y29jWldnY0o2RThmdTRGUVVsY2RwdDVzTWZaZnkyZkw1b2dUWm1zTzBKS1hOdGMzRUFrQ3lqS1RUMUFqUFYySE55dkdSODczXzRxV3RDX3dtLTZpcVRPcFlyR3h4V084LTNnZlZYNmZ6RUc2MHJNZlVUQ2pzWUVuZ3FTNG4wbk5BT0dObkI2Y3I1Q1RiM0pyMXh5VlJhbGQxZVBPVUlTSzlJOE45Wk5nM09vTjFTbFU2eS1SOEZndjBpRHhIclRZVWZoUzl1?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-21T07:54:00+00:00"
+      "title": "Imperial Brands' board backs $38bn takeover bid from Japan Tobacco, Altria",
+      "source": "Nikkei Asia",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUo4MWlJZnB6dWh6VUZiU1EzOFY3UFFjNnFfV0hhR2x1ejRLNUNLQThrY1NMMkh0emxTbXotWVNxUlFQRUx0dFo2M3JKSFZIWk9Ndjc1b2V3TldWLWFKQkwydVhXMEwyZXNHZjZoeEZRby1ZOEFRaVFlQmllRDNOYXBlWFBFMDI0UmtTS25Fd1JxbWhvUkpVaExPdXJWRzBrbFpBUC00Um02VWRLb0tySXRGbU1IeEh6dTB3?oc=5",
+      "snippet": "Nikkei Asia",
+      "published": "2026-12-24T09:30:00+00:00"
     },
     {
       "n": 13,
-      "title": "Marlboro maker Altria exploring Imperial Brands takeover in Big Tobacco mega deal",
-      "source": "New York Post",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUlp5ZXZ2ZlQ5TVU4aEFMMV9fQk9jR1dtcWpQS3RvNXFnZnlzNmlJeURXRUlmaVppc2lJdGFWWmJycE9RNWp3YWdKYi1jTWI3TXF0OVNNQmpQd1FweEdQRk85VFZ4Y2lndHJiQThXWDlRbDJReEpFRGlEYThrYjV4LVpvWTJUeGs5QWd0cVBON2pVUkcwU3l2YVRVaFBxMXNqS2I4Q3lfeHVVZlBDazVtN0otT0lpME9rcXlwZkV3?oc=5",
-      "snippet": "New York Post",
-      "published": "2026-11-26T18:19:00+00:00"
+      "title": "Imperial Brands supports $38 bln takeover bid by Altria, Japan Tobacco",
+      "source": "朝日新聞",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IcEZwS3BUYlgtVFpTSXlRd185Qk1ieGpIVEdiVWNKWWtlNWNJT2tmUFpydEFVQW9lS3p5STVaZS01aEliWHZtWlduWmV1elpocWt1SHdn?oc=5",
+      "snippet": "朝日新聞",
+      "published": "2026-12-24T09:54:00+00:00"
     },
     {
       "n": 14,
@@ -421,6 +402,30 @@
     },
     {
       "n": 15,
+      "title": "Altria and Japan Tobacco submit fourth takeover bid for Imperial Brands at £38.50 per share",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLVJTVG1MVkhsVE1QaGk4RGFtSTdsZFo2TFU2Y29jWldnY0o2RThmdTRGUVVsY2RwdDVzTWZaZnkyZkw1b2dUWm1zTzBKS1hOdGMzRUFrQ3lqS1RUMUFqUFYySE55dkdSODczXzRxV3RDX3dtLTZpcVRPcFlyR3h4V084LTNnZlZYNmZ6RUc2MHJNZlVUQ2pzWUVuZ3FTNG4wbk5BT0dObkI2Y3I1Q1RiM0pyMXh5VlJhbGQxZVBPVUlTSzlJOE45Wk5nM09vTjFTbFU2eS1SOEZndjBpRHhIclRZVWZoUzl1?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-21T07:54:00+00:00"
+    },
+    {
+      "n": 16,
+      "title": "Imperial Brands warms to takeover bid by Altria Group and Japan Tobacco",
+      "source": "The Japan Times",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOXh3SUdoOUo3M0J3a0RCLVoyZ0RkMW5TaXhHYUJLbnhmSGlpVFg4VUE5QkgxQWIwc19ETjROcnFDX0pYUEVkYURFb2E4aHVQYkRORG5yTXVJOTRrZmRmYkNLTmhYSFJwdnM5eWF6bmswRmhadE13cUlaa2hDZEVzVnhiQWV1Vkw1dko3X2pZWlJPQXlo?oc=5",
+      "snippet": "The Japan Times",
+      "published": "2026-12-25T01:39:00+00:00"
+    },
+    {
+      "n": 17,
+      "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+      "source": "Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUhOWXZ0ZnVhbG5seV8ydkhPekxyejZnSUkxbG4tNUlZVndpZTJCUnpnZXZPcmttMWV5eTlVOFFEVGJzVGg5YUdoU3J3Tmo4b2xiOEZoSGVQUUlSbXFfMGJmeDlxeTVsOVVUM2RKOUc?oc=5",
+      "snippet": "Financial Times",
+      "published": "2026-12-23T13:37:25+00:00"
+    },
+    {
+      "n": 18,
       "title": "Haveli to take Commerce private in $380M cash buyout",
       "source": "Dealroom",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWoyendsaUJBeTE3cHlKbmk0ZUU3MGI2bmJEYXVfZEVvQ1JaVk1aOXo2eU5aTG9sN0dJWkZzeS1PbWI2a1NrWkxiZ3k5SUF1bkdpUlJxS0NCVjRoRUcyQzFpQktrdjVxRW5HaXRZUWtkd0t3ZFF5b2NCTHNzeW1OeVp3enhVSnJKLWdxZXdB?oc=5",
@@ -428,7 +433,7 @@
       "published": "2026-12-23T22:31:41+00:00"
     },
     {
-      "n": 16,
+      "n": 19,
       "title": "Commerce.com to Be Acquired by Haveli-Backed Buyer for $4.15 Per Share",
       "source": "TradingView",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPelh4UUN4OFVIYW8ycUo4eFhfemVYRFBZQkp5Vno0TDQzYTViZFY0eWhncW1SWHJNX2JYMVRhM3dib2RuNXRuUkpiVGtkN3BjS0d4Z3l5Ry01SmlRYk1Cemc0RmpNM0RHRktiakcxbXBIdWFSck9HTjB3Qk5ZWDAxRkdmTmNvaEhLdHY5U1dyRmFnRW9Vc2RGVGJQaHZlLW5nX0M2ZmtzcDZZeVVwOHdvbWNsbWxyY21hUGI4TExlaXhFMmZtLURoeGpKcw?oc=5",
@@ -436,7 +441,7 @@
       "published": "2026-12-23T22:23:28+00:00"
     },
     {
-      "n": 17,
+      "n": 20,
       "title": "Commerce to be Acquired by Haveli Investments for $4.15 per Share in Cash",
       "source": "GlobeNewswire",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONEdIZDBwbUNfUTg2TVBGVFM0Sm9YdFdtdFB1TkRZWU5FUlRMZFBWNnF0OVR6YnJLZG9UTkQyRkRyRV9FSDNjVFRqeU5OTlQtckhLcUhoOHNyeG9tWHIxTGFiemxTaWxRbzQ4WlBDU1dTVTRmZ3p6UUtqOHZvWGpWclJxODB4bVkzZ2RmSlRWcmtNNllkN3BETWtGSG5zYUtVbG43bHRmWHpYUFZZVUlQbUNaQVBhNWZ0THlMa2NLTVBRMGdNN19sOHVjRmJwMW9HOS14cGg0NjRCeDgz?oc=5",
@@ -444,79 +449,7 @@
       "published": "2026-12-23T22:15:00+00:00"
     },
     {
-      "n": 18,
-      "title": "Aurora Cannabis shareholders approve Organigram acquisition deal",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYjc4TUFLZFJrT1c5UjhlemFvTnNhZmtJeWRBQzJaTzdCbXJZbHRFNGxjdVl5ekpNSnlLYkFaQkdxcGsyOU5IRTZLTWRLWlpUZy1USDBoS1J2d1ZUbHVfQ0tXV0Q5NUZDRndiMk9NWUdZalBEcndBNnltVDc1aXhWUHlwaTlfNnNyYWpXd1RqQlBORDR3cnVIZ05rNW9DT3dIeFc2UVAydjR6WVdaWHJpY1BRclIxN1lLMXFwZ19GdjQ?oc=5",
-      "snippet": "StreetInsider",
-      "published": "2026-12-23T21:41:20+00:00"
-    },
-    {
-      "n": 19,
-      "title": "Organigram announces shareholder approval of its acquisition of Aurora Cannabis",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSUdlRGJiNWROWjItN0pSNDA2dnJJVEh3UnBoQkJUdV85Z0hkUmtrUWhtOW9uUnRnY0V1ZzZ3TFJ3eXAzUEE0UWNtcGk2ZHU2QkM3TnRxWDJaQ1JRcmFfeVJZOFBVX1JwTjJtcWpxUFVGV0tpSWY4Ml9GSWJncmlxc3FFZXZZTDVWSjZrSklMVjU2MTF2MG1rLTF1dlZkbjRxRTVoYVhIYWxlM2gySlZ1U2RpU29HcUtucTZXekZxdjZyZ1duRFZiUA?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-23T21:40:19+00:00"
-    },
-    {
-      "n": 20,
-      "title": "Aurora Cannabis Inc. (ACB) Shareholders Approve Organigram Acquisition",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU3JoaEtKYkJ2dVdETjVRZ0JReFh3WlhTb05ZR3NDVjJXNzZEYVBfNE0zRHNWeGVYb3ByVnRlUDRJQmh2MTl2cHdQNWVMNTdDZ1I2YXdLaG9zdmtVeVM4MU9ycEJBV3JsWDZNRDBvOEJ1dXVkbml5WmdiSWJQUTAyT1puTWVsS3ViWjBVWmZOaEROWFZObWtVMllROVNiUlExQXJPVUYybzkxOC1LR0lEOFN5bDFpTmI4NUhud1pVVm5RdmtNT1pScg?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-23T21:30:00+00:00"
-    },
-    {
       "n": 21,
-      "title": "Organigram acquisition of Aurora Cannabis backed by ISS, Glass Lewis",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVlhfbGxUdmVSb3BzdktkN0t6YTdxX0t1NmxuZUlVVEs3TVhyZ19HTzV2cVVOc3JhRHZyNlE0d2hOS2ZrUkFDNlN0NTJ2WjA2ZV9jdm1mZDBsY1l4QktSUUV5VURrQ21adVlZV0M2M0xCNGNPN2hhS2dkdTVnSmxIS1dWOFdHeEF2c21lMEtEQzdrVzlEbllxUG1VVE10RkVH?oc=5",
-      "snippet": "Seeking Alpha",
-      "published": "2026-12-11T00:37:34+00:00"
-    },
-    {
-      "n": 22,
-      "title": "Organigram Global Receives Clearance From German Regulatory Authority for Acquisition of Aurora",
-      "source": "Cannabis Business Times",
-      "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPb25wRHhSbmp0WVh0bHpzemNFNncydnUxbGZMcWlzT2lJbmZ0Q0dxRm1BbEtYQUpCRU5iSVN2dmlCZ3lkN3RuSFpHXzdFZXZ6MVU0OEtoOWkzMmY3cHhTaTlwX1pRR3N4bkw4MEhsOWJOUTd6N1N3dVdfZkY5NjFiREt5czJaTUFidVJJQjJzcDRScWZuc1dlSktobVo3TVpYZXJOaE1MTFlXQjJZeVEwakYyQy1Kbm8wUndPc0J5eVEyNS1GVGtweDczM1dQczlkTDNjckZCUzBYMWg3UXBmbEJCMlBjNkpGdFE3eGJnVGtuamJ3VWJLV2wtMS1iTE9FY1Y5OFFJU1dfMG9kcnMwdkt5RFVLeEIxWlRiTjlFWDIwNmUyTVE?oc=5",
-      "snippet": "Cannabis Business Times",
-      "published": "2026-12-07T23:45:58+00:00"
-    },
-    {
-      "n": 23,
-      "title": "Aurora Cannabis climbs 8% as shareholders approve Organigram acquisition (ACB)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPanc0YlJjRUcyWXBQWUxQOGVFVEhrdm1UWE9fbHlBeWZSNjd0VUJLUWpGUjlMYzJQSHZxeWZ5clRLQ3NKZThCTDg2MnctaXRMX2Fpa0hPbUQwSnFPVW5wMlhwUEc3alZhWlFFYml6anVnb18tZ0hWLWxNdHE2WGFhMVZvZ0J0Y180LXJNY1RDUFVqeXNQalVyNW9jUGxmVTVKUUxwdVhxWnpOWUhaZjViRkU0LUFKMk0y?oc=5",
-      "snippet": "Seeking Alpha",
-      "published": "2026-12-24T17:09:27+00:00"
-    },
-    {
-      "n": 24,
-      "title": "Narmada Macplast Calls 16 January EGM for VFPL Acquisition",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeWpITWlCckRlVHJ4Ql9fZkJ2QzdSd05aN3lmSlhJYVlYaFdoQkRNZFkxZE9EWm9PUHctckxHMFRQWmdmYmtmMGtHcTlaMnpzd0NzR0lLNXBQc3h4QnhQX3IyUlBaRW9ybHoyMmpxeVdlbGFBU0lTNkVpc3FxeVdWSkp5N1NQTjdlTTVMUQ?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-24T13:35:40+00:00"
-    },
-    {
-      "n": 25,
-      "title": "Narmada Macplast proposes Rs 276 crore VFPL acquisition",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZlRrejZWQ3pOYThSX2RDcmlabWlCeHZCQWNqMWY1cEU4a3h2YXotZVRTSGxDNEozbHNEcmdQYXNzSEZGWWpCajYyRDJoaENucVhsVXR4MjZOV2RQdVAyOThfYk9kWDJmbC1zZ0hxZFFFMzB4S3VObFMzZHBvUFlRbWM3ZlJHRUZYbWwyZ3M0ODY5UWthQW1J?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-23T15:51:14+00:00"
-    },
-    {
-      "n": 26,
-      "title": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmFNZFhCaW0wNnIwY3FUUnhOQWIwTUYtQ3NnN0VXdDBTOFlUN0dhTHE5eVRtMWRWckJScE9KQ3pJLURFc0hEY05lcy1scGFmSVhVVEozc1JqaVZGc0RXV1BKYzJ1WFZqLXpxb3lhMi1EWUFVRXRGVkJ2ZHA1aTRtU2laRmtURktBZVk0YnhWakxrTmJpVmV3SWxKQVhaSFptaHdKOW5udG9NYXh4VUxZQXZuVk9aWXVUQW1fSGZTdVZ0bEptVzhMZ0M0WWd5UQ?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-24T17:13:00+00:00"
-    },
-    {
-      "n": 27,
       "title": "Quarterhill Completes Acquisition of Conduent Tolling Business, Targets Over $400 Million in Annual Revenue",
       "source": "kalkine.ca",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQUFSY0dpd285RWFlcDlPdUZ5R0dhaHNzcmRBT1MzX1VhTFhIQmU1Q25ZMkNYdURlcGFmTnlXQ092LVBqZkdpSEpDYnEtRS15YXpsdGkxa3dhdDFTM09VTGJtLU5Kc3BwVmdnU1dmZmlxaUdYWjJLUGFfNFdEZGhPSjVEWlNIWVNKV0ZHMGxJbXU0aExaYXpGY1NBNDZwLVk5YktJdHJjMU1obzk5VVU1T2dtWUxCT284aFc0cjFVTmphZ1Znd2JCUlo2eGszcHJnRmxVcEQ1ZXNjV28?oc=5",
@@ -524,124 +457,124 @@
       "published": "2026-12-24T17:13:00+00:00"
     },
     {
-      "n": 28,
-      "title": "Niks Technology invests ₹15 crore in subsidiary Dev Satya Infra",
-      "source": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUDEydy1hMmFINHlaVlg1X3FpeExsaWRNanJudUZPM05STkgwN3lJdjBIV3IwdjhRNmZhT1Y4SkVWTGNQRFNfS1NsVlJWU09QTVNPRUVrcjJ2cGhLV3F4VHZCVl9jZEdyY05IQk03Y0ZXd2xRT1N5ZUVmbHU4NUh2SHpKTmxLUm1veHlOYXdpQ0VTRU9ZZXhERG15WDB3WGN3dnhKUnZBdmxOeVZvRlpiZG5iajM4LXNZeGlWN21fa193UGs?oc=5",
-      "snippet": "scanx.trade",
-      "published": "2026-12-24T15:28:46+00:00"
+      "n": 22,
+      "title": "Quarterhill Completes Acquisition of Conduent Tolling Business, Targets $400M+ Annual Revenue",
+      "source": "kalkine.ca",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNFo2YV92LUx3Y2pIem9MTHlCbm9FQlUxc1pwWjRWc2IxaTktQkIwaENWbUVKdkJILTdyRUxvVlh3TmJEZ0RFdTdCNkxKRHl2VnlxTi1JQ24tU2ZEUTlXaGl0WVJoY2ZQdjcydDlZWUppMVpmVTh6N29PZzJULVE4MXc2ZVdVSUp3M0dYMF9tZ2JlMnEzSENFbVUtT0FvbFZzU0p5bjBvTlkwY1FEQW1LZ2RIbUFMekdCazAwOE1rdWVDVUJKcGpR?oc=5",
+      "snippet": "kalkine.ca",
+      "published": "2026-12-24T17:13:00+00:00"
     },
     {
-      "n": 29,
-      "title": "CESC Limited closes 1.4 GWp ReNew deal after delays",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcUFKQ2NFUXlMQU1KNnYyQTJJZVJBSi1BeElGcGJZZDc5VzJSSzR0dDdGbXZvcm91MEFMOG9TR2dXc3VPTndkNlIxREJVbG9KSEdrQ29TTTlwd3Z5WmVWUHNiNVN1QVJxQXJhOFZEZEJfVFFCMDVoVFV0MXExVTloNVdBcGVKbGRGNjA2cU9iZ05lVG5Zc1E?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-24T15:23:22+00:00"
-    },
-    {
-      "n": 30,
-      "title": "Belrise Industries' AE Group deal is its largest acquisition",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzNJY1JVM0VnUUdVWF9HdW5mOU9BUnhhVEVIY1NMRXNfSHBGRnZGeDBEMWdyWGlIWFhjZzJ4WUJNWUNfUVF3UXM3cGVLZnpldGlncnVGbnM5S19SU2dFYjJkTjVLaUpzTC1CZEVSLXhnbm5SbkxWZWtrR1RBa01QSUt6ZEc3X2oxZTViMlFPOGotd2VRMWhn?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-18T11:03:37+00:00"
-    },
-    {
-      "n": 31,
-      "title": "Crystal Crop Protection Limited Completes FMC India Acquisition",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNY2RRdHBnalR4NDh1Y0xqZmpCTm9jQlF0WXlZRXh4bDJIcXFwalU1OUlvMzJhemtiX3I3d0l5ZW9IblVpZ0tXRHF3RGI2bjJSNWFHa2RtQWxQSHZXOWx6M08yWndiZExyVktPRGxpdk5hQ09PQmxzeER3dTZWaENPTHpR?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-21T14:47:37+00:00"
-    },
-    {
-      "n": 32,
-      "title": "Samvardhana Motherson International Completes RCPL Acquisition",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlhTd1U5d3g1N1hlNU0tN1ZLSTBRYnJxMDFncUdYNkJjSGZqb01kSlpUdU5jRnRNcmRJbTBwdDRQczJNSVF3bmh6OWJhT3VoTU1xV01qNkxvR2xlX3ZjVE1XNTZZT0tfNldSck9yTGVFQ3ZCVmlsNHFlLVE0SkVzZ1d1Mm04WFNqVHBSV0ln?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-23T16:17:04+00:00"
-    },
-    {
-      "n": 33,
-      "title": "Belrise Industries Limited Signs Deal for Spanish Aerospace Group",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTlsRnotYnUwanN4UEpVUWJoai1RR3ZzMVoxeXI1TEx2VkNSMjlkSmNYTkxaZjc0bXYzX2dYcEo2cWx5dHE5eW51WWxETFNIdGtESVpyRmllX08tRzgzbHE0TVliYm00QWF5ZlZGcllLTndZdnF0eE9jemRidVRjTVc1eW5MTzZmQW5mag?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-18T10:35:21+00:00"
-    },
-    {
-      "n": 34,
-      "title": "Samvardhana Motherson Announces IMI and Akebono Acquisitions",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUUIxSEVWOUFGQTlYLUdGQ0Y5Vm5UeTVoMXpkSEhyN292ZnoxNFRMY3F5b24ySFcteEZaTXlhUm5qaUJ0bmlXa1dyM3l3eTNVc3p3TF9wWWNuUV8yMVU1RVFBZ3BKLW5WOUdqUFdmZjBpTFBrLTlHY2lCZUc3YmZMTllhRmd0bUpV?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-16T06:25:44+00:00"
-    },
-    {
-      "n": 35,
-      "title": "Nissan restarts Honda merger talks after burning $3.1bn in cash",
-      "source": "The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lTHlrS2hhdGtHOVU1eGpSbUl3eFlRZFNsWDcxdDMzM0Q5cy1GUm1KUG1lSHIyNndiTFc3eGlaMU1lVkVzcDJKa1prZy1haDV1amlkaDdGb280U1FwU3dUdDVyckhuS3YtYUxQX29wcUduYjd3RE9fVjBUMVZ5REE?oc=5",
-      "snippet": "The Next Web",
-      "published": "2026-12-24T15:45:19+00:00"
-    },
-    {
-      "n": 36,
-      "title": "Saipem and Subsea 7 backers extend merger pact into 2027",
-      "source": "Splash247",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRXF0cDVxdnJuWC1LeTJYaFFpRjZYTDU5N1VtSjRVODNpTnRIb2hlMXI3Qm9qYW9BTVdhYWtWTGlUS0VqbTZmV2stcldFRkltOS03SVdsaFgzRUdhZU1CMi1aYXRyX1ptR2Y4QTE0Q0xJVTQ4dnF4Z2pVZjdTaG00V1JmZE1zZw?oc=5",
-      "snippet": "Splash247",
-      "published": "2026-12-24T15:43:50+00:00"
-    },
-    {
-      "n": 37,
-      "title": "DoorDash risks a $1.25bn fee as US digs into its Instacart deal",
-      "source": "The Next Web",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZ3F4N19PQ2dHTHdaWVZLYUktWW9TNE9FZ3ZiTHlLUnZoSkNab1RiR3VVaXg0OFNtMVVDUFJnQ29sVEFfc1ZpcWQxbHl1RHpPS1V0eFpZMk50VndidzlaeW9wT0c3WXFSbDVOWkV2M2NZQS0xUmMtaTV1MGx0d19zV0plTWNrSzN6X0xz?oc=5",
-      "snippet": "The Next Web",
-      "published": "2026-12-24T15:35:19+00:00"
-    },
-    {
-      "n": 38,
-      "title": "The buyout deal will take Penske Automotive private and trigger millions in payouts for some local executives and members of the company's board. See link below ⬇️\n\n📸 Mandi Wright, Detroit Free Press",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNXB4anhIajdvamp4X1NLS1BxYUhnS2pqU01ZUnZvdUNZZnVtZVdKWDQxSWk1MTNqYk5sYUQ5V2VPS3doRVhNQlNYX1JfRkstRmRadHY4cUVHeHBpUmVwd3VwRGloUnNOV3N2TlhYajhFOTdIQmlGbG5IclVSczlWU0N1dGlPY3ZjazFnQ09tb2ZJalNUNm9qVDIzU1NBcndyRFRRSzlpcHpyLVJ1cTZxZzhvMzdxLWFEamNiVS0taV9pUm1qcXV6anU1X2RORkYybVlMYnNKTUhHZ3NBdnRnVw?oc=5",
-      "snippet": "The buyout deal will take Penske Automotive private and trigger millions in payouts for some local executives and members of the company's board. See link below ⬇️ 📸 Mandi Wright, Detroit Free Press Facebook",
-      "published": "2026-12-24T15:30:08+00:00"
-    },
-    {
-      "n": 39,
-      "title": "OXIO-Movistar Deal, Queretaro Data Centers: The Week in Tech",
-      "source": "Mexico Business News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0ZxYkhiYldWMldqY3hWS3VUaHk1Rjc5RGUydWU3OUNDelVJR1Y1ZmtoOXhGY2dwM1hMeDZlNE1LSGV6ZmxTajNTT3lwNTNnVjk3cnVOaFkyS25FdmdrMHVZSjQtMXd0bDJZZVVZQVFMTXdaaVdnaC13ZkdVMFE4QXRTd1ItVXJzcEthZVdwb3hDWHM?oc=5",
-      "snippet": "Mexico Business News",
-      "published": "2026-12-24T14:01:23+00:00"
-    },
-    {
-      "n": 40,
-      "title": "4 Media Stocks That Are Worth Buying in a Prospering Industry",
+      "n": 23,
+      "title": "Quarterhill Completes Acquisition of Conduent Tolling Solutions Business",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnN4ekxiSkJhSWdGSlJNaXpnWndLVUpTZ3JxZklBOXlrR1Q1bm9FaFdVNEdjZENfUG9SUHpOa19OYndsTVZ1clpSRG1udkRfQVpfVzAyUkhWV2pNdGdldG9oaUNIeHZuaHRDOG9hVVNxdC0wUllsN1dETWEyZzZDT0F1bHI3bnEwR1JvX2ljQlY1NktJTWJyQjBFSFF4QS10MzJQRGxKRDFmX2gzT0lsQkNWN3FwbHdW?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVmFNZFhCaW0wNnIwY3FUUnhOQWIwTUYtQ3NnN0VXdDBTOFlUN0dhTHE5eVRtMWRWckJScE9KQ3pJLURFc0hEY05lcy1scGFmSVhVVEozc1JqaVZGc0RXV1BKYzJ1WFZqLXpxb3lhMi1EWUFVRXRGVkJ2ZHA1aTRtU2laRmtURktBZVk0YnhWakxrTmJpVmV3SWxKQVhaSFptaHdKOW5udG9NYXh4VUxZQXZuVk9aWXVUQW1fSGZTdVZ0bEptVzhMZ0M0WWd5UQ?oc=5",
       "snippet": "TradingView",
-      "published": "2026-12-24T13:08:00+00:00"
+      "published": "2026-12-24T17:13:00+00:00"
     },
     {
-      "n": 41,
+      "n": 24,
+      "title": "M&A: Williams Agrees to Buy Momentum Midstream for $5.5 Billion",
+      "source": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaHh5Rkhxdmw3U0lqSFJyQll3NTRmR1gzR2J6M2pxeHhCckRCOWlsdWdHRHdCRDlUZHk2bURFb3RiVXhWOVF0el93andESkVKUkVfZ2V4SUE2QXg0bVdOakxsWWJPRVY3Vkc3dnlzT0FHWGdBaVVrVmJ4VEdFWWFTNXpZb0xVQVhicVl6ZnY4LXRHZw?oc=5",
+      "snippet": "EnergyNow.com",
+      "published": "2026-12-24T16:26:31+00:00"
+    },
+    {
+      "n": 25,
       "title": "IN TALKS: Williams in Talks on $5.5 Billion Deal for Momentum Midstream – Report",
       "source": "EnergyNow.com",
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSHpBam9nR19ndUxwZi1NSFo3LU5FSWNMc2MxenRSR05WY0hhWEVVcENMU2lzemUydDhtM0pXVS1vVVQyWV9hUldzWVgtR2dlQ2M3MEJCaVRJUDVsRmJrX2daVENPUVdpVnpJWE02WDRQRVRJR0t2MEwwN202dTFhMElxOXB1YXlxZkxSZnlRZnU1alRLdS1OOFhFN3FKS2Y5cWpWRjdJbU56TGc?oc=5",
       "snippet": "EnergyNow.com",
-      "published": "2026-12-24T11:45:07+00:00"
+      "published": "2026-12-24T15:45:26+00:00"
     },
     {
-      "n": 42,
-      "title": "Nissan revives Honda merger talks, Financial Times reports",
-      "source": "CBT News",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zS1JQOHdWWW5kQ0sxbXBQRVAtUEpCWC1CekpYVjFnaXZfVzBzcl8wZzM2V3plNUpBT25kb2lqTjB0T29iNlRCME9nOUoxbkNsUUoxUzNQbGtmYXdmdTduR0VXVHQxT3JzVUE?oc=5",
-      "snippet": "CBT News",
-      "published": "2026-12-24T11:23:40+00:00"
+      "n": 26,
+      "title": "Aditya Birla Group completes Sprng Energy acquisition from Shell: Inside the ₹17,200 cr deal; what did leadership say?",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUlF5NE5HR0dPM0ZhOEpwWUt1SU5lZy01TE5wd09oSk9fWlBFeDUwQ0FmeHFGSTdRMnJneDhEWjRlVjFLeF92M0pZNkswNUlKQkdRQWtsM0E4Y0FtWnBhcldwTFNjQ2FUWUtHOG40ZG5FdHh1d1AtY3JyRjg4QVhxeURFZVVWS2xnRS10QzR4a2xOWEw2OGZoVGJqSll0Z0Nyc3VoQXd4WDZoZkpZLUR1UDFZU3RKUUFuQVRybDVocTVJNDJTUGZTSVdNNzUtcUhOMmRNUEFvX24xdXZ2S2UzVlN0YWxYdWwybldhMXlRd1Z1d203OUZ5WVo4U0xyMG0zRDA0edIBigJBVV95cUxPZUFWUHNPVzJjRFFpa21SR1E3T0o3ZEpGcU1nRFRtTklEdVA2QWpHaXNHVEQ0a3VEREp6bGlhOGVrQTN6cy15NmlLV2Y2a3luYXJRYTZSNUhmZldJRHFuV0QxSUczSlYxeXZmWDZhTnVYTkE3akx3amJSQVRBemdDVWViNlprTHRlRTlsSndrQmNrRnVDZ1QxVzdYMm9HSWM3cHRJR09UNlVETUhwZzUxOXdmZklQYUdXbjVDenBrT1hGbUVqeVZiLS00NEo2ZVVXbGNJNmVHSHRkOGUtTHowY280UExqRGJhTmxzRnpDWnM2VzJVYUlvQzZUWXVHR0dPMVRHNWZxSGtqUQ?oc=5",
+      "snippet": "Livemint",
+      "published": "2026-12-25T11:06:56+00:00"
+    },
+    {
+      "n": 27,
+      "title": "Grasim Industries acquires 1.94 crore Aditya Birla Capital shares for ₹799.07 crore",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1lOeDJYUFpzMlVmVTRpMlJoWV9pMHVGMVVsODU3dGViMTEtaE9ONG9fX010ckppeGUtekE3NHM5TTVjWUJ3MUg2UXdlWUhWZEQxeWxJek1ZczdnOXcydEQtWnlrVHVUa3RpVFhRR2NBYmdFa2o3VTVhUnlBSVlrU1h6cmc2UlVLWFBWVDJMNVRqU1pfV0tBNjVoeVNNblBhMVAyaEtVblV6dTg2SUFWLW42Mi0wN2hlSXMtdW1aSlprck1v?oc=5",
+      "snippet": "scanx.trade",
+      "published": "2026-11-30T11:00:32+00:00"
+    },
+    {
+      "n": 28,
+      "title": "Grasim Industries acquires 0.71% additional stake in Aditya Birla Capital in Rs 799 crore-block deal",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRUdJNzBCaGNOSWpDbnVlNmtXMEdvcl9FbHJpWE9NZHRKWGJmeGJCLUREZUhOc2V6bFNqeXFGMlZxaGRabk9VMjJFOThNMkw1RTVzaHdxeG14UnBSVGpmbk5PRVFMaDFNMVJmS1ZBbEpSLUVFbnZxOEdKejYyMlUzSW0yOFVBZXY0MEVlOHJKVnhld1FHUnZFR3hPTEVtcDhaNG83d0F4TnB0YmZ3NlVwelh3eVc0UWpMbUFOVS1VTlo3Y1czQjJqZkRzck5rbjdoX05pdnVicVdZZjl1TVJUV0MwWllYbGZvbDVqMGZ5c19SdDhZWFZj0gH8AUFVX3lxTFA3V2JkaXJEdlZScXF5Q3lXUWV5VmpxeDhzRnNEdVRqdjFvck5IT2xMb2I2R1dUbEJLXy0wNFpBVGMwOFRsRlVOOHlCR3FKalcxcEJZMWdPY2RNSTEzRUN3Z0ZaM3pvY2p3RTdybFFmdlp3U2pSenNKcnlPTDlHYmNVbmw2bi1lN0Nocm9iMHoxclVTRnQ2cWpRYmpfVU1hM0YxeG5zNXp3aGIweXJfWWxOU2taUHJ2bEJ1Y2ZVNXJ5WFFfUlR5TkpyN1R0bWdyelItcFhYZERJWWdwbzFySldha2R1SHRGNVpLUVNKQUtoZjVmeldpQ25Dc1dxOQ?oc=5",
+      "snippet": "Moneycontrol.com",
+      "published": "2026-11-30T12:12:27+00:00"
+    },
+    {
+      "n": 29,
+      "title": "S-400, F-35, CAATSA talks with US at 'important stage': Turkish official",
+      "source": "Türkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbm1pd0pHUldRRFZKWmxVV3RNNEJ1aDFObVc5NXc4TGpzS2psOG1pT0N6YW5vMkxhTXM3VFF0dm9qZ0x5c1g0OTdPWm9mcllWRWtxdVZ3clp5M08zbkJnSy13WHprWEh5UExiTW5HYnNzbUdBUU1rRHhKRk03cmFEcHBLZjNac1VBOGJfdGxXd1RLaEpNaENkNmRQT0JRQlNmRmtCNTZnMFhYdGFOWkFKdA?oc=5",
+      "snippet": "Türkiye Today",
+      "published": "2026-12-25T14:28:18+00:00"
+    },
+    {
+      "n": 30,
+      "title": "Mexico's Wires And Cables Market Insights, Future Outlook",
+      "source": "Spherical Insights",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVDd2SEVMSDdTaVN1TDB3Zk11S0ZJOFRGbVZlRm1kMUJxdnRwU0xSNUQzQ3ZYNnFaaFpDSDB2XzRlYkxtaHRjNkJueVU2ZUVDRFNUZHZKWEZqRFlJSWx1OVlLZmhxZXFMTDdpMFd0Ym96VnExcktuaEhxQjZnTGc3VFg5ck9pdEdRQXZKblF0X0hSaUpaR1NsQlR1RmxETEV4OGdHTFlHOE5MSERRWHp2dzVuU0ZaejVmSWUyMlFtQUtpX2RmY0ZoQ25JbGdjRmQ3X0g1ZHVBQjRkTlhZQ1pWR2dUWEtBOFp3ZDBvb2drd0lvYWdLbF9ZZGpCUF8xdmJybTZIZGtsbm52R211dnNZTFp3?oc=5",
+      "snippet": "Spherical Insights",
+      "published": "2026-12-25T12:38:58+00:00"
+    },
+    {
+      "n": 31,
+      "title": "Why did NVIDIA’s attempted acquisition of Arm Ltd. fail?",
+      "source": "Britannica",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWDFFM3U0bjRIWGRIRFZTRFJBa0QxR3pJMEpzMWpPSlFQZ1FOcWRXVjBwLXJ3VW5Qd3FHYnc0X1Z0QmhETzRmWnpGdzJzRFFZUUlpdEF0TzdLdmVvU1drTDl4QU1DXzNnbDNuRGFGeWVQRklOTVhKWUstX1p4M3otOEVyeVh5VndwWTZLT0hWMmkwQ28?oc=5",
+      "snippet": "Britannica",
+      "published": "2026-12-25T11:31:47+00:00"
+    },
+    {
+      "n": 32,
+      "title": "Safran agrees to buy Triumph Geared Solutions in $570 million deal",
+      "source": "PrimeXBT",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3Z4S242bGRnWUZNZXVCejZwZy1FWXFFV0N4WWFmNFM3R2JWc3h0UWhVejFGM0loSmJ2eW1lVmJ4ZVZreHFGaXhIbkV5MUstNFpGM1h6bUxfQ2QwOXR1M2NPRFZ5bUsyemQ4N3JEOXJBVDhjT3dOTkdwRzBPa25zTGJ6OVpwaUI2eFAtS3BiYTlQM2dUT2xJ?oc=5",
+      "snippet": "PrimeXBT",
+      "published": "2026-12-25T10:02:00+00:00"
+    },
+    {
+      "n": 33,
+      "title": "'Very difficult' Miami talks: US-China trade truce that nearly unraveled",
+      "source": "The Korea Times",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTnAzNHBTaWFwcG5TcGpnTjZDSFhLd2hhRGNyN2YxZ2xkZTlNWHpKR2lnWi1FRWNUYzNpdmVzTU8tNGk0VzVySjV1clppVFpfU2xxSXFOTzBTWC1UXzM4MERkZW1JRTRVeUswNzJzTEdWOU5sc29KR2VVc0tCYU9GVmFuTktLdXRvYU11cXdaeW5rRUNPakZWWXdKTWdrdUNOYU9wd20yTWZPUjRHX0lISFZod9IBuAFBVV95cUxQdnd5QmJ5SXFGdjMydUdnZENjTHdIdmZXTkl5am1hMUYwWnAtVTlTaVhkbmVqN29uWGlZMUZodC1pYVFza2RPNjVFUDR4WV9JbHdEMWVyUXYzX0QtYjZ5M0FpYnpxa2JFM2tTRV9VNVdOTHdrRE5pQ0RUdDhyelBSamlsU01xeEFaLU9LQ0tkMWNjTzhGR2FYaGpkODdoRnpaLTlVbWZRZmI0Q2VfVHVLbmx5eE1zeDZW?oc=5",
+      "snippet": "The Korea Times",
+      "published": "2026-12-25T08:44:03+00:00"
+    },
+    {
+      "n": 34,
+      "title": "Trio Mercantile approves ₹86.81 crore share swap for Super Industries stake",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVkFncnNZVmpFdkVsMGNzcVNnOEpReGNGOENJX3BoZU1fU3BiYnZNRlpJTUhka1pfcWJDMHJOY2g0a1N1NlFUREZmeWU2TldRWmo0VG9LYlBIbzFlR0wxYS1DdHlxd2tMNU5pSVI1eG8ySHZpSjJrV0s4Tk1lWWhIUHBHQVhmdWExUFhoeGh0SzZpTnNsQ2NGS3RPTGRfS3pBZm1kMzhhUm1pdGdkSm9JSldSZDhjTF9jQnk0NnFUSXd5dnc3SXc?oc=5",
+      "snippet": "scanx.trade",
+      "published": "2026-12-25T07:42:56+00:00"
+    },
+    {
+      "n": 35,
+      "title": "Honda, Nissan eye capital tie-up, possible integration",
+      "source": "Aju Press",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TNzltemozdjZMUHRpd0lLWWU0a1RPOTkxeEpyNW9RRkhDanFWQ1pTdXM2X2ZKUjRoWWRYSElBT0lOY0d5ZFU0WHJ6bkZrc1FZeXdoRXhrWFh0WTg?oc=5",
+      "snippet": "Aju Press",
+      "published": "2026-12-25T05:28:57+00:00"
+    },
+    {
+      "n": 36,
+      "title": "China's Elegant Home-Tech Hits Limit-Up for Fourth Time in Five Days on CNY 600 Million Cross-Industry Acquisition That Draws Regulatory Scrutiny",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGazJSR19fLVVhUU5Vbmd6N3JmRWpMbWozUHpqTU9UT2hVME92UlFuTlAtejg5bmpuU3Vzejdobk1BZHhXOGJrS0pxOFBiMk1hMDBfQU1PN21MMkhETnhQV2VjTGV4SEMxQUVsM0lmWUd1Z1FIZXc?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-25T03:55:00+00:00"
     }
   ],
   "cited": [
@@ -653,9 +586,13 @@
     6,
     7,
     8,
+    9,
+    10,
+    11,
+    12,
     13,
+    14,
     15,
-    16,
     17,
     18,
     19,
@@ -670,66 +607,96 @@
     28,
     29,
     30,
-    31,
-    32,
-    35,
-    36,
-    37
+    31
   ],
-  "invalid_citations": [
-    1
-  ],
-  "example_prompt": "Deal: Ares and XPLR Infrastructure.\nStage: Announced.\n\nHeadlines:\n[1] Yahoo Finance, Dec 24 11:56 AM ET: XPLR Infrastructure Soars 97% on All-Cash $11-a-Unit Ares Buyout\n    Yahoo Finance\n[2] BigGo Finance, Dec 24 11:25 AM ET: XPLR Infrastructure Units Nearly Double as Ares Agrees to $11-a-Unit Buyout\n    BigGo Finance\n[3] TradingView, Dec 24 10:31 AM ET: XPLR to Buy Ares\n    TradingView\n[4] Securities.io, Dec 24 07:49 AM ET: Ares to Take XPLR Infrastructure Private in $11.00 Cash Buyout\n    Securities.io\n[5] PR Newswire, Dec 24 07:30 AM ET: XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash\n    PR Newswire\n\nWrite the subheading and sentences.",
+  "invalid_citations": [],
+  "example_prompt": "Deal: Ares and XPLR Infrastructure.\nStage: Announced.\n\nHeadlines:\n[1] energynews.pro, Dec 25 09:35 AM ET: Ares offers $11 per unit to take XPLR Infrastructure private\n    energynews.pro\n[2] PrimeXBT, Dec 24 09:02 AM ET: XPLR Infrastructure units surge as Ares agrees to buy public units for $11 each in cash\n    PrimeXBT\n[3] Securities.io, Dec 24 07:49 AM ET: Ares to Take XPLR Infrastructure Private in $11.00 Cash Buyout\n    Securities.io\n[4] PR Newswire, Dec 24 07:30 AM ET: XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash\n    PR Newswire\n[5] Yahoo Finance, Dec 24 11:56 AM ET: XPLR Infrastructure Soars 97% on All-Cash $11-a-Unit Ares Buyout\n    Yahoo Finance\n[6] BigGo Finance, Dec 24 11:25 AM ET: XPLR Infrastructure Units Nearly Double as Ares Agrees to $11-a-Unit Buyout\n    BigGo Finance\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
       "deal": "Ares / XPLR Infrastructure",
       "query": "Ares XPLR Infrastructure acquisition merger deal",
       "hits": [
         {
-          "n": 5,
+          "n": 4,
           "similarity": 0.84
         },
         {
-          "n": 4,
+          "n": 3,
           "similarity": 0.819
         },
         {
-          "n": 1,
+          "n": 5,
           "similarity": 0.805
         },
         {
-          "n": 2,
+          "n": 6,
           "similarity": 0.799
+        },
+        {
+          "n": 1,
+          "similarity": 0.762
+        },
+        {
+          "n": 2,
+          "similarity": 0.742
         }
       ]
     },
     {
-      "deal": "Altria / Imperial",
-      "query": "Altria Imperial acquisition merger deal",
+      "deal": "Haveli / BigCommerce",
+      "query": "Haveli BigCommerce acquisition merger deal",
       "hits": [
         {
+          "n": 8,
+          "similarity": 0.809
+        },
+        {
+          "n": 7,
+          "similarity": 0.807
+        }
+      ]
+    },
+    {
+      "deal": "Centerspace / Independence Realty Trust",
+      "query": "Centerspace Independence Realty Trust acquisition merger deal",
+      "hits": [
+        {
+          "n": 9,
+          "similarity": 0.84
+        },
+        {
           "n": 10,
-          "similarity": 0.792
-        },
-        {
-          "n": 11,
-          "similarity": 0.777
-        },
-        {
-          "n": 12,
-          "similarity": 0.774
-        },
+          "similarity": 0.798
+        }
+      ]
+    },
+    {
+      "deal": "Japan Tobacco / Imperial Brands",
+      "query": "Japan Tobacco Imperial Brands acquisition merger deal",
+      "hits": [
         {
           "n": 13,
-          "similarity": 0.772
-        },
-        {
-          "n": 6,
-          "similarity": 0.77
+          "similarity": 0.809
         },
         {
           "n": 14,
-          "similarity": 0.77
+          "similarity": 0.807
+        },
+        {
+          "n": 15,
+          "similarity": 0.807
+        },
+        {
+          "n": 12,
+          "similarity": 0.804
+        },
+        {
+          "n": 16,
+          "similarity": 0.802
+        },
+        {
+          "n": 17,
+          "similarity": 0.801
         }
       ]
     },
@@ -738,123 +705,75 @@
       "query": "Haveli Commerce acquisition merger deal",
       "hits": [
         {
-          "n": 17,
+          "n": 20,
           "similarity": 0.806
         },
         {
-          "n": 15,
+          "n": 18,
           "similarity": 0.781
         },
         {
-          "n": 16,
+          "n": 19,
           "similarity": 0.763
         }
       ]
     },
     {
-      "deal": "Organigram / Aurora Cannabis",
-      "query": "Organigram Aurora Cannabis acquisition merger deal",
+      "deal": "Quarterhill / Conduent Tolling Business",
+      "query": "Quarterhill Conduent Tolling Business acquisition merger deal",
       "hits": [
         {
-          "n": 19,
-          "similarity": 0.852
-        },
-        {
-          "n": 18,
-          "similarity": 0.851
-        },
-        {
-          "n": 20,
-          "similarity": 0.813
-        },
-        {
-          "n": 21,
-          "similarity": 0.812
+          "n": 23,
+          "similarity": 0.872
         },
         {
           "n": 22,
-          "similarity": 0.811
+          "similarity": 0.863
         },
         {
-          "n": 23,
-          "similarity": 0.775
+          "n": 21,
+          "similarity": 0.861
         }
       ]
     },
     {
-      "deal": "Narmada Macplast / VFPL",
-      "query": "Narmada Macplast VFPL acquisition merger deal",
+      "deal": "Williams / Momentum Midstream",
+      "query": "Williams Momentum Midstream acquisition merger deal",
       "hits": [
         {
-          "n": 25,
-          "similarity": 0.848
+          "n": 24,
+          "similarity": 0.85
         },
         {
-          "n": 24,
-          "similarity": 0.786
+          "n": 25,
+          "similarity": 0.825
         }
       ]
     },
     {
-      "deal": "Quarterhill / Conduent Tolling Solutions Business",
-      "query": "Quarterhill Conduent Tolling Solutions Business acquisition merger deal",
+      "deal": "Aditya Birla Group / Sprng Energy",
+      "query": "Aditya Birla Group Sprng Energy acquisition merger deal",
       "hits": [
         {
           "n": 26,
-          "similarity": 0.889
+          "similarity": 0.898
         },
         {
           "n": 27,
-          "similarity": 0.845
-        }
-      ]
-    },
-    {
-      "deal": "Niks Technology / Dev Satya Infra",
-      "query": "Niks Technology Dev Satya Infra acquisition merger deal",
-      "hits": [
+          "similarity": 0.702
+        },
         {
           "n": 28,
-          "similarity": 0.854
-        }
-      ]
-    },
-    {
-      "deal": "Multibagg AI / CESC Limited",
-      "query": "Multibagg AI CESC Limited acquisition merger deal",
-      "hits": [
-        {
-          "n": 30,
-          "similarity": 0.731
-        },
-        {
-          "n": 29,
-          "similarity": 0.704
-        },
-        {
-          "n": 31,
-          "similarity": 0.701
-        },
-        {
-          "n": 32,
-          "similarity": 0.694
-        },
-        {
-          "n": 33,
-          "similarity": 0.694
-        },
-        {
-          "n": 34,
-          "similarity": 0.675
+          "similarity": 0.681
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 209,
-    "headlines_new": 101,
-    "index_size": 2488,
-    "deals_found": 32,
+    "headlines_fetched": 208,
+    "headlines_new": 84,
+    "index_size": 2461,
+    "deals_found": 41,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19
