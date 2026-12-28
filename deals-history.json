@@ -392,6 +392,13 @@
    "found": 41,
    "new": 5,
    "cumulative": 307
+  },
+  {
+   "date": "2026-12-28",
+   "shown": 8,
+   "found": 38,
+   "new": 6,
+   "cumulative": 312
   }
  ],
  "deals": {
@@ -2868,9 +2875,9 @@
    "acquirer": "First Majestic",
    "target": "Endeavour Silver",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16",
+   "last_seen": "2026-12-28",
    "stage": "Announced",
-   "value": "$2.6B",
+   "value": "$2.6 Billion",
    "usd": 2600000000.0
   },
   "goldman|anthropic": {
@@ -2994,8 +3001,10 @@
    "acquirer": "Werewolf Therapeutics",
    "target": "Ambros Therapeutics",
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "stage": "Announced"
+   "last_seen": "2026-12-28",
+   "stage": "Announced",
+   "value": "$150 Million",
+   "usd": 150000000.0
   },
   "capital one|cars com": {
    "acquirer": "Capital One",
@@ -3211,11 +3220,55 @@
    "first_seen": "2026-12-25",
    "last_seen": "2026-12-25",
    "stage": "Completed"
+  },
+  "unitedhealth|surgery partners": {
+   "acquirer": "UnitedHealth",
+   "target": "Surgery Partners",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "stage": "Announced"
+  },
+  "forafric global|al nasr": {
+   "acquirer": "Forafric Global",
+   "target": "AL NASR",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "stage": "Completed"
+  },
+  "ares management|xplr infrastructure": {
+   "acquirer": "Ares Management",
+   "target": "XPLR Infrastructure",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "stage": "Announced",
+   "value": "$11",
+   "usd": null
+  },
+  "eagle nuclear energy corp|noble plains": {
+   "acquirer": "Eagle Nuclear Energy Corp.",
+   "target": "Noble Plains",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "stage": "Announced"
+  },
+  "mimedx|sanara medtech": {
+   "acquirer": "MIMEDX",
+   "target": "Sanara MedTech",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "stage": "Completed"
+  },
+  "morguard|td asset management": {
+   "acquirer": "Morguard",
+   "target": "TD Asset Management",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "stage": "Completed"
   }
  },
  "totals": {
-  "deals": 307,
-  "with_usd_value": 153,
-  "usd": 1168232700000.0
+  "deals": 312,
+  "with_usd_value": 154,
+  "usd": 1168382700000.0
  }
 }
