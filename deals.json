@@ -1,19 +1,19 @@
 {
-  "date": "Monday, December 28",
-  "generated_at": "2026-12-28T21:37:28.969210+00:00",
+  "date": "Tuesday, December 29",
+  "generated_at": "2026-12-29T19:00:44.387644+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "UnitedHealth is bidding for Surgery Partners with a proposal that could be superior to a previous deal, as the health insurer makes an unsolicited takeover bid.",
+  "lede": "Proofpoint has completed its $6.3 billion acquisition of Varonis, creating one of the world's largest cybersecurity companies.",
   "deals": [
     {
-      "acquirer": "UnitedHealth",
-      "target": "Surgery Partners",
-      "value": "",
+      "acquirer": "Proofpoint",
+      "target": "Varonis",
+      "value": "$6.3 Billion",
       "pinned": false,
-      "stage": "Announced",
-      "articles": 9,
-      "outlets": 9,
-      "latest": "2026-12-28T16:02:53+00:00",
+      "stage": "Completed",
+      "articles": 4,
+      "outlets": 4,
+      "latest": "2026-12-29T07:27:00+00:00",
       "sources": [
         1,
         2,
@@ -21,170 +21,135 @@
         4,
         5,
         6,
-        7,
-        8
+        7
       ],
       "stripped": [],
-      "headline": "UnitedHealth and Surgery Partners",
-      "body": "UnitedHealth is bidding for Surgery Partners with a proposal that could be superior to a previous deal [1, 2, 7]. Surgery Partners has received an unsolicited takeover bid from UnitedHealth Group [3, 4, 6]. The deal is still in the early stages as Surgery Partners has not yet accepted or rejected the offer [1, 2, 7].",
+      "headline": "Proofpoint and Varonis Deal Completed",
+      "body": "Proofpoint has acquired Varonis for $6.3 billion [1, 2, 3]. The acquisition creates one of the world's largest cybersecurity companies [4]. Varonis shareholders have approved the acquisition after a challenge to the sale price [5]. The deal has been completed, with Proofpoint announcing its completion [6].",
       "found": [
         {
           "n": 1,
+          "acquirer": "Proofpoint",
+          "target": "Varonis",
+          "stage": "Completed"
+        },
+        {
+          "n": 2,
+          "acquirer": "Proofpoint",
+          "target": "Varonis",
+          "stage": "Completed"
+        },
+        {
+          "n": 3,
+          "acquirer": "Proofpoint",
+          "target": "Varonis",
+          "stage": "Completed"
+        },
+        {
+          "n": 4,
+          "acquirer": "Proofpoint",
+          "target": "Varonis",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "MiMedx",
+      "target": "Sanara MedTech",
+      "value": "$300M",
+      "pinned": false,
+      "stage": "Completed",
+      "articles": 4,
+      "outlets": 3,
+      "latest": "2026-12-29T01:37:00+00:00",
+      "sources": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "stripped": [],
+      "headline": "MiMedx and Sanara MedTech Deal",
+      "body": "MiMedx and Sanara MedTech have completed their deal [11, 10, 9]. The deal was announced on December 22, but the waiting period was terminated on the same day [12]. The acquisition was completed with $33 million in cash and stock [9].",
+      "found": [
+        {
+          "n": 8,
+          "acquirer": "MiMedx",
+          "target": "Sanara",
+          "stage": "Completed"
+        },
+        {
+          "n": 9,
+          "acquirer": "MiMedx",
+          "target": "Sanara MedTech",
+          "stage": "Completed"
+        },
+        {
+          "n": 10,
+          "acquirer": "MiMedx Group",
+          "target": "Sanara MedTech",
+          "stage": "Completed"
+        },
+        {
+          "n": 11,
+          "acquirer": "MIMEDX",
+          "target": "Sanara MedTech",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "UnitedHealth",
+      "target": "Surgery Partners",
+      "value": "$28",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 3,
+      "outlets": 3,
+      "latest": "2026-12-29T12:12:00+00:00",
+      "sources": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "stripped": [],
+      "headline": "UnitedHealth and Surgery Partners",
+      "body": "UnitedHealth is making a $28 bid for Surgery Partners [18, 13]. Surgery Partners is in talks with UnitedHealth over a potential acquisition [14, 15, 19]. The deal is still in its early stages [16, 17].",
+      "found": [
+        {
+          "n": 13,
+          "acquirer": "UnitedHealth",
+          "target": "Surgery Partners",
+          "stage": "Announced"
+        },
+        {
+          "n": 14,
           "acquirer": "UnitedHealth",
           "target": "Surgery Partners",
           "stage": "Pending approval"
         },
         {
-          "n": 2,
-          "acquirer": "UnitedHealth",
-          "target": "Surgery Partners",
-          "stage": "Announced"
-        },
-        {
-          "n": 3,
+          "n": 15,
           "acquirer": "UnitedHealth Group",
-          "target": "Surgery Partners",
-          "stage": "Announced"
-        },
-        {
-          "n": 4,
-          "acquirer": "UnitedHealth Group",
-          "target": "Surgery Partners, Inc.",
-          "stage": "Announced"
-        },
-        {
-          "n": 5,
-          "acquirer": "UnitedHealth Group",
-          "target": "Surgery Partners, Inc.",
-          "stage": "Rumored"
-        },
-        {
-          "n": 6,
-          "acquirer": "UnitedHealth Group",
-          "target": "Surgery Partners, Inc.",
-          "stage": "Completed"
-        },
-        {
-          "n": 7,
-          "acquirer": "UnitedHealth",
           "target": "Surgery Partners",
           "stage": "Rumored"
-        },
-        {
-          "n": 8,
-          "acquirer": "UnitedHealth",
-          "target": "Surgery Partners",
-          "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Forafric Global",
-      "target": "AL NASR",
+      "acquirer": "Tesla",
+      "target": "SpaceX",
       "value": "",
       "pinned": false,
-      "stage": "Completed",
+      "stage": "Rumored",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-28T17:26:00+00:00",
-      "sources": [
-        9,
-        10,
-        11
-      ],
-      "stripped": [],
-      "headline": "Forafric Global Acquires AL NASR",
-      "body": "Forafric Global has acquired AL NASR [9, 10, 11]. The deal was completed [9, 10, 11]. The acquisition was valued at $8.9 million [11].",
-      "found": [
-        {
-          "n": 9,
-          "acquirer": "Forafric Global",
-          "target": "AL NASR",
-          "stage": "Completed"
-        },
-        {
-          "n": 10,
-          "acquirer": "Forafric Global",
-          "target": "AL NASR",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Ares Management",
-      "target": "XPLR Infrastructure",
-      "value": "$11",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-28T15:13:12+00:00",
-      "sources": [
-        12,
-        13,
-        14,
-        15,
-        16,
-        17
-      ],
-      "stripped": [],
-      "headline": "Ares Management Acquires XPLR Infrastructure",
-      "body": "Ares Management is acquiring XPLR Infrastructure in an all-cash deal [12, 13, 14]. The deal is valued at $11 per unit [12, 13, 14]. The acquisition is expected to be completed soon [15, 16, 17].",
-      "found": [
-        {
-          "n": 12,
-          "acquirer": "Ares Management",
-          "target": "XPLR Infrastructure",
-          "stage": "Announced"
-        },
-        {
-          "n": 13,
-          "acquirer": "Ares",
-          "target": "XPLR Infrastructure",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Eagle Nuclear Energy Corp.",
-      "target": "Noble Plains",
-      "value": "",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-28T12:30:00+00:00",
-      "sources": [
-        18,
-        19
-      ],
-      "stripped": [],
-      "headline": "Eagle Nuclear Energy Corp. Acquires Noble Plains",
-      "body": "Eagle Nuclear Energy Corp. is acquiring Noble Plains in an all-stock deal [18, 19]. The deal was announced on December 28 [18, 19].",
-      "found": [
-        {
-          "n": 18,
-          "acquirer": "Eagle Nuclear Energy Corp.",
-          "target": "Noble Plains",
-          "stage": "Completed"
-        },
-        {
-          "n": 19,
-          "acquirer": "Eagle Nuclear Energy Corp.",
-          "target": "Noble Plains",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "First Majestic",
-      "target": "Endeavour Silver",
-      "value": "$2.6 Billion",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-28T11:29:43+00:00",
+      "latest": "2026-12-29T17:35:00+00:00",
       "sources": [
         20,
         21,
@@ -196,337 +161,232 @@
         27
       ],
       "stripped": [],
-      "headline": "First Majestic to Acquire Endeavour Silver",
-      "body": "First Majestic Silver is acquiring Endeavour Silver in a $2.6 billion deal [20, 21, 22]. The deal is valued at approximately $2.6 billion [24, 25, 26]. The acquisition is expected to be completed in the first half of 2024 [27].",
+      "headline": "Tesla and SpaceX Merger Rumors",
+      "body": "Tesla and SpaceX are reportedly discussing a merger, but a $573 billion valuation gap may be a hurdle [20, 21, 24]. The deal is still in the early stages, but some experts expect it to revive talks [22, 23]. However, others think the merger may be called off due to antitrust concerns [25, 27]. Some analysts believe the deal could still happen, and it may even be the largest merger in history [26].",
       "found": [
         {
           "n": 20,
-          "acquirer": "First Majestic",
-          "target": "Endeavour Silver",
-          "stage": "Announced"
+          "acquirer": "Tesla",
+          "target": "SpaceX",
+          "stage": "Rumored"
         },
         {
           "n": 21,
-          "acquirer": "First Majestic Silver",
-          "target": "Endeavour Silver",
-          "stage": "Completed"
+          "acquirer": "Tesla",
+          "target": "SpaceX",
+          "stage": "Rumored"
         }
       ]
     },
     {
-      "acquirer": "Werewolf Therapeutics",
-      "target": "Ambros Therapeutics",
-      "value": "$150 Million",
+      "acquirer": "Parabellum Resources",
+      "target": "Saraya Uranium Project",
+      "value": "",
       "pinned": false,
       "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-28T21:18:13+00:00",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2026-12-28T23:37:03+00:00",
       "sources": [
         28,
         29
       ],
       "stripped": [],
-      "headline": "Werewolf Therapeutics and Ambros Therapeutics Deal",
-      "body": "Werewolf Therapeutics and Ambros Therapeutics have announced a merger [28, 29]. The deal has been oversubscribed with a $150 million private placement [28]. Werewolf Therapeutics has implemented a 1-for-16 reverse stock split [29].",
+      "headline": "Parabellum Resources Secures Funding for Saraya Uranium Project",
+      "body": "Parabellum Resources secured a $2 million placement to fund the acquisition of the Saraya Uranium Project [28, 29]. The funding will be used to complete the acquisition of the project [28, 29].",
       "found": [
         {
           "n": 28,
-          "acquirer": "Werewolf Therapeutics",
-          "target": "Ambros Therapeutics",
+          "acquirer": "Parabellum Resources",
+          "target": "Saraya Uranium Project",
+          "stage": "Completed"
+        },
+        {
+          "n": 29,
+          "acquirer": "Parabellum Resources",
+          "target": "Saraya Uranium Project",
           "stage": "Completed"
         }
       ]
     },
     {
-      "acquirer": "MIMEDX",
-      "target": "Sanara MedTech",
+      "acquirer": "Finimize",
+      "target": "CSN",
       "value": "",
       "pinned": false,
-      "stage": "Completed",
+      "stage": "Announced",
       "articles": 1,
       "outlets": 1,
-      "latest": "2026-12-28T18:38:47+00:00",
+      "latest": "2026-12-29T18:12:23+00:00",
       "sources": [
         30,
-        31,
-        32
+        31
       ],
       "stripped": [],
-      "headline": "MIMEDX and Sanara MedTech Acquisition",
-      "body": "MIMEDX has acquired Sanara MedTech [30, 31, 32]. The deal is now completed [30]. No further updates are available [30].",
+      "headline": "Finimize and CSN",
+      "body": "Finimize is acquiring CSN, a Brazilian cement company [30, 31]. The deal was announced [30]. No further information is available [31].",
       "found": [
         {
           "n": 30,
-          "acquirer": "MIMEDX",
-          "target": "Sanara MedTech",
-          "stage": "Completed"
+          "acquirer": "Finimize",
+          "target": "CSN",
+          "stage": "Rumored"
         }
       ]
     },
     {
-      "acquirer": "Morguard",
-      "target": "TD Asset Management",
+      "acquirer": "Wolters Kluwer",
+      "target": "AgileMD",
       "value": "",
       "pinned": false,
       "stage": "Completed",
       "articles": 1,
       "outlets": 1,
-      "latest": "2026-12-28T18:30:00+00:00",
+      "latest": "2026-12-29T17:59:00+00:00",
       "sources": [
-        33,
-        34
+        32
       ],
       "stripped": [],
-      "headline": "Morguard Completes Acquisition of TDAM Properties",
-      "body": "Morguard has completed its acquisition of 91 residential properties from TD Asset Management [33, 34]. The deal was valued at CAD 1.1 billion [33, 34].",
+      "headline": "Wolters Kluwer Acquires AgileMD",
+      "body": "Wolters Kluwer has acquired AgileMD [32]. The deal is now completed [32].",
+      "found": [
+        {
+          "n": 32,
+          "acquirer": "Wolters Kluwer",
+          "target": "AgileMD",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "DoorDash",
+      "target": "Instacart",
+      "value": "",
+      "pinned": false,
+      "stage": "Pending approval",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2026-12-29T17:49:52+00:00",
+      "sources": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stripped": [],
+      "headline": "DoorDash and Instacart Deal",
+      "body": "DoorDash and Instacart are in a $17 billion deal [37, 38, 39]. The deal is currently pending approval [36, 38]. The US Department of Justice is reviewing the deal [36, 38, 39].",
       "found": [
         {
           "n": 33,
-          "acquirer": "Morguard",
-          "target": "TD Asset Management",
-          "stage": "Completed"
+          "acquirer": "DoorDash",
+          "target": "Instacart",
+          "stage": "Pending approval"
         }
       ]
     }
   ],
-  "also": [],
-  "brief": "UnitedHealth is bidding for Surgery Partners with a proposal that could be superior to a previous deal, as the health insurer makes an unsolicited takeover bid.\n\nUnitedHealth / Surgery Partners (Announced): UnitedHealth and Surgery Partners. UnitedHealth is bidding for Surgery Partners with a proposal that could be superior to a previous deal [1, 2, 7]. Surgery Partners has received an unsolicited takeover bid from UnitedHealth Group [3, 4, 6]. The deal is still in the early stages as Surgery Partners has not yet accepted or rejected the offer [1, 2, 7].\nForafric Global / AL NASR (Completed): Forafric Global Acquires AL NASR. Forafric Global has acquired AL NASR [9, 10, 11]. The deal was completed [9, 10, 11]. The acquisition was valued at $8.9 million [11].\nAres Management / XPLR Infrastructure (Announced): Ares Management Acquires XPLR Infrastructure. Ares Management is acquiring XPLR Infrastructure in an all-cash deal [12, 13, 14]. The deal is valued at $11 per unit [12, 13, 14]. The acquisition is expected to be completed soon [15, 16, 17].\nEagle Nuclear Energy Corp. / Noble Plains (Announced): Eagle Nuclear Energy Corp. Acquires Noble Plains. Eagle Nuclear Energy Corp. is acquiring Noble Plains in an all-stock deal [18, 19]. The deal was announced on December 28 [18, 19].\nFirst Majestic / Endeavour Silver (Announced): First Majestic to Acquire Endeavour Silver. First Majestic Silver is acquiring Endeavour Silver in a $2.6 billion deal [20, 21, 22]. The deal is valued at approximately $2.6 billion [24, 25, 26]. The acquisition is expected to be completed in the first half of 2024 [27].\nWerewolf Therapeutics / Ambros Therapeutics (Announced): Werewolf Therapeutics and Ambros Therapeutics Deal. Werewolf Therapeutics and Ambros Therapeutics have announced a merger [28, 29]. The deal has been oversubscribed with a $150 million private placement [28]. Werewolf Therapeutics has implemented a 1-for-16 reverse stock split [29].\nMIMEDX / Sanara MedTech (Completed): MIMEDX and Sanara MedTech Acquisition. MIMEDX has acquired Sanara MedTech [30, 31, 32]. The deal is now completed [30]. No further updates are available [30].\nMorguard / TD Asset Management (Completed): Morguard Completes Acquisition of TDAM Properties. Morguard has completed its acquisition of 91 residential properties from TD Asset Management [33, 34]. The deal was valued at CAD 1.1 billion [33, 34].",
+  "also": [
+    {
+      "n": 40,
+      "note": "FCA and Peugeot promised 3.7 billion euros in cost savings without closing any plants seven years ago [40]."
+    },
+    {
+      "n": 41,
+      "note": "Surf Air Mobility has acquired Tuvoli for $30.7 million [41]."
+    },
+    {
+      "n": 42,
+      "note": "The 2026 PE exit drought is deepening, with a six-year low expected [42]."
+    }
+  ],
+  "brief": "Proofpoint has completed its $6.3 billion acquisition of Varonis, creating one of the world's largest cybersecurity companies.\n\nProofpoint / Varonis (Completed): Proofpoint and Varonis Deal Completed. Proofpoint has acquired Varonis for $6.3 billion [1, 2, 3]. The acquisition creates one of the world's largest cybersecurity companies [4]. Varonis shareholders have approved the acquisition after a challenge to the sale price [5]. The deal has been completed, with Proofpoint announcing its completion [6].\nMiMedx / Sanara MedTech (Completed): MiMedx and Sanara MedTech Deal. MiMedx and Sanara MedTech have completed their deal [11, 10, 9]. The deal was announced on December 22, but the waiting period was terminated on the same day [12]. The acquisition was completed with $33 million in cash and stock [9].\nUnitedHealth / Surgery Partners (Announced): UnitedHealth and Surgery Partners. UnitedHealth is making a $28 bid for Surgery Partners [18, 13]. Surgery Partners is in talks with UnitedHealth over a potential acquisition [14, 15, 19]. The deal is still in its early stages [16, 17].\nTesla / SpaceX (Rumored): Tesla and SpaceX Merger Rumors. Tesla and SpaceX are reportedly discussing a merger, but a $573 billion valuation gap may be a hurdle [20, 21, 24]. The deal is still in the early stages, but some experts expect it to revive talks [22, 23]. However, others think the merger may be called off due to antitrust concerns [25, 27]. Some analysts believe the deal could still happen, and it may even be the largest merger in history [26].\nParabellum Resources / Saraya Uranium Project (Announced): Parabellum Resources Secures Funding for Saraya Uranium Project. Parabellum Resources secured a $2 million placement to fund the acquisition of the Saraya Uranium Project [28, 29]. The funding will be used to complete the acquisition of the project [28, 29].\nFinimize / CSN (Announced): Finimize and CSN. Finimize is acquiring CSN, a Brazilian cement company [30, 31]. The deal was announced [30]. No further information is available [31].\nWolters Kluwer / AgileMD (Completed): Wolters Kluwer Acquires AgileMD. Wolters Kluwer has acquired AgileMD [32]. The deal is now completed [32].\nDoorDash / Instacart (Pending approval): DoorDash and Instacart Deal. DoorDash and Instacart are in a $17 billion deal [37, 38, 39]. The deal is currently pending approval [36, 38]. The US Department of Justice is reviewing the deal [36, 38, 39].\n\nAlso worth knowing:\n- FCA and Peugeot promised 3.7 billion euros in cost savings without closing any plants seven years ago [40].\n- Surf Air Mobility has acquired Tuvoli for $30.7 million [41].\n- The 2026 PE exit drought is deepening, with a six-year low expected [42].",
   "sources": [
     {
       "n": 1,
-      "title": "Surgery Partners says UnitedHealth bid could lead to superior offer",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFlsX0I3MWkzX1VhZDN3eU9LVlRSTmhJSVp0X1dMZkRDQUh2cXctOTUwYWVOZ3BSa2g0RjBSMzEwTS1MdWItLVU4MkpWMFBiM0JoM1daekdTQnNVVTgyMWYzNXJuRVBPVTlTQW1yem5zOG9PbjRSOFdZaUI1S0JxSWlUaldTSGM2OHlFNG01dU5kcVpFekJHUFhST0tMb3hQNXVGc21ONjdYd2xBVlhxanBxSTE0UHVsRmozSg?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-28T16:02:53+00:00"
+      "title": "After a turbulent year, Varonis completes its $6.3 billion sale to Proofpoint",
+      "source": "CTech",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5jV0FfR1J4emtwZ0dNUk9PRXd0UjhKUTFXaEl6TlV2MW15OUR2X2JYSENpdVpJSkEtZ2hCMGgtSmw5dXQ5UlNuRlpDZHFfcWxzYUUzYUtPQkE0MTdzVHg5SlV5cW83T1E?oc=5",
+      "snippet": "CTech",
+      "published": "2026-12-29T07:27:00+00:00"
     },
     {
       "n": 2,
-      "title": "UnitedHealth bids $28 a share for Surgery Partners, topping $25 deal",
-      "source": "MLQ.ai",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0FJWGpkSEo0Vms0czIwTDRsNUU1QzJuWEZHWXlCbngyc0U5UFczTHdsLXByRTByYnJpRVdVSm5tRDZTTnZfc2lhNkFjOUJPTG10eFlKNHJQeUtRcmVQTWVodFR1d3VCYXVtRnJmcXdZSUtEc0MwREpiUGpoWlhFVjdDM2ctNEZMWXBVcmg3TQ?oc=5",
-      "snippet": "MLQ.ai",
-      "published": "2026-12-28T15:00:36+00:00"
+      "title": "Proofpoint Completes $6.3 Billion Acquisition Of Varonis To Unite Data, AI, And People Security",
+      "source": "Pulse 2.0",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY1lxZGladGt4aE9Wd1cwUmlHR3JUMk5FcjgzVHh3eHJqNzZBNl8wUVdZRjhfUnJGbThlTXprTDVOckZvUXdVNG8yeXhwMEtZWDF0NnRheFd2YXBJNmlTVkROS3VXR18zV0xXNkhyOUEyY1N5OGVFNDR0enYxb3NzZDNqd0xuSkJwcFN4QWE4Q3hWTHlodE1XN1JuM2RtQ3ZJZWlSOU5ZamxPQlA5ZkZCLVBn?oc=5",
+      "snippet": "Pulse 2.0",
+      "published": "2026-12-29T03:46:31+00:00"
     },
     {
       "n": 3,
-      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-28T14:52:00+00:00"
+      "title": "Proofpoint Completes $6.3 Billion Acquisition of Varonis",
+      "source": "Wowtale",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfX0tFQUMzR1V0S2RvdXl5RlpvR0lyMVRVdlVQcl9Zb1E4cWNtSDJMSzFsTnlZQVFuTE95T0VwMUo5djJGdG95Vldoam9sa1lMZjZR?oc=5",
+      "snippet": "Wowtale",
+      "published": "2026-12-28T21:42:27+00:00"
     },
     {
       "n": 4,
-      "title": "Surgery Partners, Inc. Announces Special Committee Determination Regarding Unsolicited Proposal from UnitedHealth Group",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0RTUE9kc2NQWFl6TUpzRkJSczR1Mk8tdW90UjhZTDBRZThkTDVucG5FUlkzMktWQk5DR2pOaDFaa3lSMWlVc0J2R3V0ZjRlRFlNd3FIeGlZbGxNamNYZTJOM2lrci11YU1KZWUyRl85aV9ZNUxBTW5JQ0hSNlVOSFRVblB5Q2JfTG96Y2VrSWF4aHNuTEpXNFo3dGxFM2tVeC1rSlhKRU00SXZqbThrTmotNk5KczQ?oc=5",
-      "snippet": "Nasdaq",
-      "published": "2026-12-28T14:38:00+00:00"
+      "title": "Proofpoint Completes $6.3 Billion Acquisition of Varonis, Creating One of the World’s Largest Cybersecurity Companies",
+      "source": "LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVi1YVG0yQUFIaEhtWlhKcjVtN2k0YkVHRFJNbmNXMVB6RG9KVVdLV2YxanJWOGFpMldDVTZIYldpRlQ0RkJWV1FHRThhNFN6TkRjOW9jTkVuZXpURDZyWEkyNjJQWGZUdUhtMmhoek1hbGZZYVdNUWhjd2dEWGxDTHA4TEpNTmt6N2FPOGltOF9kdw?oc=5",
+      "snippet": "LinkedIn",
+      "published": "2026-12-28T21:30:03+00:00"
     },
     {
       "n": 5,
-      "title": "Surgery Partners can open talks with UnitedHealth over a takeover bid worth up to $30 a share",
-      "source": "Quartz",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CRDFTZXlwd2Fmb0FjcWxtLVhMMU1xSTlSZ3gwUWVOeTNpOUVhaGZTSGxsWS1JZzQ5SlZMMzF0YkxvTkFqRWR1OC1DSXU2bm90b25LSXNqTEk3amNvQ2xWaGdhMmozSHpZZkU0THgzSkI1Z0owcGc5bGhR?oc=5",
-      "snippet": "Quartz",
-      "published": "2026-12-28T13:54:50+00:00"
+      "title": "Varonis shareholders approve $6.3 billion Proofpoint acquisition after challenge to sale price",
+      "source": "CTech",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OUzkwdGltMWd3YnhibEsyN19uRzRTYk83UHp3ai1FTWRVYVhtQmZoZVp6MkN5ajVRZnY4Y2JqWWhlNmdlZjdOOV9GOVAzYU5tbU1yeTktRWVJSHhNb0NxSVZmWUdqWEk?oc=5",
+      "snippet": "CTech",
+      "published": "2026-12-23T10:09:00+00:00"
     },
     {
       "n": 6,
-      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group -- Update",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXZ5SzFGZU93b3A1c0lmbmNXYjlnQVh2SV93M0VRSFZ4RVl6OHlpV1dQSXI1d2NkaHRON1JiSk9JNElxRzNUWWtyaUdZSEs0T014bmVVVVA3eW9zdmlucElOU0MzZFFBSlNNakwtS0djRy12Y0xLSlIzM2hUcHhVQnpUWHQ2N2RRcHVDU181dTRMQnVGUkkwZm51YWtCLWVGcXlxYzhRYjBnaUxqWXoxd09VLXl1Qjh4LV9ac1hVVjZ1VHVhX2JUNFotTGlvZ1k?oc=5",
-      "snippet": "marketscreener.com",
-      "published": "2026-12-28T13:38:11+00:00"
+      "title": "Proofpoint Completes Acquisition of Varonis",
+      "source": "Proofpoint",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRzVPWEFva1BQN1NSWE44aGhJYnJRT01BUXEwRnVGV3ZlUWo4NFRUUzF4S08wMkprdTFIYWw0d2VnUWhHZTdycGJiUEJhZEM3QzZsYXZvYWRNazhPR0J3T2dFOGZ0LXFETEMyNlpXT21UQmpxYjJEeVBBWUZxY2Q5SF83bjVKWFU1LXJqWGJ3b08xN0I1SkZvLXZB?oc=5",
+      "snippet": "Proofpoint",
+      "published": "2026-12-28T02:20:38+00:00"
     },
     {
       "n": 7,
-      "title": "Surgery Partners says UnitedHealth proposal ‘likely’ superior",
+      "title": "Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM2NHUUMxZzhDU1FjLVVXSlpqdEtNLW1GSWN6dlBvVjRIUUtLVF8wNnc4bDlJak5aZHpWdXdkcTJfd1lYY29ndmlUOEpob21vd3pabkR1a2RXUDE4VGZlZ0E3WjYtRG8tTzhDd3VTeURpajBPc0VuUGhuel92bVZaTmlvRGpVUWJRUzYwdm1hM0ZmS25fMk1mcXowdnFxZjJWbWxhYmt4a1FUVWhtbEJsZTM3RTBrUkI2c2dmNmJkSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYml0Yk5yOThCQWNkTTFhSDhMTG1TQWZqdzEzUHctUXFaVUVHZVdxcUFVUjFvREZZRlU1aEp6UTNWdXJieWJMNm84WWctVmNuSDBwM3BsYnFXOFJtQ3VtMFpBbzNCTEFPZVZaS0g4ZVU3NlNWV1Vsc3doM3FXTGhlanZIUVFVeW0tdHBEQ0RocTJZZ3pJcEtibXBZV3JUT2JaUE5ieTJySWVlZnBKeDd5eWs2cGJoOC1RVGg0VHY0c2U4LVVEWUpjaFF3?oc=5",
       "snippet": "TradingView",
-      "published": "2026-12-28T12:58:59+00:00"
+      "published": "2026-12-10T12:00:00+00:00"
     },
     {
       "n": 8,
-      "title": "Surgery Partners says UnitedHealth offer likely to result in ‘superior proposal’",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlQwSVppdXpQTC1pcWRuUUFzVFF4ZVpadncxT21WdW9nRGExNm1XaG1ZQXZTWE5ieWQ5UGlGUEhTckxMWXBiZXBDajVBNjU3S29yelQ5ZmU1c0VtZUFXMkZxbmxNQk9leWM4VmVNLVNWVkpIRW1zTEZSUTQxMlBYREtNajFMZTB6Q0l6NlRpVlRhRkpSdy01SXFSWmFCbnk2X0VtR1RIQ09pbTZpd296QTBDSTF3WllPc28zN0ZpNnItOGZFdDM0?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-28T12:35:15+00:00"
+      "title": "MiMedx Closes Sanara Deal, Secures $300M Loan",
+      "source": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONW9pc00zR01MLUVKSVpuRWp3M1ZXLVFpaGwzTVBQM19hNG9xZmNZSVRtNmd1Y2lvS1FMQ2VjT0t3NWdLaW9sZkNFRmxGSDdqb2EtOW9wME5iTW1sb1AwUDlwTm9qVHBCR3ktNUtRekZaeUFwNXNlZHRYcDRxQlFJZGV0eGNHa0lVUDlHbk9QQnRHZw?oc=5",
+      "snippet": "Briefs Finance",
+      "published": "2026-12-29T01:37:00+00:00"
     },
     {
       "n": 9,
-      "title": "Forafric Global completes AL NASR defense acquisition",
-      "source": "grafa.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSzFSQWVQdFB0SEY4a3JPbnhhV3cwWVM2Q1U0c2wyc2dnaDliN0Y0azNZdkkwci1meVJkaDV6SElZcENPNUV5eXVxalhUTHQwSnlYT0NNSkt1MjA3SDBkMjM2SDVhemNtYnBzc2dxbk9feXFSMlNoQnVsTElGMmlGZVVLRmdRd19vZG5jRHB5VkFHVExpZk9KTWlkM1pjc3RXcnJn?oc=5",
-      "snippet": "grafa.com",
-      "published": "2026-12-28T17:26:00+00:00"
+      "title": "MiMedx Acquires Sanara MedTech for $33 Cash+Stock",
+      "source": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnVSTEdKUXpTaFRtcUJoSV9ubnBfdjNraVJocnYxVUhLSGxtVjVxTi1MV3ZlOWQ5MFZrZE1mSVRRTm52U3cwOGJaclBxaVZVLUJvTXRSYVNvTUJsQ2NwWGlsOWtFOXpIbGlhS1BzbnFoekJSaUtoeXZHbjF3dzFENUM4dXV1dlJZRU1uYnVJcFo4QQ?oc=5",
+      "snippet": "Briefs Finance",
+      "published": "2026-12-28T23:37:00+00:00"
     },
     {
       "n": 10,
-      "title": "Forafric Global Completes Acquisition of AL NASR, Putting Defense at the Center of Its Growth Strategy",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNX19POV94MmpaZ0FXTzRDQ0xwMm5fRm5oQTNfMGJlRVpSTXFwbjByb0VpRjc4R2RzbUdXSE8yV016dUw3T3hnalBZVmFNa2NTWW5pZjM2VHNsdXVnNmdwZTB6bEE1bWc3WFFObjVxY0RKdm42X3lFMVdPbGpvMVE1TXVlMmNGRmpzQzB3RG93V2FlMzhlcVl3bEJwczgxOEhRVjEtdkNXV1M1dTNJclFN?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-28T12:08:32+00:00"
+      "title": "Sanara MedTech Completes Merger With MiMedx Group",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdXozbDZobkRTYmxBazZaMVVNQXFCZ2pqQTRjMUtCQW5tTndSRGhETEVRMjFqYzd6LW1qNlhJNVFxZkk5SHQxMkNKdHJZUHViSzg3c1pJaTNwdklUZUpuQjdkaUdqRkxvbTBsWHBhSUVKSUJma08zNXE0RU0wZS1zY2hzUUc5QjRDallLZWVPRHVhQ1poenZKSm5sNE5Bcy0wTmw0MmZMQkwyZ3ho?oc=5",
+      "snippet": "StockTitan",
+      "published": "2026-12-28T22:07:18+00:00"
     },
     {
       "n": 11,
-      "title": "Forafric Global Completes $8.9 Million AL NASR Acquisition",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnV0NjJMekhPZzZLWDZjNVluXzJqQTdsaGpzZ3NVU19SMTdVQmJOUndaUkJfOFNpSWUxc1BLV1d6X0hWZzBuZVJGVWp4THZhM2FaR29oNGFwMFNXSXZzTTg0QkRkOVRhd1JJSWNST3BFM0tKQWZBeHhjR2JSVmJOTktMMkdUb21XcEZ6MXRBQ3g1dWZtMnRoRDE5NUFKUWZaTFJ4eTRrdGo3MHFrV2c?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-28T12:58:13+00:00"
-    },
-    {
-      "n": 12,
-      "title": "Ares Management to acquire XPLR Infrastructure in USD 11 per-unit all-cash deal",
-      "source": "https://internationalfinance.com/",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSzdZbEJycXZqR25raDlHTktUYVFEeFU3Y0E2UlJFRmdfOVBWS2t2ekdkT2RfY0g1TEsyQ2FpbUFrMnZWcUhQVFNadjZNSDNxRUlfYzFtT1FlaUxfM0RvZW1qUEpaaDVlQ3YzVFB3MWo3NmZOMTlFXzJUQnNTeWJpTGh2QWdYbjBHLUFXSV9GV0pDWWMtTTRBdXp6TDFOMkJ1bWdtZ0RRQTNtUHJJcWZsRHVBRFh0bDliUGU3NHFQS3g?oc=5",
-      "snippet": "https://internationalfinance.com/",
-      "published": "2026-12-28T15:13:12+00:00"
-    },
-    {
-      "n": 13,
-      "title": "XPLR Infrastructure to Be Acquired for $11 Per Unit in Ares-Backed Merger",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNY2JCTS1leUs2Tnl3ekVFSGhUc2EzVjQtamUzZnNQVG5wWTZVTV9RSG1ndUtqR3gxUzFWSzhWel9hLUhVR1F6YU1JeUFvZDhqMGttZnMzUHRKVkloeGtHZ3lJWTV6d09yRm9tSDBIck45VDF5ZmhkbzhCMUFTclh4VmZJZ3psdHRCdTFWSDlOaFFGRENBQjJMSGlMVXBRRURUWFhMSURpcS1uSllWbGdhU0I2MlpEVUdCYnNwS2lyTVhPZWR2WEdUWktsUGpMXzg?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-28T12:08:40+00:00"
-    },
-    {
-      "n": 14,
-      "title": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
-      "source": "PR Newswire",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQzg2TXF0VDA0WkF2ZHlxT1hlVlpWSnVwXzJtS0JBdnRuQW1FWUlLQkplcTVmMjhLS0FmcXI2Umd5UkdiaWs0SjdvN0VwblhsbFVOT3dIMHVWSF9WMjk1ZUd2M1RiUmlaQUQtRmdpNlVZc0pQdzhsSTZxSlBNcF9yeXo5VVk2VUl2Q1RjM1NEM2VoMjFKcG5sRld6OG5XTnk0eEZ2RXVOeGltMWcwWHNSZjNrcFBkZWFLRG11Sm80WlI2U1hIbzh4TVQydlI?oc=5",
-      "snippet": "PR Newswire",
-      "published": "2026-12-24T12:30:00+00:00"
-    },
-    {
-      "n": 15,
-      "title": "Ares to acquire XPLR Infrastructure for about $1bn",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGdpYngtMlpKdzV6SkF1SWJxakNJY1pGc1RSekJGUTB0SURnYmVlN2lKdEQzTm90dWVqY3kwUEhKMzhsRmphOGNfV2ZJTl9aaXpMQlBkYjNDZVNzRnowUHBuQTFSOGJIWHJGdlhTLWF3SnExY0g4TEhIRFJjejFDT1VyVXd1M3g0TWc?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-28T09:21:08+00:00"
-    },
-    {
-      "n": 16,
-      "title": "Ares to Take XPLR Infrastructure Private in $11.00 Cash Buyout",
-      "source": "Securities.io",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUJfR0RUT3l2bFhWQzJqQTBucTlmVWtZUURGMFowQlFDcGZfbWw5emllWlBycDBhTkJKb3I2eS1zN0V5Y1JoX29NOTFMajFtbFgwT1dyV2EzTlZUZ3lPY1VaYlZ3cHFmV19kRTJBcm9ucVFWZHVMZW1ZT1A1LTZ1a0hicVpVWlMyeFBWaXhsU2V2QQ?oc=5",
-      "snippet": "Securities.io",
-      "published": "2026-12-24T12:49:01+00:00"
-    },
-    {
-      "n": 17,
-      "title": "XPLR Infrastructure Units Nearly Double as Ares Agrees to $11-a-Unit Buyout",
-      "source": "BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1UGVkeldRMC1Zd3k0YUd6dUp2SDFiMUNwRGEtcVdBZTFfRjhkaEJQNGFnaE9KNzNtZFRlNEdZX0tESkJ6VXVkRE4weVJUUTktT0hzSE9kejF3VDlnZzFiUEI1T191T25FMGg0WEhpU1k0dzlMM3c?oc=5",
-      "snippet": "BigGo Finance",
-      "published": "2026-12-24T16:25:00+00:00"
-    },
-    {
-      "n": 18,
-      "title": "Eagle Nuclear Energy Corp. (NUCL) Agrees to Acquire Noble Plains in All-Stock Deal",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb3VKMGVkUWltelMtY0FrTXZaMlU5dUdzOGxZeG1naUpzSTBJckVDR2ViQ1FCaVF1c2ZoRU54X2tKZElkM2RuVHRpX1MzLU11Qkg5aTZaZDFDYUFadlV0YVVFY3U4b2J1OVZPb3lFc3FnVUcxQjRFUmJkSFQ5T180cmVuQTRFZFNhS0NFcTFrRm1XYWgzUFFxcnd5dlZjaHFVNFN0N0EyYnp2T3BDc2NYWmlqa1ZZZFVkNjlWLTZwSkNFVEZSeU50d2YxQlFibnc2S1U5dUdUTFA?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-28T12:30:00+00:00"
-    },
-    {
-      "n": 19,
-      "title": "Eagle Nuclear Energy Signs Deal to Buy Noble Plains Uranium",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWEc3OWo3OVEtMDZfMlVNM3hueUoyR3JjeEJzRnZMcExhbUtzdWZyV3NVMEFnNXRscGdSM3RnbVpYeTlVaGN0ajVLbXhkRU9tQXJtWUJrRlh5Y2ZvQ0dvc2Q2S01HTXotNEdDYWR3bkttQUZBblhJaDZvTTV5MHdjcFl0VjBsVEpzVGczUnlzS3JwbG9ITVF5MjcwU2R3QkNTZE1NWWRJVXM3Q01BU0hxa1VrS3ppaXR6RXdV?oc=5",
-      "snippet": "StockTitan",
-      "published": "2026-12-28T12:30:00+00:00"
-    },
-    {
-      "n": 20,
-      "title": "First Majestic Agrees to Acquire Endeavour Silver for Approximately US$2.6 Billion",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRlJsbHFINDdBWTZ5UlZJV043N3NDQm44Zzd1VDBYM0hqaWZUQ3hUYlN3YlA3Tmx3T21nSTRiZzVtNmMxNTVNT2Q3Y055Z2pDSmtzR3RyeXFOVktDbzNQanc1VXpSX250VHI4Nmp5QlAxaFA5ZFZhWHllU1hIcWdHUzFGaXJGYWk0YzVnU2lfZ1ZOMDk5RnBLR0ZWVmdtXzlNb0dSRHlsaGlna256SlZaU2hTeVJ5b054Vk54YWNPSXpsNi1NVVFFMHMxdG9RNUxi?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-28T11:29:43+00:00"
-    },
-    {
-      "n": 21,
-      "title": "First Majestic Silver to Acquire Endeavour Silver | AG SEC Filing - Form 6-K",
-      "source": "StockTitan",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTUozYUFOaXdoS3dib05RYzF3VnI0YXcwdVpvbE12Mld4TVFFM3FyWXlqMWh1X1Bfb3RPSXFrTmtDM0F0cUZDOHFXdzY0TkNWamhFWjNMLUlNdEpndHhMM3NVN0dxenNlc3R0NkdzLWRDVWJtd2hWUDhxM0hCclk2bWtNVnQ4SElkamRGa2F1ekR0U1ZJek85OGZZQ2JUWjFjdmN3dlVHMXEwY1J3aWs2UVcwNWUxX3VkSTNFOQ?oc=5",
-      "snippet": "StockTitan",
-      "published": "2026-12-28T11:04:28+00:00"
-    },
-    {
-      "n": 22,
-      "title": "First Majestic Silver Agrees to Acquire Endeavour Silver in $2.6 Billion Cash-and-Stock Deal",
-      "source": "marketscreener.com",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPUkgyY2FhVFFVSE9GTjFrX1V0cW1FMFgzbUp0VGFKY2Z3YlhJaXFNT3BUVXFIZDVZbXN6WFhFVC1OWVBLam8xLUVQZzVpWFU0R3pXamtiX3FRZV9jOGZKWTBwcDdQLVNtNzdiUkxfQjJJeTdvUG0tOXNkaWtBT01NNHF3UmFQOTdobkZicTBVTWRiZGFseUpGdEpxTV9rZXFMLVNPSjZDcVp0U01GZ200bjVEZXp6NmJUeHlKOGZGOFlpVkZnSGVDbVBOeEdtWTIzOVBnd3FFTG16Wm1r?oc=5",
-      "snippet": "marketscreener.com",
-      "published": "2026-12-16T11:50:25+00:00"
-    },
-    {
-      "n": 23,
-      "title": "First Majestic Silver to Acquire Endeavour Silver in $2.6 Billion Stock Deal",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN25qUGtjUEVVaTJJeHN3b2NFbG96QV9Ec3ZLMDBZaDNlbFNMNHoxek56bUdiek9HLXBIUVZXR2U4MVZxbmZTOG1rUUtTQUNvU0xXdXM3dG85a1A0c0dNajZyTElWWXFxcHlSYmtITktMUGhxUUNEQl9FNF9EZDdET29sRThxYkhsVk1NcmVzR1BKNzN2NFpiaGo1cTQwRTVxSkJxS1NfZkl1cEN4OXBCbDBmVTVETkhHNFBz?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-16T12:37:00+00:00"
-    },
-    {
-      "n": 24,
-      "title": "Endeavour Silver Agrees to First Majestic Acquisition Valued at Approximately US$2.6 Billion",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWWp1NHk0V0pIVGpjS1EwazJvdU5ZSkFrZmlKOXVveXAyUWs1dmhHbE1JX3VLNzBnTmJtdmNwbXNJX2w5ck5FRjY0Y05qOU9HQlJJaWJ2Tk9lTVhXNHRiTURqM3NSSl9teUZ1ZVFNSmFBV1pyMjRYSHI4Z0RDZXQ1MWdHVXlsTTUxTC1oellUNlluUEhJN2lmeWp0SmIxcmRhdEpRRWVac0hTSkQzdC1fSUtvMUE2SldFTnJUSXVIcEJlOHNyNFdoNXlKNlE2VDRFVkdRa0kzMkRKMjA?oc=5",
-      "snippet": "TipRanks",
-      "published": "2026-12-23T18:47:22+00:00"
-    },
-    {
-      "n": 25,
-      "title": "First Majestic Silver Corp. (AG) to Acquire Endeavour for $2.6B",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFA3aEhLTHRBenZQM2VQRnNsUmpMMmNnb0FYNlBZRXlab19pYUxpX1h0NGZMbG5WVkdYSy1ZWTJGOFlNcFZNaGxRdnQ5RUdqNDM0Z1hiZW93cElxbVFCd09NTzFBbFdXd1RfM1BNb3FETm1ISkVXeG9nTWJWVU5lRl9TbEF6SXRmQTZubjZnQVNPeE8xaGZMaVl2cE9MUF9QcVBOMWtfdnNvMGxjSlBfbUpqMkdGeWluQUJJdXNB?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-16T11:00:00+00:00"
-    },
-    {
-      "n": 26,
-      "title": "First Majestic Silver Corp. (TSX:AG) Agrees to Acquire Endeavour Silver in US$2.6 Billion All-Share Deal",
-      "source": "kalkine.ca",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUk9tX0VhSVpnQzNIVl9sanRkWjFhYllHemlvWjcyVVhOT3FVYUhLUktULXBHNmlzYXY0aUQzNkhPQ1VDTlc0dzRSczlqNlpLckFkRTY3QjN0dUFNS2MtdXliemtWcFdBeUZaRmJKX2tLV2FVb0NRSTdQWFlTWFlWNWdLLWhiWlBMbU1MdjNrbEpPYUd1dDM4Uk1CazRaeXF2bUx0RzZPd1drQXVnTFZGQ3g2WkJmQVp4dGp3QUlZbnRoVVFCYTMtYQ?oc=5",
-      "snippet": "kalkine.ca",
-      "published": "2026-12-21T10:33:00+00:00"
-    },
-    {
-      "n": 27,
-      "title": "First Majestic to Acquire Endeavour Silver in $2.6 Billion Deal",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjMyN25GcjlQbnVocDl2SENNRVRyb2RzTG1qNHU4NHlyWkdsQ3MzMU0xNEpldExFekJyR0lvMHRGZkwzMEZRMW9TYWtRQ01MTkR0NnVUQ0YwZ21iSVdvZkFZYllmRnh2MUtaYWxmWE5lQVktUld2RFhCblFxaVlsTWl4aGNaZ3M4ajBLWTV1U0l4M25LYXFmVDgyTWhmUmhjQjhkajd3cl85dw?oc=5",
-      "snippet": "Benzinga",
-      "published": "2026-12-16T13:35:12+00:00"
-    },
-    {
-      "n": 28,
-      "title": "Ambros Therapeutics Announces Closing of Merger with Werewolf Therapeutics and Previously Announced Oversubscribed Private Placement of $150 Million",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOR09TNXVCdWs0bjVsclQtZHlJX2ppOUxlOVJ6U0FiYkJMcjJoSkJvVk85YWw4dmZxOFlTN3ZUTHQyLVpNalhxUmVHaDR1RnMxUW1CTzgteVcyeHRubUh5MmtxQmNmeTh3Z245bWJ4aEU2bll6QThjYkFuUUxKdENKWUdUUHVVU2RBNjFZMW8teUp3Z3oxdkotUGZvTE4zWW1pZDgycFlLSzVTeVlSZVhEN29JYVR2X0JEX1JQSXpEYXBTQko3ZGNZalY4QWhwb182NVhab0REemc2UWVwVWFqRVZydzVGQ21CZDNXazhITTNIUElQcHphcnd6WGRsTDJ3eWo3UDVkZmFtVmdpdmNSN01JTnAyWVFHUEx0bGFfSm9VUDVjREdDQkRSSi1tRWdUZ1Q3VEdRS2JMVDNfbG1HUlgzZw?oc=5",
-      "snippet": "The Manila Times",
-      "published": "2026-12-28T21:18:13+00:00"
-    },
-    {
-      "n": 29,
-      "title": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
-      "source": "The Manila Times",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOSDBHZF9vMU5lWVJ6dGV0eUpGT2JsYUZVOV8tUGNFU2pocWRBVkFYNGpRZ2F0X2d5WkYyWFBaR0dWUVNMemVZS19FS2wtYkl6WTU2cEMwWWdqcWFFak9VWlVJQ0tkZHgtdWFkeEZyU0JDeEdseTFMckdrZEIweFJxeVJEX01MSGEyNlJLVGQweFlIcGZSTjJJdW04a0NOc0NibERBY3BrNGI1ZTFsenlGSnV4TU1MdFEyckplX19iV1UyczNvbEhuR0c5d0xuemhNekx3MHEzbnRZX2pTYkRjVGtjUVVBdkQ3YTh2THNqVDJtV3U1SzV1T2pzMC1CY21WbWQ4cTJZX3lLX3Fsck5VdEtoTjlnTmZKcVNvcFhjMNIBpAJBVV95cUxQdlhzMGRpVHlPODBHX2xXc29MYnFLUGYwZ21EOEYzYnNEd2xKQ2VFT0hkMk51UnhVVXBWS1BCVkpNUDQ0cGZJV0xoUXZjT2xJOUota2o2RHI2eVMyNmp4ZU5keUtVdDZ3bDZTRHRRcWpMUy04UnlDRDZ3czdOSHRuWGtkdWNRNE5IZlZFbEMyOVBmOTRGaW80ek9hTmVvYVpldDZGb2NCclFHQ3FGazh0YVA2RmhkQnhqN0huZk5Cd0N3cU1FN21BNHBheHVNYVRFR05Fc29Sb0pvaDYxYkxhMldIODdLa0F1M3JfZUdkdHE0a2dFUDNtMmxpVlZuZ1VQWi1aSzZDckhSSFRSTUtfU05qZFZwY1VSMTRGR0U0aDRWY1kw?oc=5",
-      "snippet": "The Manila Times",
-      "published": "2026-12-18T13:32:47+00:00"
-    },
-    {
-      "n": 30,
       "title": "MIMEDX Completes Acquisition of Sanara MedTech",
       "source": "Quantisnow",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjFVSm4yR2ZyLVRWbVJ3ZWZvVVdaZlpHd2kzbV9aV0dFYmpOYXFCWVo3Y2ViNV9DamVqTV9jdXg0LWp3TXV5dnluMFlkb3ZzNGV2V21SSHZLaG9IYXpULXI1YU8tNnBGYWJJVGMtbmpsN1UweHp4RXpINTQzVEFrLWZsbXVtTjNod0tvUkh2cmctdWc?oc=5",
@@ -534,7 +394,7 @@
       "published": "2026-12-28T18:38:47+00:00"
     },
     {
-      "n": 31,
+      "n": 12,
       "title": "MIMEDX and Sanara MedTech Announce Termination of FTC Waiting Period in Connection with MIMEDX’s Proposed Acquisition of Sanara MedTech",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSjg3NEYwTE1xZEJrd2JmUE5rRlRnb1hNd0VvYVVmX3dXdGM2czVTbG9ORkZ6ZW8taXlLbmxjRnlMeEFNX1NPenN5WXR4M0ZJS0I5N3BXM3Bva0hfQXJxbXFmdy1BZWJjcVhmYjdCYkY2WTBTZG9HSGRaeHQwZmtqbHBOaUdWRFZYUVltaHpBa3VxdVJHaExMT3lTbDlJRjNxaHBsNm5n?oc=5",
@@ -542,92 +402,284 @@
       "published": "2026-12-22T23:00:00+00:00"
     },
     {
+      "n": 13,
+      "title": "UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVG5vbERFT2ZGcTQ5bUFfN1ltYTJUdTU0bXU3T2RlNDZmWVBiR3dEclRJRUJPZEdNZ0pSOTFRVzBDb1JxV20yQ3hndlozNEJVVFdMVU13RmgtQU96S3UyLVZ0Q2JqRG9OMm5fTHl2aWF4d2hRYWt6RmpucnYxMkw0RXNaSVI2T3Y1T1VBSWNTSHEwenhnczRxRXlyaEtpSWkxMkxlREJCRG9SYUR1QWZLWF9IX1g?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-29T12:12:00+00:00"
+    },
+    {
+      "n": 14,
+      "title": "Surgery Partners Opens Talks With UnitedHealth Group Over $6 Bn Acquisition Bid",
+      "source": "Digital Health News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdHRsMWJFeGlyME8wWlNjYzBaNVVpYUVLQnpCWUhiOUFLQm1lTVdPVDNZX0tsWTEwT3dsWl9mYmJJcG1takx5RUVoT0RvVWZCZGpFOWp5Ym5teDU2ZnBqOS1kdUhYMnJXYjRkN0Fnb0pST1N2aW9sTm9rTVFQX0s3OGVrS1pERk9WYnJrb1oyWE9ZLUVGQ1BXSGY5S053UnJYaE1LTDRla3dUSExUS053WV9n?oc=5",
+      "snippet": "Digital Health News",
+      "published": "2026-12-29T10:17:00+00:00"
+    },
+    {
+      "n": 15,
+      "title": "Surgery Partners opens talks with UnitedHealth Group over rival acquisition bid",
+      "source": "Fierce Healthcare",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0syaVNMelFVa2lkMGI4N2dVbXg0cTBVM0ZrZ0NTcU9xZzY2dUVlZkpJbUg1NV9XSUIzcWtpT2ZacGFEZzA5eF80OFFSTlRQLVpmNWVXRHphUVhHcWVmcFpsWGpMQjRadUE5WlpibzQ4VzlvOWRFcENTbTN5OU9CNnZKb0V4eXJfbmd2a29yUlA4Nkx2TjdIQmFQLWtpY054cGhDVzduWUZUZms?oc=5",
+      "snippet": "Fierce Healthcare",
+      "published": "2026-12-29T08:24:33+00:00"
+    },
+    {
+      "n": 16,
+      "title": "Surgery Partners can open talks with UnitedHealth over a takeover bid worth up to $30 a share",
+      "source": "Quartz",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5CRDFTZXlwd2Fmb0FjcWxtLVhMMU1xSTlSZ3gwUWVOeTNpOUVhaGZTSGxsWS1JZzQ5SlZMMzF0YkxvTkFqRWR1OC1DSXU2bm90b25LSXNqTEk3amNvQ2xWaGdhMmozSHpZZkU0THgzSkI1Z0owcGc5bGhR?oc=5",
+      "snippet": "Quartz",
+      "published": "2026-12-28T13:54:50+00:00"
+    },
+    {
+      "n": 17,
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+      "source": "WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
+      "snippet": "WSJ",
+      "published": "2026-12-28T14:52:00+00:00"
+    },
+    {
+      "n": 18,
+      "title": "UnitedHealth bids $28 a share for Surgery Partners, topping $25 deal",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0FJWGpkSEo0Vms0czIwTDRsNUU1QzJuWEZHWXlCbngyc0U5UFczTHdsLXByRTByYnJpRVdVSm5tRDZTTnZfc2lhNkFjOUJPTG10eFlKNHJQeUtRcmVQTWVodFR1d3VCYXVtRnJmcXdZSUtEc0MwREpiUGpoWlhFVjdDM2ctNEZMWXBVcmg3TQ?oc=5",
+      "snippet": "MLQ.ai",
+      "published": "2026-12-28T15:00:36+00:00"
+    },
+    {
+      "n": 19,
+      "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group -- Update",
+      "source": "marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOXZ5SzFGZU93b3A1c0lmbmNXYjlnQVh2SV93M0VRSFZ4RVl6OHlpV1dQSXI1d2NkaHRON1JiSk9JNElxRzNUWWtyaUdZSEs0T014bmVVVVA3eW9zdmlucElOU0MzZFFBSlNNakwtS0djRy12Y0xLSlIzM2hUcHhVQnpUWHQ2N2RRcHVDU181dTRMQnVGUkkwZm51YWtCLWVGcXlxYzhRYjBnaUxqWXoxd09VLXl1Qjh4LV9ac1hVVjZ1VHVhX2JUNFotTGlvZ1k?oc=5",
+      "snippet": "marketscreener.com",
+      "published": "2026-12-28T13:38:11+00:00"
+    },
+    {
+      "n": 20,
+      "title": "SpaceX-Tesla Merger Math: $573 Billion Valuation Gap May Not Be Enough to Revive Talks",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYd0NQbV9nNUZOUXVlYnU3MEd4Q1UxM1JISjBlbnlYNkM2RkI3SkFSemRtUXZQNXJ3VHNCLVc1Ui12b1lSRUlXWHNlZGNnMThjSDJCSWtPdGRkRkppNXhSRlROSzcyYUE1Ti0yVU9MZmpQa0pLSFE?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-29T17:35:00+00:00"
+    },
+    {
+      "n": 21,
+      "title": "Cathie Wood's Futurist Expects Tesla-SpaceX Talks to Restart as Valuation Gap Hits $573B",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQU5qZ05EV1dEUnljelIxYkd1UmVleFA5YTVaRkZ4X0IzdXAwVGxNMDlSSFcwcjJWNE9xa0R4cTFOOUp4dnZCNXdGblVnYi1TdEg2a1c2SjJaYVMybEdueU5KU0tpQTV0MEhGQmR0V2J6b3ozQ2h3cy13azNKRHJuU2dnREZaRXdNRk9zSTdzSnJ0Zkk5dVItc0pfdURyWGF6QlE?oc=5",
+      "snippet": "Benzinga",
+      "published": "2026-12-29T17:14:31+00:00"
+    },
+    {
+      "n": 22,
+      "title": "SpaceX and Tesla near merger deal: WSJ",
+      "source": "Tech Xplore",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15eEdDeEJTd3M0Sktpcm9lVEJuZjhnT3RFNW80Y24xLTAtYndLZ0ZGa3ZweXVkTmVidlI4OGhFTXhlRzRhQjdLRVI2ZFZkaHotLUg1WndHSFdQeHViT1NyVldsb3J3Vkgzd3BFRlRNY2M4dw?oc=5",
+      "snippet": "Tech Xplore",
+      "published": "2026-11-30T15:20:03+00:00"
+    },
+    {
+      "n": 23,
+      "title": "Tesla and SpaceX Near $3.4T Merger as Elon Musk Says They’re Better Together",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSy1ZRjR6RVJGSVZIS3hKaVRreTh5aDUwRHdKdVVhQ0J1cGo3dXZGM19KcGRhTE00aHNOVTA2Q3RMM3dFMG9hNElMUGlRM2Y2aDBrN3dpM1N3dldNdzNvNEdyVU5lclZYXzJ0dDNWWlNHMVU0UGtIb21VZXliVEhCMnlzNnpXODFZd2VUOHdBd0V1MzdhU2FqUThIYloyYlVXWkZUcURzY3ZNX1JmV1RGWVdUTVp5RFhsNWdPZG40MkxVNEFwbHE5b3ZRTnhPejdy?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-02T10:20:05+00:00"
+    },
+    {
+      "n": 24,
+      "title": "SpaceX Merger Could Convert Tesla Shares at a Premium",
+      "source": "cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55VVpELWY1RFk2ZjkwUzdLTkNNZmFqVWltRGZnWjJaZGpTTDdZdlFDZDRwSDltVVZqQjI3RmlEMFh1ZXFOM182dFVpR3RMMXpJVVhmUWp3eWN5U1gxZXR6ZnVtbjB0TGhCS0p3?oc=5",
+      "snippet": "cwibc.co.id",
+      "published": "2026-12-07T12:29:13+00:00"
+    },
+    {
+      "n": 25,
+      "title": "SpaceX-Tesla Merger Called Off: Time To Buy Both (NASDAQ:SPCX)",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWUxHckdFcVVGV1ZSbEZxcEU2LVA1aUxiTFRVcnB5ZWNGLWYwcG5KNFdjWTlPVzNYWU1zSlRnclVBM1V0NVVlRFVmRGw5Ym52MmZ0WTRkVFdmaFZkeW9EOXhadldWZU9ZdHJsU3B6dl9LVmtKSU5oalNRTUhRRUk3S2tLNEhIRzNhRkljSHJISVlZdw?oc=5",
+      "snippet": "Seeking Alpha",
+      "published": "2026-12-07T19:16:12+00:00"
+    },
+    {
+      "n": 26,
+      "title": "SpaceX and Tesla May Agree to the Largest Merger in History by 2027 — WSJ",
+      "source": "Oninvest",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMks4bjRSaFg2RDZsMXRKTndycXZ1dWxzYnNVa2J0TzdGTjNWTFhIT1lqYjYzNEs2VXgxbjNrd0tPb09RRjVSZ3JfeVVkeUNRWVA3VnBhcElYeUNTa2ljU281d2VLOW5rRzhkVzRLSWxtUDFxRXhzNE9acUFxVU94WHNld1dWZ2o2OFFGaDhEN0JDSUQ3YmptMG4wR05tS3pSUURVS2Rn?oc=5",
+      "snippet": "Oninvest",
+      "published": "2026-11-30T07:11:34+00:00"
+    },
+    {
+      "n": 27,
+      "title": "SpaceX-Tesla Merger: Antitrust Risks Emerge, S&P Inclusion May Bring About 10% Passive Buying",
+      "source": "TradingKey",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObjJaMWtiY0x0c3paOHUzRkRDcWhMd0d5TlNMVDRScjJqbzdfVzhYS1AxMjQ2VDNSdUpySi1lR0xaa1FKTEdkOVBkMGNsVlB6RTZOZ0d1ZDRtdW5BQlpqblFnbEZsOU5sMjZTbmF1WnJFMWJ4MzRPY1RZMVdmeVFQQzRhU2xMalpMcDJidGFLbU55UHV5ejkxcEtTc2FKT2YwLTZKQlJMTElMQVN1R1JwTGhKUzd5YkhnZnBBaHZwcUJHWWpNYVhLWWF5YnZTUXpYa1l3?oc=5",
+      "snippet": "TradingKey",
+      "published": "2026-12-19T17:58:24+00:00"
+    },
+    {
+      "n": 28,
+      "title": "Parabellum Resources Secures Two Million Dollar Placement for Saraya Uranium Project Acquisition",
+      "source": "Sharecafe",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMU1KT3FyR1JPbDJ2WFhBQkJvSHQ5bDZfNjVqWlNPaXJnZFJTTTVUWVJkdllYRHFNdG1ZU19XNkVCSC10Q0gzdUJIOE04SS1PclM4LXhUcDVjam9fMnU1OExSekxtMzhGcGFZUDIwSUd3Z3ZuZ2ZtbUh0NTBwMlRpejhxbUcwTTlKOUFyOTEzUkc4SE12d25NWjhlVWEtMjI0eHF6YnlmLWRWb1A4bG56RTBHVUNwc1hZNkM3Wm0wUUpKbVFuN3UwZVh6bjFIMVBvX3FZ?oc=5",
+      "snippet": "Sharecafe",
+      "published": "2026-12-28T23:37:03+00:00"
+    },
+    {
+      "n": 29,
+      "title": "Parabellum Resources Raises $2 Million via Two-Tranche Placement to Fund Saraya Uranium Project Acquisition",
+      "source": "Kalkine",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSHA1dzNISTAtMFpYYjFIT210cWhLVENLc2I2TnBIMzdUTkpvOGdiN2tYbVJxZmVYVUdHbzloOTVnc0lub0lWa1BzZlJaeU9pMnViUHQtVk9IODBCOEVvbjR0WWh1N1dyNTNHLVlSRmJndmNObTdBZzlVWVRqN2dyZ05sWmVUMWw4WUZqWW1leHotSmdmdG1vYUt5MGRoQW9ySUg3UWdmNnNMVE1kT1otSnZ6SEFHdVFTT3ZIblR4RkxBTnZIUUNNWldFYmxHM2M0VTJDZExsOFRETWJRTFJwTTlR?oc=5",
+      "snippet": "Kalkine",
+      "published": "2026-12-28T23:15:02+00:00"
+    },
+    {
+      "n": 30,
+      "title": "Brazil's CSN Seeks Loan Against Cement Unit Sale",
+      "source": "Finimize",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYW1veGJ5dkdlZk1ndk1BUTdmMjd1NTdTMWJmcTV5Mk5XXzRxd0FWb1NqZGlLeDFzd0tvRy11WTZaSjFwTDBuZUNiQ0RKc2VUZUxMOG8zNTM5NGVVSG5xQ3JoT3BuYzBpS19DajJja21vTHRyNzZscEFnMEd0czJ0eEFB?oc=5",
+      "snippet": "Finimize",
+      "published": "2026-12-29T18:12:23+00:00"
+    },
+    {
+      "n": 31,
+      "title": "Champion Building Materials Agrees To Acquire Two Taiwan Distributors",
+      "source": "Finimize",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUWVYcHNKVmdyWEdUZXRCVU5la1lpY0dlcEhFeU1DNll5MnhMdndIU1FPenI0ZlhkRUozbU1YRTFqXzhBMHNiX2dWcVFsN19MS0Z3X0xpOEpwdVQyUVh0SlFEMG1xNEJGVm8tdU00MnJiWFZWeDI4V1V1NTBUNEZFU1RzVEJHejBObzQtR2lCek5yUzJPdzNpZUF4TzR0WG8?oc=5",
+      "snippet": "Finimize",
+      "published": "2026-12-24T03:57:11+00:00"
+    },
+    {
       "n": 32,
-      "title": "Nasdaq Composite Stock in Focus: MiMedx (NASDAQ:MDXG) Clears the Antitrust Gate for Its Sanara MedTech Deal",
-      "source": "Kalkine Media",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPSGt3RjdTM194aTQtQXQ4dEYtOURwWXowdlo2QzA4a0ZYVkoyRDdqQk82dHJYMlJxTVpFVWJJN1M3eW1zcVlHMmFBbFFGc19lWEpCb0xWcVpQMk9yVjVBa0pEN3lnOVpoM1JtSGhTSno3T1d6alFaUU1ydGlHdGFrZ0pEWHUyNjVDS3djaEg1bERjTU52c180M2xvaXNFZEtVUjBCa0Q5NW1HWHJqMjd1a1lpT1JXcHJqQUpxTmZtS2QyUVRqdGJxSkpjYlZueVVwSm1VYVdUZWd5ZWFFc2g1alhtdw?oc=5",
-      "snippet": "Kalkine Media",
-      "published": "2026-12-24T05:36:00+00:00"
+      "title": "Wolters Kluwer (WKL) Completes AgileMD Acquisition",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUzJWVm0tV2NEWFBwYzljZTBWR0NJQVpYQXJqNXptU0sxMmpOVmhFZ1g1Rlc0cUs0bVNTaXE2SmVCWC1lQ1A3akV5YzBweUFUdFpoSy1ZYXpkbHhnUE8wejhnRGhMb2UxbHFzQS03YnFFa2VjdVRMLW5MMFFhWnZBdmhtNGJzc2tiVm5vTTJXbGM4aDh2MFo2NVh3dUpfVkstTlBIOUlDb0xoR2l1cjdn?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-29T17:59:00+00:00"
     },
     {
       "n": 33,
-      "title": "Morguard completes CAD 1.1 billion acquisition of 91 residential properties from TD Asset Management",
-      "source": "PropNewsTime",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNajVveUhFcWhacVduTUlXSldNNHJaR0dqcHZueE9FckNXS3ZtRkZ6ODNDSTJfSjRMSXlYUUtLTFhUN3BwRkgxSEo4OFBhVUgyRmxUUnBrRl9NS3lVbTVINzJjZXUyRDBIUTNMUllUTGlJVl95bUc3aGxyRnpFYTVDQkQzNGtCLWd3U1BtOGY5UUhnZWt5SG1iemVTQmozUUJ5RDdXMjdYTlZ2UjBNU2s2bnFPMVRmaE5HaWNfWnloNmZZeVhsSl9PVml4Njd3MEM4TkpUR3BkUnFtZ0lmcFhQNmtLV1hMTjQ?oc=5",
-      "snippet": "PropNewsTime",
-      "published": "2026-12-28T18:30:00+00:00"
+      "title": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
+      "source": "TIKR.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaldjeUtjTGdLaFNRUlBuMW5oN3VKamd1SDByWDkxZTJzS1RRUzhZcVhnMWt3OFdfclo2N0FQWkotTnhsanpBODN2OW91Z0tvbzF2V1FfbThqYTI1Y21nLWxZeVRHazRoa3ZmajJqVG1LM2hUODJLQS16ajJiR205OV9BYTFiUkxfUDJldGJZTUVHb1A5VnpGMEE5TW9lZ0xnWWJaZWZyanVtb0lYTHBoU3l3TlZadUU3RGV3US14Xy00eDVHVjdsR0dCZkg2dkxRak5PdUp3?oc=5",
+      "snippet": "TIKR.com",
+      "published": "2026-12-29T17:49:52+00:00"
     },
     {
       "n": 34,
-      "title": "Morguard, Morguard Residential REIT complete $1.1B TDAM apartment deal",
-      "source": "RENX",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PeFM4Y3hON1FWaWpCc0dyUmdlWjNsdTFSY21Kd2RiNWtKMkpsRFI1TTBsN1BnY0FFYzcyWFNOOFZKLXdiUEw3azlkT3kxLTZ2c3RXYzlzNWxXdFQyNjhmbXU2VndFQXVudmp1TXhiTzdEWk0?oc=5",
-      "snippet": "RENX",
-      "published": "2026-12-28T17:22:22+00:00"
+      "title": "DOJ Takes Closer Look at $17 Billion DoorDash–Instacart Merger",
+      "source": "NTD News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZDJvUHJpbnpWTU82RkFBb0ZRc0tCMlpwWVRkdC1rODZLY2JscXNuMjZUTjlTMmxqSVFwbEdyMlNsNTJCdWQ4Y01qeUVYcmxlQy0wZmF5TUhMVzIzTElWMTlFcmowM3JHQnN1WUJCTTJJMW9ZRGVPcUUzT2tlYkpIUWdnRTBwa1Uzak5zSl90M0tjN2oxZzFORml3?oc=5",
+      "snippet": "NTD News",
+      "published": "2026-12-22T21:35:57+00:00"
     },
     {
       "n": 35,
-      "title": "Spark data breach exposes personal information of about 85,000 customers",
-      "source": "BusinessDesk",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMnMtcWRPM2k0QkZadlhOd1ZBN3p3X09qM0FJQWNEN2R4OHQ0YTNkeVFqRXp4bkx4MW4tWVMyZWNpQ3dvSTZXay1XNUg2ZEV0NWJyRHdWVk55NElYbWJlLXdSY2dOX1FJOFNEYlBUdlZPbUdvX3NEazZFbjY3c2p6czVlc3FaS1VuWWdoY1pHb3hZbm1HWGlnREZLUEM3UVlNOFE2MDR3bkJkVG92SkxubTFkMmM5NHViZncta1J2bFVKQkg2MG92RDFfcWJ3b0NsSFVtMg?oc=5",
-      "snippet": "BusinessDesk",
-      "published": "2026-12-28T21:13:28+00:00"
+      "title": "DoorDash’s $17 Billion Instacart Merger Faces Backlash Over Grocery Prices",
+      "source": "Coinpaper",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGZPNTBBSTFMQnJmeFFyVE9BMmxfa2c3TG51b1lRbXVRSHdzMU9BdTZjdVBoSWlic2dRaHFXSVczMzNqTmNHOVozaERLOTVmYW1rbzBFUlFEeXhxQnJTQW1lY1NOM01PVHI4cXlxSGFBb3lZNkRmYmRETUNwNzN3M2ZWT3VYQXFRVzItY2pFQW43Qm9EQzliT0tsaW5fUVRvaXZDcg?oc=5",
+      "snippet": "Coinpaper",
+      "published": "2026-12-17T06:29:26+00:00"
     },
     {
       "n": 36,
-      "title": "EigenQ Completes Business Combination with Silicon Valley Acquisition Corp.; Announces Nasdaq Trading Commencement",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNci1qVU43dWxmNkVLOFRBdDZmV3Y2VWpSWXRtNTFOUGJCSFhwTm43VTVCNV91MkFmaUtMd3N2aVZLSEJETS0wT01BcXp6ZXRsOTM0clhyeUxLdk1KbnQ4eTNibEdFNUJOTVNDcFBqVzBZMjdSemRWemtJTlZJM1plY25OZUZlanAwT215ZXphYXhPaWVxd0JoQnRsVFYxWjVDWUd2bTFvckI5Zw?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-28T21:05:00+00:00"
+      "title": "DoorDash (DASH.US) Faces In-Depth Antitrust Review by U.S. Department of Justice for $17 Billion Acquisition of Instacart; Approval Process May Be Extended by Several Months",
+      "source": "Moomoo",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd0NUVFo0WUR4c29qOWIyQ3ZMcExvdlZibUI0RDZ4cUw4WmhOMWlyYi02MmV2bURISGdiRWd3LUU1QzBMcld3VC1DQ01VTnNSSThxUUxPV1BmWk9VLUstYjRCa01NV3dFU0dZRzZ2WTB1cVItYTVjdklRbHV6TUpBOWNSZXlORmZBa2VhRzBlcWlBd0tJRWRBUks2Uzh3ZlNTakttR3lZQTNMX3Ay?oc=5",
+      "snippet": "Moomoo",
+      "published": "2026-12-22T16:57:06+00:00"
     },
     {
       "n": 37,
-      "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
-      "source": "WSJ",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjRSN2JmNE5feWFWR28zWktua1YwUF9mZ3RQUkJFempHSnIteW16OVZpRVdKUzlWZFZ0cGVzWVVTZC1ITzZHWGkwM204WWN6X09FbXVpRElSQ1Z5bm0zNzNXdjh4ZlFJd25icnZuRk9CWUFvbkU5Y0lKVmMzX3Y3RHFaRXJyWHdjdFRuM21mZHRSNGZtWEkxQ3A3YWttR0MzNjllMnk3NU5oV3hJUV9xRzlwd3FhMi1Lclc2eTRR?oc=5",
-      "snippet": "WSJ",
-      "published": "2026-12-28T21:02:54+00:00"
+      "title": "DoorDash is Buying Instacart for $17 Billion: What the Deal Could Mean for Consumers, Good and Bad",
+      "source": "YeahThatsKosher",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUW1wTURkMDM4bHMtLWlhS3JicTRMMVp1a0RYbE11b1BRUmpGWkVLN3pxNXhwZTd4dUd6THNLR3hSdDdZbGxMWldfVzFpZllES0pSSEpESzNOYmsydW9UX0tCMWtYMjRaOTBkMmc3WFljSzRhaWlFUUUzVGdJVnUyNWZhZ1ItdHhORjFnd0pycm1BYTMzRDg3Sw?oc=5",
+      "snippet": "YeahThatsKosher",
+      "published": "2026-11-30T04:00:39+00:00"
     },
     {
       "n": 38,
-      "title": "Source: Turkey not part of plan to exile Cuban leaders",
-      "source": "Al-Monitor",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjg4Qk9hTkpnZVdTRkJCUEJwbE55SGx3MDdBTEUyNXVzTzJ4MGdWbGZCQlA5MnFmRHl6UDBlUmhKdExnblZiZnFqT19XQ3lQeVFGWGZpbUpYQ2k1dVMwSTFWOVFNQ2xHVXhXSlFCZE04SzZZc0VweENCRTR6Ujhtci1zUGZrU2tmWnpvOG1aWVpuOUV5LTJz?oc=5",
-      "snippet": "Al-Monitor",
-      "published": "2026-12-28T20:35:23+00:00"
+      "title": "DoorDash's $17 Billion Instacart Deal Draws DOJ \"Second Request,\" Review Could Stretch Months",
+      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jMktLM1p3N2FDM3hMVER6eFQzazZxSG5uX0wzdGZlVkpDejhCYWh5RUNOMEJsYmNGNjFnU2xUaEQyWURxUFpscHlvekZyelhpQXBEWng3U3A5WDVyNGRlZmdrYk0zbEE3RjNNUWcxdXp2Y0NtaVE?oc=5",
+      "snippet": "BigGo Finance",
+      "published": "2026-12-22T17:55:00+00:00"
     },
     {
       "n": 39,
-      "title": "Eddie Hearn says Matchroom is worth £2 billion amid sale reports",
-      "source": "StreetInsider",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ2NSajZfNDJpellsbkQxS3NkQjBuVmZQR3dTLW9Pdlh2NV9BcURCSGVWRTFwUTZ1bXlHU3JvSm56OG0tbVZfTEs3MFcyWGNDQVd2N0NpVTNLTkhvM2lCV3dBdTFzQVFDVDJ4WnlFM0tvdk55RHVTVi1ldlpVOWEyclJfMlA2VTRGQ2Q1Vkk4cFdyTEVBOEg4UHltb0MyLWhYZjBxdll5dXBfdjZ3RXpOR1diR1NNV0s0QnlOalAzSHU?oc=5",
-      "snippet": "StreetInsider",
-      "published": "2026-12-28T18:46:00+00:00"
+      "title": "DoorDash-Instacart deal faces longer US antitrust review",
+      "source": "https://www.indiagazette.com/",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQck5EWHgyVVNpY0x6Vm95THVzWDJhRXZ1azdsLWpyMWFtTVJLT2lzSnBLLVpnNVVVV2pBR1h3SWRQYzdGSFpCX08xVW5SVnVRbE52elhSVWxjODVVN1lkNWNMdTFuS3JhanhFUTdNcVJ3bmIzWjZ5b3BzLWNuNmRMUUc3OUNSNTcxQmFTRlUzSDR2bDBpZmkzSmJWWXZheGt5ZUE?oc=5",
+      "snippet": "https://www.indiagazette.com/",
+      "published": "2026-12-24T00:00:00+00:00"
     },
     {
       "n": 40,
-      "title": "Syria renews offer to send military intervention against Hezbollah in Lebanon",
-      "source": "The Jerusalem Post",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2OC1VTlBmQ2MyNjVjUFh2cXdhWi1KQjZDODMyeWxKcUwzSnVsTXR3dmF4aDd5ajk1QjZVdG9GN05hSlNRX0xZX3F1cU1OV3Y4WktHdC1GUHRWeHN1?oc=5",
-      "snippet": "The Jerusalem Post",
-      "published": "2026-12-28T18:39:08+00:00"
+      "title": "Seven years ago, FCA and Peugeot promised 3.7 billion euros in cost savings without closing any plants",
+      "source": "ItalPassion",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazQ4SXJrS081TnZJTnhieWVSOWVOVi1MSTFTckUzTXdDTUxoRnN3YVZ3TFZnSWtJM0FhSzBQcjNSSWFrZmRUb3E1cFJIVmN4RlBjeFpTeHBTaDA2bkdlN0hWX1pSY0dHNkFqTXlTM0N0bERBRFFKZm9QOHNfa3UzOVVBeUc1TzJNdzdEakk4SnExUmZrZW1kcXdQNXljZW0zTzVSbXpwWnhxTDRPSjdxWHlpcl90X2dtRFlRcjZLRVB6Nk1HcWhycDJjR2hhZVJoNlow?oc=5",
+      "snippet": "ItalPassion",
+      "published": "2026-12-29T16:59:07+00:00"
     },
     {
       "n": 41,
-      "title": "Quadria Capital leads race to buy minority stake in GEM Hospital",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYXVjMG5wZkRNY3RZT2Rna3o1bWFfSU1KaTBRN3dOd0Z3TzFrVEVlWVZWY0ZLa1lGUFBxT3ZwNTRzOERaUUVIdWZuSDBrV0s4djVxN1QyV0pWaWJUNnMwb3MtRjY4bDFIODhrcjg4SWdiUzRRWFItazMxYVp4ZHpoS3NlS1JOZ2NYTnpmQ3JFMXhVYTlsOUl1TGRubnlhWWpZa09nRDVzc1ZCVWtOR2kyVjZDcnpsWmlzSzV5ek9tbVBmVFcxM1BmMzBzaXpralRsd2JVeUR5YVNlWU04eHNQUk1fTUFNcUlZTUtVRFpR0gHzAUFVX3lxTE9oeEIzX2puSDV2U1VFTnpYUXU1RjJMVFRrU012UFU0TlBPVUZWYzY4MmxJVEFPdTRBVGZxWWhYUWs5Zm15RDQ2QlJDWEFURzJTQ0o3bmhVNWctbkk4bk9Eb0RHVUJSeE5oTjdXZW9YNXJ2bXd4dllsV1d5d2trcU5IU1RvUTYzRXZXc2RxMktjYzV6dS1qb1FwTE02amk5Zl80UXBfMG43NWxqTkd6c3EzX21HUmozbjlEU19aZy1qZmh3NjRHYlVCMGQ1Rmg3U3BSeDUwZGxaMTY2TUNmNlR3aWlCUDhyVTRNcHUyMUxDcG12Yw?oc=5",
-      "snippet": "The Economic Times",
-      "published": "2026-12-28T18:22:50+00:00"
+      "title": "Surf Air Mobility Announces US$30.7 Million Tuvoli Acquisition",
+      "source": "grafa.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVXBZZGZlUVFIYkRjeVRBYVdRbnBfcVVOQVJVU2Y0Ym5xM2RXcWo0TTdsZHVZVHBBalc2anltYUJUa0R2X09JR1B6QmxOSnBucEZhMHFYU0Q5TDFhRFVUX1Q1cTdrQVlLVGc3QjBvY3BPUVV1VG9YN0lRNGhhMGxXeXkwclNOa0g3NFU0QjJuaw?oc=5",
+      "snippet": "grafa.com",
+      "published": "2026-12-29T16:54:00+00:00"
     },
     {
       "n": 42,
-      "title": "Dow Jones Top Company Headlines at 1 PM ET: Cruise, Airline Stocks Fall After U.S. Strike Against Cuba | Surgery ...",
-      "source": "Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2JIZ3Vra0gteWFPT2V1d0NJRkZVcmRLM21vR3ZyeGtOYjZJek1odjZISm5YU01vNEJEbXNrQnIta3k2Zk9Ld2tpc01VNGFXS0xyUTd6d1A0M2xpZW1OOWZSZlU3NlZnTDE5eWN6RjItTDMybWZILWZJaG5fUEE5Q1lRbTFMMnBqSUMwTnhCZTV5c3VZOUg1Qg?oc=5",
-      "snippet": "Moomoo",
-      "published": "2026-12-28T18:20:56+00:00"
+      "title": "PE exit drought deepens as 2026 heads for six-year low",
+      "source": "Private Equity Wire",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVDV0U1Q3RmNObUFPTmd1VVdWY3IwU0pUc2RkY0p3VlZZc09sUElsb29DZy1iSlNyQ1paNTJsc0FIUUt1S1haWEtxYzBTTno1QzNKZDk4dnpIcUVPQXlaQzdCVlQzQ1kyTG43djllVUFkeE5Sc0tTaVREeHFaMjlnOHZzWjRfM2ZCNFBvMmpUdV9Rb0E?oc=5",
+      "snippet": "Private Equity Wire",
+      "published": "2026-12-29T16:10:06+00:00"
+    },
+    {
+      "n": 43,
+      "title": "2026: Persistent pharma ad regulatory scrutiny, health leadership changes and a return to M&A",
+      "source": "Medical Marketing and Media",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZzF2eHdZZ0tLeFNtdXdMeC1hZl9FdHMtX19ocTZqWjNWa3gtajBOMUVzcXdqaGl4bnVaeU9qUTI4VkljTm5yNlRHS1ZDLTNEVXN0SzN0cW5MUUR3MlNodi1RTUg0N243b2ZYME9QYXZGN2dVQnZFcWtzeWZMSFhWa0ozZ2l3ZS1JRVh6YlhmOUlHdldUNHNBVEpJTkJiNk5CbWxrUktwTEFIWWU4REt0UHIxcVl0TVJucXlGOXExV3k?oc=5",
+      "snippet": "Medical Marketing and Media",
+      "published": "2026-12-29T16:00:30+00:00"
+    },
+    {
+      "n": 44,
+      "title": "Flexibility At A Price: What The New EU Merger Guidelines Mean For Dealmakers",
+      "source": "Legal 500",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYThRa2NzSXR0c1FoTEcycUFWS3lVQ2t2SU83YVNCTmRQZHgzOGJTdE5BeVY3VW9LNmJWVkg4a2NNekJVV01FSHgxbTdPdnJqTThKbmV6SHNNZFgtYU9aZE1sWjZBZTlsY3o1WVRTNmtRQTFMd2xtZkk0elRHUU9wNVh1MG9aZUczRXpDaG9iUm5ETUZpczVjSDc3akNaLXNINTNsLU5pNGVwQ2hXVDdBcTNVN0FWR1ZsREpFSk5KZHB1eHJwZGhpeHJhaWNNOWd3OThYR0lzTkZnUXJpS1ZvVElDMmwwTFpveTBJ?oc=5",
+      "snippet": "Legal 500",
+      "published": "2026-12-29T15:27:19+00:00"
+    },
+    {
+      "n": 45,
+      "title": "Naver-Dunamu Merger Ruling Nears in Korea: Draft Ownership Cap Would Limit Upbit Control",
+      "source": "Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSThRaDJPSlUxTjYzRTZkVE5BYzdTVmJqVHFZNFU2RmQ4V0o2WjVIc0xMa3RYOGlmQlhoNi02UWE4TzJtSDg4N1R4Z2tvVXpNekttWnMyeXVfd0ZXU0o2T1p6U1JDWGpfd25PMUx6RnJMRWhYeFB2cFJXQXgwN01PTko3bEQtQTBwQmF3WXRjZVVzbTQ0aUd4SHE2emRWX1pFanVIcXZSMUZwUUV3aUtFSzhxU1Z3QXVJTFc5amtxXzFYS29lNTQxRWRoVWpSQjlESmFSOHJn?oc=5",
+      "snippet": "Tech Times",
+      "published": "2026-12-29T15:15:04+00:00"
+    },
+    {
+      "n": 46,
+      "title": "Turkey denies receiving US proposal to host Cuban leaders in exile: report",
+      "source": "Turkish Minute",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV19xT0tCNldHWXFfVWsydVh3N3c5OWtQQ19VMUFBYnN2UGJmV1lscm1nTko0N3NJRXNHM28xU0ZsUjRqeTlBZUxBdnlPUFhDVm4wd2tEbzkzb0JSWGpSV0xyZVVSS3g2aTJIcTAwVXJIX3F0cEprWE1JM19rMEpTN2J4enBPTDl6X3phTDZpUDZVeF9WbHNHUEdLdE9lUmxjX2FPcXdEamRCVVRJSE1pTnQzVW9qUdIBtgFBVV95cUxQV19xT0tCNldHWXFfVWsydVh3N3c5OWtQQ19VMUFBYnN2UGJmV1lscm1nTko0N3NJRXNHM28xU0ZsUjRqeTlBZUxBdnlPUFhDVm4wd2tEbzkzb0JSWGpSV0xyZVVSS3g2aTJIcTAwVXJIX3F0cEprWE1JM19rMEpTN2J4enBPTDl6X3phTDZpUDZVeF9WbHNHUEdLdE9lUmxjX2FPcXdEamRCVVRJSE1pTnQzVW9qUQ?oc=5",
+      "snippet": "Turkish Minute",
+      "published": "2026-12-29T14:11:30+00:00"
+    },
+    {
+      "n": 47,
+      "title": "Mastercard (MA) Agrees $1.8 Billion Stablecoin Infrastructure Deal Across 130 Countries",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMU44TWhjYWxRM2dQRzdxM0xZR25aMW4zYy02TU4tU1gyZzFhQ05yX0pLYVRRc2VfMHI5RnJiTklOYzdlTjRGMU5fcEJ3TmdtRFhwa2Vadkh4T0l1SU9vR0RzOWdrNzdFbWs2bEdkZHdha3lxdmhUOVB5cWNFV1pMQldiUGVBazFlMEIyZEg1WFR2MFkxTk5GMHFmUjgwMzhCV3lPc2d0eWdhaEFiR1A4U0pQV0xkdVU0TVo4Y290ZzhGNmVDOUFWM0xkblNkemg1MHZXc2tR0gHbAUFVX3lxTE9QSURkS1Y1M3pxbVZ2TEN6T3l2UWVkb1R0NG9IOTNqM3ZkZXBNSGNFanplSFlkU1RHT3Z4cWJVTU5Ha2lQZXNFWWJzbERjeFpWSFU0djNMN1FqVHUtaEVoTXBadEkyMVNZcHRxZ2dJb3VzVFhpN19ScUZoZDZIaWRXNXpzWUEyZUJZMU9Wa3RQTzNfb2NvWFZPVTFDRGFPdzI1Ynhfand3T09INm53c2V0cTVrY0hveG5wbGlrNDloT1dzS21iUXBjMzhJRTdJMzkycWRvYTBVTmF1dw?oc=5",
+      "snippet": "Simply Wall St",
+      "published": "2026-12-29T14:09:22+00:00"
     }
   ],
   "cited": [
@@ -635,8 +687,8 @@
     2,
     3,
     4,
+    5,
     6,
-    7,
     9,
     10,
     11,
@@ -651,6 +703,7 @@
     20,
     21,
     22,
+    23,
     24,
     25,
     26,
@@ -660,186 +713,203 @@
     30,
     31,
     32,
-    33,
-    34
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
   ],
   "invalid_citations": [],
-  "example_prompt": "Deal: UnitedHealth and Surgery Partners.\nStage: Announced.\n\nHeadlines:\n[1] Reuters, Dec 28 11:02 AM ET: Surgery Partners says UnitedHealth bid could lead to superior offer\n    Reuters\n[2] MLQ.ai, Dec 28 10:00 AM ET: UnitedHealth bids $28 a share for Surgery Partners, topping $25 deal\n    MLQ.ai\n[3] WSJ, Dec 28 09:52 AM ET: Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group\n    WSJ\n[4] Nasdaq, Dec 28 09:38 AM ET: Surgery Partners, Inc. Announces Special Committee Determination Regarding Unsolicited Proposal from UnitedHealth Group\n    Nasdaq\n[5] Quartz, Dec 28 08:54 AM ET: Surgery Partners can open talks with UnitedHealth over a takeover bid worth up to $30 a share\n    Quartz\n[6] marketscreener.com, Dec 28 08:38 AM ET: Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group -- Update\n    marketscreener.com\n[7] TradingView, Dec 28 07:58 AM ET: Surgery Partners says UnitedHealth proposal ‘likely’ superior\n    TradingView\n[8] TipRanks, Dec 28 07:35 AM ET: Surgery Partners says UnitedHealth offer likely to result in ‘superior proposal’\n    TipRanks\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: Proofpoint and Varonis.\nStage: Completed.\n\nHeadlines:\n[1] CTech, Dec 29 02:27 AM ET: After a turbulent year, Varonis completes its $6.3 billion sale to Proofpoint\n    CTech\n[2] Pulse 2.0, Dec 28 10:46 PM ET: Proofpoint Completes $6.3 Billion Acquisition Of Varonis To Unite Data, AI, And People Security\n    Pulse 2.0\n[3] Wowtale, Dec 28 04:42 PM ET: Proofpoint Completes $6.3 Billion Acquisition of Varonis\n    Wowtale\n[4] LinkedIn, Dec 28 04:30 PM ET: Proofpoint Completes $6.3 Billion Acquisition of Varonis, Creating One of the World’s Largest Cybersecurity Companies\n    LinkedIn\n[5] CTech, Dec 23 05:09 AM ET: Varonis shareholders approve $6.3 billion Proofpoint acquisition after challenge to sale price\n    CTech\n[6] Proofpoint, Dec 27 09:20 PM ET: Proofpoint Completes Acquisition of Varonis\n    Proofpoint\n[7] TradingView, Dec 10 07:00 AM ET: Verition Urges Varonis Board to Reassess $49.75 Proofpoint Acquisition\n    TradingView\n\nWrite the subheading and sentences.",
   "retrieval": [
+    {
+      "deal": "Proofpoint / Varonis",
+      "query": "Proofpoint Varonis acquisition merger deal",
+      "hits": [
+        {
+          "n": 3,
+          "similarity": 0.833
+        },
+        {
+          "n": 5,
+          "similarity": 0.82
+        },
+        {
+          "n": 4,
+          "similarity": 0.817
+        },
+        {
+          "n": 2,
+          "similarity": 0.806
+        },
+        {
+          "n": 6,
+          "similarity": 0.797
+        },
+        {
+          "n": 7,
+          "similarity": 0.791
+        }
+      ]
+    },
+    {
+      "deal": "MiMedx / Sanara MedTech",
+      "query": "MiMedx Sanara MedTech acquisition merger deal",
+      "hits": [
+        {
+          "n": 10,
+          "similarity": 0.876
+        },
+        {
+          "n": 9,
+          "similarity": 0.876
+        },
+        {
+          "n": 11,
+          "similarity": 0.841
+        },
+        {
+          "n": 12,
+          "similarity": 0.76
+        }
+      ]
+    },
     {
       "deal": "UnitedHealth / Surgery Partners",
       "query": "UnitedHealth Surgery Partners acquisition merger deal",
       "hits": [
         {
-          "n": 5,
+          "n": 14,
+          "similarity": 0.835
+        },
+        {
+          "n": 15,
+          "similarity": 0.785
+        },
+        {
+          "n": 16,
           "similarity": 0.782
         },
         {
-          "n": 3,
+          "n": 17,
           "similarity": 0.779
         },
         {
-          "n": 2,
+          "n": 18,
           "similarity": 0.774
         },
         {
-          "n": 6,
+          "n": 19,
           "similarity": 0.768
-        },
-        {
-          "n": 1,
-          "similarity": 0.719
-        },
-        {
-          "n": 7,
-          "similarity": 0.717
         }
       ]
     },
     {
-      "deal": "Forafric Global / AL NASR",
-      "query": "Forafric Global AL NASR acquisition merger deal",
+      "deal": "Tesla / SpaceX",
+      "query": "Tesla SpaceX acquisition merger deal",
       "hits": [
         {
-          "n": 11,
-          "similarity": 0.883
+          "n": 22,
+          "similarity": 0.846
         },
         {
-          "n": 9,
-          "similarity": 0.845
+          "n": 23,
+          "similarity": 0.826
         },
         {
-          "n": 10,
+          "n": 24,
+          "similarity": 0.814
+        },
+        {
+          "n": 25,
+          "similarity": 0.813
+        },
+        {
+          "n": 26,
+          "similarity": 0.81
+        },
+        {
+          "n": 27,
+          "similarity": 0.807
+        }
+      ]
+    },
+    {
+      "deal": "Parabellum Resources / Saraya Uranium Project",
+      "query": "Parabellum Resources Saraya Uranium Project acquisition merger deal",
+      "hits": [
+        {
+          "n": 28,
+          "similarity": 0.852
+        },
+        {
+          "n": 29,
+          "similarity": 0.841
+        }
+      ]
+    },
+    {
+      "deal": "Finimize / CSN",
+      "query": "Finimize CSN acquisition merger deal",
+      "hits": [
+        {
+          "n": 30,
+          "similarity": 0.654
+        },
+        {
+          "n": 31,
+          "similarity": 0.632
+        }
+      ]
+    },
+    {
+      "deal": "Wolters Kluwer / AgileMD",
+      "query": "Wolters Kluwer AgileMD acquisition merger deal",
+      "hits": [
+        {
+          "n": 32,
           "similarity": 0.84
         }
       ]
     },
     {
-      "deal": "Ares Management / XPLR Infrastructure",
-      "query": "Ares Management XPLR Infrastructure acquisition merger deal",
+      "deal": "DoorDash / Instacart",
+      "query": "DoorDash Instacart acquisition merger deal",
       "hits": [
-        {
-          "n": 13,
-          "similarity": 0.869
-        },
-        {
-          "n": 14,
-          "similarity": 0.822
-        },
-        {
-          "n": 12,
-          "similarity": 0.821
-        },
-        {
-          "n": 15,
-          "similarity": 0.809
-        },
-        {
-          "n": 16,
-          "similarity": 0.805
-        },
-        {
-          "n": 17,
-          "similarity": 0.796
-        }
-      ]
-    },
-    {
-      "deal": "Eagle Nuclear Energy Corp. / Noble Plains",
-      "query": "Eagle Nuclear Energy Corp. Noble Plains acquisition merger deal",
-      "hits": [
-        {
-          "n": 18,
-          "similarity": 0.875
-        },
-        {
-          "n": 19,
-          "similarity": 0.843
-        }
-      ]
-    },
-    {
-      "deal": "First Majestic / Endeavour Silver",
-      "query": "First Majestic Endeavour Silver acquisition merger deal",
-      "hits": [
-        {
-          "n": 22,
-          "similarity": 0.871
-        },
-        {
-          "n": 23,
-          "similarity": 0.856
-        },
-        {
-          "n": 24,
-          "similarity": 0.853
-        },
-        {
-          "n": 25,
-          "similarity": 0.853
-        },
-        {
-          "n": 26,
-          "similarity": 0.853
-        },
-        {
-          "n": 27,
-          "similarity": 0.852
-        }
-      ]
-    },
-    {
-      "deal": "Werewolf Therapeutics / Ambros Therapeutics",
-      "query": "Werewolf Therapeutics Ambros Therapeutics acquisition merger deal",
-      "hits": [
-        {
-          "n": 28,
-          "similarity": 0.871
-        },
-        {
-          "n": 29,
-          "similarity": 0.817
-        }
-      ]
-    },
-    {
-      "deal": "MIMEDX / Sanara MedTech",
-      "query": "MIMEDX Sanara MedTech acquisition merger deal",
-      "hits": [
-        {
-          "n": 30,
-          "similarity": 0.841
-        },
-        {
-          "n": 31,
-          "similarity": 0.76
-        },
-        {
-          "n": 32,
-          "similarity": 0.73
-        }
-      ]
-    },
-    {
-      "deal": "Morguard / TD Asset Management",
-      "query": "Morguard TD Asset Management acquisition merger deal",
-      "hits": [
-        {
-          "n": 33,
-          "similarity": 0.807
-        },
         {
           "n": 34,
-          "similarity": 0.677
+          "similarity": 0.829
+        },
+        {
+          "n": 35,
+          "similarity": 0.827
+        },
+        {
+          "n": 36,
+          "similarity": 0.8
+        },
+        {
+          "n": 37,
+          "similarity": 0.79
+        },
+        {
+          "n": 38,
+          "similarity": 0.772
+        },
+        {
+          "n": 39,
+          "similarity": 0.768
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 176,
-    "headlines_new": 168,
-    "index_size": 2467,
-    "deals_found": 38,
+    "headlines_fetched": 177,
+    "headlines_new": 102,
+    "index_size": 2556,
+    "deals_found": 27,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19
