@@ -406,6 +406,13 @@
    "found": 27,
    "new": 3,
    "cumulative": 315
+  },
+  {
+   "date": "2026-12-30",
+   "shown": 8,
+   "found": 31,
+   "new": 7,
+   "cumulative": 319
   }
  ],
  "deals": {
@@ -3294,13 +3301,70 @@
    "acquirer": "Wolters Kluwer",
    "target": "AgileMD",
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "stage": "Completed"
+   "last_seen": "2026-12-30",
+   "stage": "Announced"
+  },
+  "naver|dunamu": {
+   "acquirer": "Naver",
+   "target": "Dunamu",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "stage": "Terminated",
+   "value": "$11 billion",
+   "usd": 11000000000.0
+  },
+  "oracle|openai": {
+   "acquirer": "Oracle",
+   "target": "OpenAI",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "stage": "Completed",
+   "value": "$15.7 Billion",
+   "usd": 15700000000.0
+  },
+  "yes bank|smbc india branch": {
+   "acquirer": "YES Bank",
+   "target": "SMBC India Branch",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "stage": "Pending approval"
+  },
+  "hedge funds|trump officials": {
+   "acquirer": "Hedge Funds",
+   "target": "Trump Officials",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "stage": "Rumored"
+  },
+  "mtn|telkom": {
+   "acquirer": "MTN",
+   "target": "Telkom",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "stage": "Rumored"
+  },
+  "altria japan tobacco|imperial brands": {
+   "acquirer": "Altria, Japan Tobacco",
+   "target": "Imperial Brands",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "stage": "Announced",
+   "value": "\u00a340",
+   "usd": null
+  },
+  "interactive strength|stepr": {
+   "acquirer": "Interactive Strength",
+   "target": "STEPR",
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "stage": "Completed",
+   "value": "$6.4M",
+   "usd": 6400000.0
   }
  },
  "totals": {
-  "deals": 315,
-  "with_usd_value": 155,
-  "usd": 1168682700000.0
+  "deals": 319,
+  "with_usd_value": 158,
+  "usd": 1195389100000.0
  }
 }
