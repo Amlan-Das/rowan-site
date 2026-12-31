@@ -413,6 +413,13 @@
    "found": 31,
    "new": 7,
    "cumulative": 319
+  },
+  {
+   "date": "2026-12-31",
+   "shown": 8,
+   "found": 39,
+   "new": 7,
+   "cumulative": 325
   }
  ],
  "deals": {
@@ -2766,7 +2773,7 @@
    "acquirer": "Zscaler",
    "target": "CrowdStrike",
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-31",
    "stage": "Announced",
    "value": "$43.9 billion",
    "usd": 43900000000.0
@@ -3360,11 +3367,66 @@
    "stage": "Completed",
    "value": "$6.4M",
    "usd": 6400000.0
+  },
+  "carlyle|gpi": {
+   "acquirer": "Carlyle",
+   "target": "GPI",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "stage": "Announced",
+   "value": "\u20ac434.8M",
+   "usd": null
+  },
+  "berger paints|rocland": {
+   "acquirer": "Berger Paints",
+   "target": "Rocland",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "stage": "Completed"
+  },
+  "blueport acquisition|singauto": {
+   "acquirer": "Blueport Acquisition",
+   "target": "SingAuto",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "stage": "Pending approval"
+  },
+  "sim|american industrial technologies": {
+   "acquirer": "SIM",
+   "target": "American Industrial Technologies",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "stage": "Announced",
+   "value": "$450 Million",
+   "usd": 450000000.0
+  },
+  "cybersecurity giant|miami tech firm": {
+   "acquirer": "Cybersecurity giant",
+   "target": "Miami tech firm",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "stage": "Announced",
+   "value": "$6.3 billion",
+   "usd": 6300000000.0
+  },
+  "kingston collection|dartmouth mall": {
+   "acquirer": "Kingston Collection",
+   "target": "Dartmouth Mall",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "stage": "Rumored"
+  },
+  "shoals|array technologies": {
+   "acquirer": "Shoals",
+   "target": "Array Technologies",
+   "first_seen": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "stage": "Announced"
   }
  },
  "totals": {
-  "deals": 319,
-  "with_usd_value": 158,
-  "usd": 1195389100000.0
+  "deals": 325,
+  "with_usd_value": 160,
+  "usd": 1202139100000.0
  }
 }
