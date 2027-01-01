@@ -420,6 +420,13 @@
    "found": 39,
    "new": 7,
    "cumulative": 325
+  },
+  {
+   "date": "2027-01-01",
+   "shown": 8,
+   "found": 36,
+   "new": 5,
+   "cumulative": 329
   }
  ],
  "deals": {
@@ -576,7 +583,7 @@
    "acquirer": "Magnolia Oil & Gas",
    "target": "WildFire",
    "first_seen": "2026-10-08",
-   "last_seen": "2026-12-03",
+   "last_seen": "2027-01-01",
    "stage": "Announced",
    "value": "$4 Billion",
    "usd": 4000000000.0
@@ -2108,7 +2115,7 @@
    "acquirer": "CrowdStrike",
    "target": "Zscaler",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-27",
+   "last_seen": "2027-01-01",
    "stage": "Announced",
    "value": "$44 billion",
    "usd": 44000000000.0
@@ -3381,7 +3388,7 @@
    "acquirer": "Berger Paints",
    "target": "Rocland",
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "stage": "Completed"
   },
   "blueport acquisition|singauto": {
@@ -3422,11 +3429,52 @@
    "first_seen": "2026-12-31",
    "last_seen": "2026-12-31",
    "stage": "Announced"
+  },
+  "bridgepoint|ekf diagnostics": {
+   "acquirer": "Bridgepoint",
+   "target": "EKF Diagnostics",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "stage": "Rumored"
+  },
+  "perion shareholders|affle": {
+   "acquirer": "Perion shareholders",
+   "target": "Affle",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "stage": "Terminated",
+   "value": "$420 million",
+   "usd": 420000000.0
+  },
+  "baazar style retail|high spirit": {
+   "acquirer": "Baazar Style Retail",
+   "target": "High Spirit",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "stage": "Announced"
+  },
+  "acast|libsyn": {
+   "acquirer": "Acast",
+   "target": "Libsyn",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "stage": "Announced",
+   "value": "$106 million",
+   "usd": 106000000.0
+  },
+  "imperial brands|altria and japan tobacco": {
+   "acquirer": "Imperial Brands",
+   "target": "Altria and Japan Tobacco",
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "stage": "Announced",
+   "value": "\u00a330.2 billion",
+   "usd": null
   }
  },
  "totals": {
-  "deals": 325,
-  "with_usd_value": 160,
-  "usd": 1202139100000.0
+  "deals": 329,
+  "with_usd_value": 162,
+  "usd": 1202665100000.0
  }
 }

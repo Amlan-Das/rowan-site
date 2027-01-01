@@ -1,51 +1,111 @@
 {
-  "date": "Thursday, December 31",
-  "generated_at": "2026-12-31T18:51:52.510156+00:00",
+  "date": "Friday, January 01",
+  "generated_at": "2027-01-01T19:03:26.715602+00:00",
   "model": "llama3.2:3b",
   "embed_model": "nomic-embed-text",
-  "lede": "Carlyle and GPI are taking an Italian firm private in a €434.8M deal, with the next step unclear.",
+  "lede": "Bridgepoint is making a takeover approach for EKF Diagnostics, a deal still in its early stages.",
   "deals": [
     {
-      "acquirer": "Carlyle",
-      "target": "GPI",
-      "value": "€434.8M",
+      "acquirer": "Bridgepoint",
+      "target": "EKF Diagnostics",
+      "value": "",
       "pinned": false,
-      "stage": "Announced",
-      "articles": 4,
-      "outlets": 4,
-      "latest": "2026-12-31T17:43:52+00:00",
+      "stage": "Rumored",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2027-01-01T18:20:00+00:00",
       "sources": [
         1,
-        2,
-        3,
-        4
+        2
       ],
       "stripped": [],
-      "headline": "Carlyle and GPI Team Up",
-      "body": "Carlyle and GPI are taking an Italian firm private [1, 2, 3]. The deal is valued at €434.8M [2, 3, 4]. The next step is unclear [1, 2, 3].",
+      "headline": "Bridgepoint to buy EKF Diagnostics",
+      "body": "Bridgepoint is making a takeover approach for EKF Diagnostics [1, 2]. The deal is still in the early stages [1, 2]. No further details have been released [1, 2].",
       "found": [
         {
           "n": 1,
-          "acquirer": "Carlyle",
-          "target": "GPI",
+          "acquirer": "Bridgepoint",
+          "target": "EKF Diagnostics",
           "stage": "Announced"
         },
         {
           "n": 2,
-          "acquirer": "Carlyle",
-          "target": "GPI",
+          "acquirer": "Bridgepoint",
+          "target": "EKF Diagnostics",
           "stage": "Announced"
-        },
+        }
+      ]
+    },
+    {
+      "acquirer": "Perion shareholders",
+      "target": "Affle",
+      "value": "$420 million",
+      "pinned": false,
+      "stage": "Terminated",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2027-01-01T10:36:00+00:00",
+      "sources": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "stripped": [
+        1,
+        2
+      ],
+      "headline": "Perion Acquisition by Affle Terminated",
+      "body": "The deal was previously approved by Perion shareholders and Affle's 3i Limited [3, 4]. However, the termination comes after a competing bid proposal was withdrawn [5, 7].",
+      "found": [
         {
           "n": 3,
-          "acquirer": "Carlyle",
-          "target": "GPI",
+          "acquirer": "Perion shareholders",
+          "target": "Affle",
           "stage": "Completed"
         },
         {
           "n": 4,
-          "acquirer": "Carlyle, FM",
-          "target": "GPI",
+          "acquirer": "Perion",
+          "target": "Affle 3i Limited",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "CrowdStrike",
+      "target": "Zscaler",
+      "value": "$44 billion",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 2,
+      "outlets": 2,
+      "latest": "2027-01-01T08:00:00+00:00",
+      "sources": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "stripped": [],
+      "headline": "CrowdStrike to buy Zscaler",
+      "body": "CrowdStrike plans to acquire Zscaler in an all-stock deal [11, 9]. The deal is valued at approximately $44 billion [9, 10]. The acquisition is expected to be completed soon [12].",
+      "found": [
+        {
+          "n": 9,
+          "acquirer": "CrowdStrike",
+          "target": "Zscaler",
+          "stage": "Announced"
+        },
+        {
+          "n": 10,
+          "acquirer": "CrowdStrike",
+          "target": "Zscaler",
           "stage": "Announced"
         }
       ]
@@ -58,297 +118,236 @@
       "stage": "Completed",
       "articles": 2,
       "outlets": 2,
-      "latest": "2026-12-31T16:19:43+00:00",
-      "sources": [
-        5,
-        6
-      ],
-      "stripped": [],
-      "headline": "Berger Paints Acquires Rocland",
-      "body": "Berger Paints acquires Rocland for ₹20.94 crore [5, 6]. The deal is now completed [5, 6].",
-      "found": [
-        {
-          "n": 5,
-          "acquirer": "Berger Paints",
-          "target": "Rocland",
-          "stage": "Completed"
-        },
-        {
-          "n": 6,
-          "acquirer": "Berger Paints",
-          "target": "Rocland",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Blueport Acquisition",
-      "target": "SingAuto",
-      "value": "",
-      "pinned": false,
-      "stage": "Pending approval",
-      "articles": 2,
-      "outlets": 2,
-      "latest": "2026-12-31T11:15:25+00:00",
-      "sources": [
-        7,
-        8
-      ],
-      "stripped": [],
-      "headline": "Blueport Acquisition and SingAuto",
-      "body": "Blueport Acquisition and SingAuto are a business combination [7, 8]. The deal is pending approval [7, 8].",
-      "found": [
-        {
-          "n": 7,
-          "acquirer": "Blueport Acquisition",
-          "target": "SingAuto",
-          "stage": "Announced"
-        },
-        {
-          "n": 8,
-          "acquirer": "Blueport Acquisition Ltd",
-          "target": "SINGAUTO Inc.",
-          "stage": "Announced"
-        }
-      ]
-    },
-    {
-      "acquirer": "Zscaler",
-      "target": "CrowdStrike",
-      "value": "",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 2,
-      "outlets": 1,
-      "latest": "2026-12-31T13:07:59+00:00",
-      "sources": [
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15
-      ],
-      "stripped": [],
-      "headline": "Zscaler and CrowdStrike Deal",
-      "body": "Zscaler and CrowdStrike have agreed to a deal, but the stock price is now too expensive [9, 14]. The CEO of Zscaler says the deal was sparked by 'AI attacks' and hackers have no inertia [10]. The acquisition is valued at approximately $43.9 billion and has been announced [11, 12]. The deal was announced and CrowdStrike plans to acquire Zscaler [13, 15].",
-      "found": [
-        {
-          "n": 9,
-          "acquirer": "Zscaler",
-          "target": "CrowdStrike",
-          "stage": "Completed"
-        },
-        {
-          "n": 10,
-          "acquirer": "Zscaler",
-          "target": "CrowdStrike",
-          "stage": "Rumored"
-        }
-      ]
-    },
-    {
-      "acquirer": "SIM",
-      "target": "American Industrial Technologies",
-      "value": "$450 Million",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 2,
-      "outlets": 1,
-      "latest": "2026-12-31T11:03:26+00:00",
+      "latest": "2026-12-31T16:20:52+00:00",
       "sources": [
         16,
         17
       ],
       "stripped": [],
-      "headline": "SIM and American Industrial Technologies Merger",
-      "body": "SIM and American Industrial Technologies are merging in a $450 million deal [16, 17]. The deal will see SIM Acquisition Corp. go public on Nasdaq [17].",
+      "headline": "Berger Paints Acquires Rocland",
+      "body": "Berger Paints has acquired Rocland [16, 17]. The deal is now completed [16, 17].",
       "found": [
         {
           "n": 16,
-          "acquirer": "SIM",
-          "target": "American Industrial Technologies",
-          "stage": "Announced"
+          "acquirer": "Berger Paints",
+          "target": "Rocland",
+          "stage": "Completed"
         },
         {
           "n": 17,
-          "acquirer": "SIM Acquisition Corp.",
-          "target": "American Industrial Technologies",
+          "acquirer": "Berger Paints India Limited",
+          "target": "Rocland",
+          "stage": "Completed"
+        }
+      ]
+    },
+    {
+      "acquirer": "Magnolia Oil & Gas",
+      "target": "WildFire",
+      "value": "$4 Billion",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 2,
+      "outlets": 1,
+      "latest": "2026-12-31T18:42:59+00:00",
+      "sources": [
+        18,
+        19,
+        20
+      ],
+      "stripped": [],
+      "headline": "Magnolia Oil & Gas Buys WildFire",
+      "body": "Magnolia Oil & Gas is acquiring WildFire Energy [20]. The deal was announced on December 31, 2021 [18, 19]. The acquisition was completed on an unspecified date [20].",
+      "found": [
+        {
+          "n": 18,
+          "acquirer": "Magnolia Oil & Gas",
+          "target": "WildFire",
+          "stage": "Announced"
+        },
+        {
+          "n": 19,
+          "acquirer": "Magnolia Oil & Gas",
+          "target": "WildFire Energy",
           "stage": "Announced"
         }
       ]
     },
     {
-      "acquirer": "Cybersecurity giant",
-      "target": "Miami tech firm",
-      "value": "$6.3 billion",
-      "pinned": false,
-      "stage": "Announced",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-31T17:13:00+00:00",
-      "sources": [
-        18
-      ],
-      "stripped": [],
-      "headline": "Miami tech firm acquired by cybersecurity giant",
-      "body": "A Miami tech firm has been acquired by a cybersecurity giant [18]. The deal is an all-cash transaction [18]. No further details are available [18].",
-      "found": [
-        {
-          "n": 18,
-          "acquirer": "Cybersecurity giant",
-          "target": "Miami tech firm",
-          "stage": "Completed"
-        }
-      ]
-    },
-    {
-      "acquirer": "Kingston Collection",
-      "target": "Dartmouth Mall",
-      "value": "",
-      "pinned": false,
-      "stage": "Rumored",
-      "articles": 1,
-      "outlets": 1,
-      "latest": "2026-12-31T16:55:00+00:00",
-      "sources": [
-        19
-      ],
-      "stripped": [],
-      "headline": "Kingston Collection and Dartmouth Mall Acquisition Talks",
-      "body": "Kingston Collection and Dartmouth Mall are in acquisition talks [19]. No further information is available at this time [19].",
-      "found": [
-        {
-          "n": 19,
-          "acquirer": "Kingston Collection",
-          "target": "Dartmouth Mall",
-          "stage": "Pending approval"
-        }
-      ]
-    },
-    {
-      "acquirer": "Shoals",
-      "target": "Array Technologies",
+      "acquirer": "Baazar Style Retail",
+      "target": "High Spirit",
       "value": "",
       "pinned": false,
       "stage": "Announced",
       "articles": 1,
       "outlets": 1,
-      "latest": "2026-12-31T16:23:37+00:00",
+      "latest": "2027-01-01T18:17:33+00:00",
       "sources": [
-        20
+        21
       ],
-      "stripped": [
-        1
-      ],
-      "headline": "Shoals and Array Technologies Merger Announced",
-      "body": "Array Technologies has announced a merger with Shoals, a leading provider of solar energy solutions [20]. The deal is expected to create a leading player in the solar energy industry [20]. No further details on the deal's terms or timeline have been released [20].",
+      "stripped": [],
+      "headline": "Baazar Style Retail to Acquire High Spirit",
+      "body": "Baazar Style Retail plans to acquire High Spirit [21]. The deal is valued at Rs 400 crore [21]. No further details are available [21].",
       "found": [
         {
-          "n": 20,
-          "acquirer": "Shoals",
-          "target": "Array Technologies",
-          "stage": "Completed"
+          "n": 21,
+          "acquirer": "Baazar Style Retail",
+          "target": "High Spirit",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Acast",
+      "target": "Libsyn",
+      "value": "$106 million",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2027-01-01T17:21:20+00:00",
+      "sources": [
+        22,
+        23
+      ],
+      "stripped": [],
+      "headline": "Acast to buy Libsyn",
+      "body": "Acast is buying Libsyn [22, 23]. The deal has been completed [23]. Nothing new is reported [22].",
+      "found": [
+        {
+          "n": 22,
+          "acquirer": "Acast",
+          "target": "Libsyn",
+          "stage": "Announced"
+        }
+      ]
+    },
+    {
+      "acquirer": "Imperial Brands",
+      "target": "Altria and Japan Tobacco",
+      "value": "£30.2 billion",
+      "pinned": false,
+      "stage": "Announced",
+      "articles": 1,
+      "outlets": 1,
+      "latest": "2027-01-01T15:08:25+00:00",
+      "sources": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "stripped": [],
+      "headline": "Imperial Brands Takeover Bid",
+      "body": "Imperial Brands is considering a £30.2 billion takeover bid from Altria and Japan Tobacco [24, 28]. Altria and Japan Tobacco have submitted a fourth takeover bid for Imperial Brands at £38.50 per share [26]. The takeover bid has been increased to $36.4 billion [27]. Imperial Brands provisionally backs a 'final' US$38.5-billion takeover bid [28].",
+      "found": [
+        {
+          "n": 24,
+          "acquirer": "Imperial Brands",
+          "target": "Altria and Japan Tobacco",
+          "stage": "Rumored"
         }
       ]
     }
   ],
   "also": [
     {
-      "n": 21,
-      "note": "The White House fires an ally of a former Trump official who criticized Iran war [21]."
+      "n": 31,
+      "note": "NDTV reports on the latest tech news, including the best audio wearable of 2026 [31]."
     },
     {
-      "n": 22,
-      "note": "OppFi's stock is down today due to a called-off merger deal [22]."
+      "n": 32,
+      "note": "yespress.io reports on a recent development, but no details are available [32]."
     },
     {
-      "n": 23,
-      "note": "Billionaire George Soros' fund bought 3.6 million shares of a power company before a $10.7 billion buyout [23]."
+      "n": 33,
+      "note": "MMA Fighting reports on a recent statement from an executive, but no details are available [33]."
     }
   ],
-  "brief": "Carlyle and GPI are taking an Italian firm private in a €434.8M deal, with the next step unclear.\n\nCarlyle / GPI (Announced): Carlyle and GPI Team Up. Carlyle and GPI are taking an Italian firm private [1, 2, 3]. The deal is valued at €434.8M [2, 3, 4]. The next step is unclear [1, 2, 3].\nBerger Paints / Rocland (Completed): Berger Paints Acquires Rocland. Berger Paints acquires Rocland for ₹20.94 crore [5, 6]. The deal is now completed [5, 6].\nBlueport Acquisition / SingAuto (Pending approval): Blueport Acquisition and SingAuto. Blueport Acquisition and SingAuto are a business combination [7, 8]. The deal is pending approval [7, 8].\nZscaler / CrowdStrike (Announced): Zscaler and CrowdStrike Deal. Zscaler and CrowdStrike have agreed to a deal, but the stock price is now too expensive [9, 14]. The CEO of Zscaler says the deal was sparked by 'AI attacks' and hackers have no inertia [10]. The acquisition is valued at approximately $43.9 billion and has been announced [11, 12]. The deal was announced and CrowdStrike plans to acquire Zscaler [13, 15].\nSIM / American Industrial Technologies (Announced): SIM and American Industrial Technologies Merger. SIM and American Industrial Technologies are merging in a $450 million deal [16, 17]. The deal will see SIM Acquisition Corp. go public on Nasdaq [17].\nCybersecurity giant / Miami tech firm (Announced): Miami tech firm acquired by cybersecurity giant. A Miami tech firm has been acquired by a cybersecurity giant [18]. The deal is an all-cash transaction [18]. No further details are available [18].\nKingston Collection / Dartmouth Mall (Rumored): Kingston Collection and Dartmouth Mall Acquisition Talks. Kingston Collection and Dartmouth Mall are in acquisition talks [19]. No further information is available at this time [19].\nShoals / Array Technologies (Announced): Shoals and Array Technologies Merger Announced. Array Technologies has announced a merger with Shoals, a leading provider of solar energy solutions [20]. The deal is expected to create a leading player in the solar energy industry [20]. No further details on the deal's terms or timeline have been released [20].\n\nAlso worth knowing:\n- The White House fires an ally of a former Trump official who criticized Iran war [21].\n- OppFi's stock is down today due to a called-off merger deal [22].\n- Billionaire George Soros' fund bought 3.6 million shares of a power company before a $10.7 billion buyout [23].",
+  "brief": "Bridgepoint is making a takeover approach for EKF Diagnostics, a deal still in its early stages.\n\nBridgepoint / EKF Diagnostics (Rumored): Bridgepoint to buy EKF Diagnostics. Bridgepoint is making a takeover approach for EKF Diagnostics [1, 2]. The deal is still in the early stages [1, 2]. No further details have been released [1, 2].\nPerion shareholders / Affle (Terminated): Perion Acquisition by Affle Terminated. The deal was previously approved by Perion shareholders and Affle's 3i Limited [3, 4]. However, the termination comes after a competing bid proposal was withdrawn [5, 7].\nCrowdStrike / Zscaler (Announced): CrowdStrike to buy Zscaler. CrowdStrike plans to acquire Zscaler in an all-stock deal [11, 9]. The deal is valued at approximately $44 billion [9, 10]. The acquisition is expected to be completed soon [12].\nBerger Paints / Rocland (Completed): Berger Paints Acquires Rocland. Berger Paints has acquired Rocland [16, 17]. The deal is now completed [16, 17].\nMagnolia Oil & Gas / WildFire (Announced): Magnolia Oil & Gas Buys WildFire. Magnolia Oil & Gas is acquiring WildFire Energy [20]. The deal was announced on December 31, 2021 [18, 19]. The acquisition was completed on an unspecified date [20].\nBaazar Style Retail / High Spirit (Announced): Baazar Style Retail to Acquire High Spirit. Baazar Style Retail plans to acquire High Spirit [21]. The deal is valued at Rs 400 crore [21]. No further details are available [21].\nAcast / Libsyn (Announced): Acast to buy Libsyn. Acast is buying Libsyn [22, 23]. The deal has been completed [23]. Nothing new is reported [22].\nImperial Brands / Altria and Japan Tobacco (Announced): Imperial Brands Takeover Bid. Imperial Brands is considering a £30.2 billion takeover bid from Altria and Japan Tobacco [24, 28]. Altria and Japan Tobacco have submitted a fourth takeover bid for Imperial Brands at £38.50 per share [26]. The takeover bid has been increased to $36.4 billion [27]. Imperial Brands provisionally backs a 'final' US$38.5-billion takeover bid [28].\n\nAlso worth knowing:\n- NDTV reports on the latest tech news, including the best audio wearable of 2026 [31].\n- yespress.io reports on a recent development, but no details are available [32].\n- MMA Fighting reports on a recent statement from an executive, but no details are available [33].",
   "sources": [
     {
       "n": 1,
-      "title": "Carlyle teams up with GPI founder Manzana's FM to take Italian firm private",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObVR4VjRINkZMai1wWkJRMzFzczVOSWhGVTZVN3ZZZFlxb2d6djRkTi1Nb3RsV1BELVoySW1vZHJHQWc4UDRwOGEzOWNWbzRrTFVrWm1pS0xUa3B0TzJINVFRQlJHYmpVMkdnQTBsM2g4V0thX3VUSmhTUGg5bnpnbzkwWnF5SzhwYmpCUEp1NFdRNmxNUHAySHY4b1NvcVhJNmxYNVNaMTFLdWIzNlMwa2ZuazkzZ2xHd2dJdXQzcngyRndMSVE?oc=5",
-      "snippet": "Reuters",
-      "published": "2026-12-31T17:43:52+00:00"
+      "title": "Bridgepoint in takeover approach for EKF Diagnostics",
+      "source": "The Times",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGZQSkRuRlJWU2xEZzFVNzJEaXFCMlpuaDBXMG13WVlFQzFCVjN1d0pqdmszWWxhT2pxeDd3TlpRbjVJZEM0RkxlNEJ5VzlwWFoycEhkcWFNV0hiZmxveEZoRDJIb19ldUlhYkhvb1NFZmpuVFlTVW1RN3NUNmhVUEYwOUNZWWpWT1M4UVlHS0l0UnljLUd5OVJ4Y1J2VDZ0TW1TNjZhV2xYVGFPSXBMcmZUY2JJTzV6bGFVUUxEQQ?oc=5",
+      "snippet": "The Times",
+      "published": "2027-01-01T18:20:00+00:00"
     },
     {
       "n": 2,
-      "title": "Carlyle, GPI founder launch €434.8M bid to take Italian firm private",
-      "source": "Dealroom",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzExbWxrT181RG9JblRLdFlmWkt4VEphUkR3Z3FvcmdOQ1JjemtTSWRwOFppSHVSOTNrejNWbjV2SElrcE1obkVfQ2F3aWxlUVZ5M2NKR083SHczZjdHVW4yYzhLVUdqUUdMdTJKdlhoZzcyNlhheUtQdmNPc2g3WURxTEZQOWl3VG9icnVEbS1JSVlvMjBnbXIzVVVYMmpHclE?oc=5",
-      "snippet": "Dealroom",
-      "published": "2026-12-31T15:38:58+00:00"
+      "title": "Bridgepoint eyes take-private of London-listed EKF Diagnostics",
+      "source": "Sky News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbl8zTkpmU2FKM0RmdjFla3UzdzBDLUpWN2R6dDhZd2p1Y192MENhMTlmT3lQWV82TWJSSFhGc2NXQ1c2bl95S282eTRHYnFCQ3ZVaFliRFNmaG9lQUEtZXNQQzdqZktVemtCbFhtbXprOTNweE1PenBPNEEzb1hVcjBTdDY1dDhJSjZRbkI3VWg5bDRlc0ZMamhwSmZiUVk?oc=5",
+      "snippet": "Sky News",
+      "published": "2027-01-01T12:00:15+00:00"
     },
     {
       "n": 3,
-      "title": "Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation",
-      "source": "Private Equity Wire",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVTFiUm9ZVlF5YnhYM251dG1OOS1rcDlRRm1NMmdGamtyVnR2M1lSR0R4QUxPVnp4MkJ6c1N1WnBua1VJSi1nTEdCazVMX0xqOEJwajZWR3ZnN2g5dUxfTnlUcFJUVjBLejRBWk00V3plSkdMdVA5dzQxUGUzeTYyUVJyR21zR1kxbXFBbXhLN1VMWDhiTkhMelBiTmJSSnBDUkZtNFBlSC1qdDg?oc=5",
-      "snippet": "Private Equity Wire",
-      "published": "2026-12-31T15:30:10+00:00"
+      "title": "Perion shareholders approve $420 million sale to India's Affle after rival bid collapses",
+      "source": "CTech by Calcalist",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vRUJKTGtmWlBERm9WRHZ4TWdzVmJMRmh2NEZaRWJxTzAzLS0xLV9rTjZLQU5DbU9ta0V6Z2g2cFpXdFN4d3U0dUwzOWNqYVRkdEtRaEtOMzRDTUJfdEgyR0tSdDF0aWs?oc=5",
+      "snippet": "CTech by Calcalist",
+      "published": "2027-01-01T10:36:00+00:00"
     },
     {
       "n": 4,
-      "title": "Carlyle, FM Launch €435M Offer to Take Italy's GPI Private",
-      "source": "Global Banking & Finance Review",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeTJRcm5qdkllLVI3MkJ5dmotTEQwU2x3Mkw5U0ZoeC16RDU4dkw2R0ZUbHdpRGhMenhLZ3IwNDNpaWZoa2NQVktBZGd1aDVIUEl5NU16WVdJd2lXUlV0XzN3bkp1V0VVWGtvRDNxQS1OWGNRNmgwY1J2SEktZWNOaEhVZUZTanJxZUdTQmsyUkxfZzFhcTRZT0l1MlZxZnpE?oc=5",
-      "snippet": "Global Banking & Finance Review",
-      "published": "2026-12-31T10:26:43+00:00"
+      "title": "Affle 3i Limited Says Perion Merger Approved for Early 2027 Close",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQU5nck9yNHotQnlTZnpMWkxwMVYzNUtiVE1WRGh2UTRMQ3Jhcl83OV85d2h4TzF4ODZEZTVYSnFaWUVuNmU1U1VFOW1sRnJ2cUlERl9XMzBON1dNbkF1OHJqQkxyd1pHaHF1RkhLdGJhbFBkNHdEUHV0dlFJYU9QQmlveGNWcDVXYXc?oc=5",
+      "snippet": "Multibagg AI",
+      "published": "2027-01-01T02:39:14+00:00"
     },
     {
       "n": 5,
-      "title": "Berger Paints completes ₹20.94 crore acquisition of Rocland",
-      "source": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzBoUEFCeU9tZDNCMHBCMjZDcVRBWEV5aXp3WU5abGxEdnlaMFNpVnMxdjFMN0NFRHRIYms2X0xlS2tmNkNWd3RIRXhfZ3ZGME9FZS1ndFlPMzJ4LXpBM2hOWmRnM3djaDJXdGVxSkpSLWtMWjV3UUlsX3VYbkJscXlRM3ZrdUlucE1xdjdYczZLajg0TTlaVEU2WGNyYkFiN2xSemloaDJfNGZaX2ZFa1hR?oc=5",
-      "snippet": "scanx.trade",
-      "published": "2026-12-31T16:19:43+00:00"
+      "title": "Affle's $420 million Perion acquisition clears competing bid hurdle as rival withdraws proposal",
+      "source": "Storyboard18",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMUdLY0JVd2RqODl2M1NhUlloNTYtckRxN0NoZkZrRnFZUzEtMnV6UVdBS29VdWs2X1I3cUJoblRQZVc2S2VaRV90SzVDa0JmNU9HMFM2OFVfZnRCOGJCZlJaSmp5UzBZdW5kYk9FMGpBeGMzN3lHLTh5dHRxSzNFVFZDcjdYQkdoelh6R3Q1NnJKX3RuMnV5aVBWRGpfNnQyenQ4UEtTOHRaMk5qaW5XUjVQQXROV1hRQmxDWVk0VFlFSlM1UjFBeHUyT05XeVIxS2NRMlNBRl9QMVl1SmJj0gHkAUFVX3lxTE9Va01XcnNZYy1Fb2JtclI4bU1Bd01WVndGbTlTbVozZVR1Wm1odHY0ZHZmNEtMei1pREczeU1QTUc4M2VvTDNVX0JWcjNPRlE0T2ZpRGpmR1VlejViaGp3V3gxcWZzZHN2VkUzSTh1ZUkyc0s0UkZGNlNNV0ttSjM3SVBnV2hmMFRJX2NFUHN4RGFBMk83MS1fSDF4ay1hd252MVZBT1hXSXZlZklkSVBIRmRjSzZLaEctaF9WbVFocUFtR2t4enk1R1NLT0MwTHZqQ2Z1M1B3aDltVTBWLVBDTUNvSQ?oc=5",
+      "snippet": "Storyboard18",
+      "published": "2026-12-21T02:31:34+00:00"
     },
     {
       "n": 6,
-      "title": "Berger Paints India Limited Completes 100% Rocland Acquisition",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmJSOXlpVmFaNVVPdG90TDNlZUMxeTRWbkZWUTFMajd5d0x0UHVJaVpuRVRZVUZQT2VxbHUxRWR1b0x3RTZVV2EzUkZGLVE2VWRJdTcyQWhtdzg4bHE4UUphZXhmaS1QZG81bVRwMWUxV3RreXF1X2dTQWdWMFgtSDdsYlN6YWcwQzZaNHpFYzR1WFV2?oc=5",
-      "snippet": "Multibagg AI",
-      "published": "2026-12-31T16:15:07+00:00"
+      "title": "Perion Announces Next Steps in Merger with Affle",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xb2FRUjM2WkNlSkRHcFZDVGVJd2tXalQ5ZVZwdkJLZnpGYlpLME84TnpMVFE3ekYzaGcyTkNSNXhNMUpjdF8xTHFSbkxXMXc5R1dxMndNV3hGTmtNd1FhdkY1bDdNYjQwVURTaEdiOG9YWnFFazJzVW84VlM?oc=5",
+      "snippet": "Nasdaq",
+      "published": "2026-12-21T11:29:00+00:00"
     },
     {
       "n": 7,
-      "title": "Blueport Acquisition Shareholders Approve SingAuto Business Combination",
-      "source": "kalkine.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjk0aklhMTlZWTBuU01hZHdEUl9oNTh4RGFmeTFMYno2c1RtT0YtdXBGODJGbURUNjRqdTNkczNmU2ZWbGhiZHhmX0lvQVp5X0lGZ2l5bXhNd0gyZ0tCNUVPQnMyLXU0WVZBWHpHQ1JMeWQzX0czdnRSZEhKbjAxSXhhdGdCZV94RUpBaXhuamRZUU90clNJcy13bkpYakYwOWhTdXNTZzNzODB5eFlJ?oc=5",
-      "snippet": "kalkine.com",
-      "published": "2026-12-31T11:15:25+00:00"
+      "title": "Perion announces next steps in merger with Affle after competing proposal withdrawal",
+      "source": "PropNewsTime",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQTVnZDY5Q05JaWszWUlpdTI2bGxmeFpSNFhoNlpDb2Z4VHNEYlNDMGszMzFHX1VBb0tvblVOTHZvZFJ4ZjZKa3d2Y0RUc3VFak43dFNjbnFlY1VZcjh1bXlLaHJsVG04dVd1M3RDNGNFY2VreDlUS1VQbzZQVDdCVU45a182ZDdScmtiRWtMWS14bnpEQm9mSWhTeTdyUzBDZDQtUlBtYkw2Um9uU0JLdDZNRlVxdHV2eGc5dWJHYmdrSHNDRVN2TUdvYXU5QzJiZEE?oc=5",
+      "snippet": "PropNewsTime",
+      "published": "2026-12-24T18:30:00+00:00"
     },
     {
       "n": 8,
-      "title": "Blueport Acquisition Ltd and SINGAUTO Inc. Announce Shareholder Approval of Business Combination",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSlVmSHVEQXFzT0R1QkNwUGtUWmNkZE5fZkxlZnRPWUo2N2xDT3N4dVczWnB4YW53QVJtcHJiOV8tQUowZlJvMDRmRm5INU9iUXhtdzRqT092LWIyZlN2MUs1ZGxPdFFmdUw4NENQalVZeno1ZmJ5RnMwdVJjaXFqTjJMZ3Vxc2FLSVNlWENHLUdVcU5lUG95UUJfYnBzMjBoNmk2cQ?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-31T09:00:00+00:00"
+      "title": "Perion Announces Next Steps in Merger with Affle",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUmRqcGhVT0tGWTZVWmdzZzBqdDAxUk5yWkZNSldNWDJUUVdKY2padVF5U2MwRWhpNnJ3ZUNMb1JDc28yNjhXSnA0WkVIRGVhQk5paFZZaVhMM2FNa1hpN0VzQkZIM1Z0M01kRHpYcHctQ0s0b0d4ZnVaZWpDVmFjTk1fVWxWSTQ3LUZZ?oc=5",
+      "snippet": "Yahoo Finance Singapore",
+      "published": "2026-12-20T11:00:00+00:00"
     },
     {
       "n": 9,
+      "title": "Key facts: CrowdStrike to buy Zscaler for about $44 billion; ARR record; $300 targets set",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZkY4OUxUOXoyNGd3dFZMUTQ1dTRFLUFiU2h4RWpNSmhDeU1yT09ma3Z6R24zZGk2MXlnbktsdEwwSHdZako5SnVzb19ucXRTUk9UVkRpMkk3WDdfNGJzMDh5bGd1cGJDc1hMdjM4STh3WlNaRjFFMXhXYnhlQTU5eEltRXZIOWxmd2hnTlo3d2tIM3plOEVZS3lReFJLdHFjUGV4dVU3VTVFS1J6dFUweTFnQUlVSTM1RkFVdllqX2t3V1RYOXlDT0Vvb1RHWjRvYk9ZbFUtOHdCdzBIU25v?oc=5",
+      "snippet": "TradingView",
+      "published": "2027-01-01T08:00:00+00:00"
+    },
+    {
+      "n": 10,
       "title": "Zscaler (ZS) Agrees CrowdStrike Deal, Is The Stock Now Too Expensive?",
       "source": "Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaWppaUY0dUxtMzVEUzAzcks3Rk9PQkhqUnJtdUZXUGFad2JwMlNRbjJJanktOGVkR2VMR3lEdjhWa0dPMFdPM3gzSU9TSkFGWVg5RFV1T2lpNWhYUzE4bENfTE8xb3RZcTBhcHgxZndPNG9aTWozTkRoX0V3aEVGWnhJelJGOGp4dGg1OGR4bFZzN1Fadk1HVnc1TW9LRVFY?oc=5",
       "snippet": "Yahoo Finance",
       "published": "2026-12-31T13:07:59+00:00"
-    },
-    {
-      "n": 10,
-      "title": "Zscaler CEO Says ‘AI Attacks’ Were The ‘Catalyst’ For CrowdStrike Deal — ‘Hackers Have No Inertia’",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdHYyNndHLXc1cC11ZEI2QTNWbmcySEotRjJyM01qME16bnNSYTdGNEotZVA4MVNnQzF1M2E0OTVDM3pOZmNpcDgwMHNsMXl4ekJScDhQMlp3bklBYzgwRFUzRlBXMldSdlYwVW1TM2h4dm1meEE4M2NoYmpIVU1PYm1fSnBpdWYtc21nMU9GOFMyVkRNRUE?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-31T01:55:00+00:00"
     },
     {
       "n": 11,
@@ -376,14 +375,6 @@
     },
     {
       "n": 14,
-      "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPTE5RQkZRRUdteHV5aFZJeDFwazc2OGUxSWYyS0FkeU8wUXNDWHhSd2tvLTBjZnctRFhBMXIzMmJ5ZHBmdzFwMUdpVFZqSGVHNDlnRjl0a0VJZGpEcFdvNjk1Q0RUUTd6M1NHSjcyOE85VjlWOURTaGlseG9abEZpNDdhSUd6c0ZEeDVrb2IzQnpnVVVxa3BkMFNOYmYtYy10SnBrR003OVVXMkZ3eXVNMkFUaExZNlFXc3VDMDc3RXltb0tGaENQcjFUemZkcmE0UExtWUJYdG9nclNnc0hEaFA0MjVXQ0t0aWNkRXJCdGdJbEtBR0p1QVo2ak5OTXFFZVVaSmtSUkN2Y3ZwZnU3R2dWa1QwWUpGVndwRnBQN24zV2RzU3hsVzNheEJ2UlozR3RuVHNyZmo?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-22T15:00:00+00:00"
-    },
-    {
-      "n": 15,
       "title": "CrowdStrike soared 132% in 2026 as George Kurtz went all in with a $44 billion Zscaler deal",
       "source": "CTech by Calcalist",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90Y2hmT0JTQ3hMelBSenFKNFVjNXd4bkEzSFNnT2o2U0xjU0REbkdHRnV6NThSVzFtcnB4SVlJUUg5ZkU0OFpvNkp1RWhBMG96bVctZ0lsT1pGejJueUs2RjBaUWdlRzQ?oc=5",
@@ -391,108 +382,196 @@
       "published": "2026-12-31T08:19:00+00:00"
     },
     {
-      "n": 16,
-      "title": "SIM Acquisition to Merge With American Industrial Technologies in $450 Million Deal",
+      "n": 15,
+      "title": "ZS INVESTIGATION ALERT: Sadis & Goldberg Investigates Merger of Zscaler (ZS) with CrowdStrike Holdings (CRWD) For Breaches of Fiduciary Duties and Unfair Price",
       "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ2toem0wZGtsVk4tTjZSOUhWcUNHQUFHQTVOMU5uMDAtdzYzRW1CUGxDb2VYbUhjenBycWdhT2hrNjMyWUZZME82ZUdLMGJBd21qcm9yWEc1RHh4bFRHbWx0bUhkVURrUnNIbU5IMTJoYklWTVQ3d3lKb2Vpd3daLTRhQVZOM3Y5VEJDM0MtMEVYeU9zal9IazZrdmE5MFQwNzdxTGY3Q21TanNoYy1pUlJvNUd1ZHQyQThLWWk4M0l0czRvUGIza1N5SGRPTFRPaV9reHNUTTFiaEZr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPTE5RQkZRRUdteHV5aFZJeDFwazc2OGUxSWYyS0FkeU8wUXNDWHhSd2tvLTBjZnctRFhBMXIzMmJ5ZHBmdzFwMUdpVFZqSGVHNDlnRjl0a0VJZGpEcFdvNjk1Q0RUUTd6M1NHSjcyOE85VjlWOURTaGlseG9abEZpNDdhSUd6c0ZEeDVrb2IzQnpnVVVxa3BkMFNOYmYtYy10SnBrR003OVVXMkZ3eXVNMkFUaExZNlFXc3VDMDc3RXltb0tGaENQcjFUemZkcmE0UExtWUJYdG9nclNnc0hEaFA0MjVXQ0t0aWNkRXJCdGdJbEtBR0p1QVo2ak5OTXFFZVVaSmtSUkN2Y3ZwZnU3R2dWa1QwWUpGVndwRnBQN24zV2RzU3hsVzNheEJ2UlozR3RuVHNyZmo?oc=5",
       "snippet": "TradingView",
-      "published": "2026-12-31T11:03:26+00:00"
+      "published": "2026-12-22T15:00:00+00:00"
+    },
+    {
+      "n": 16,
+      "title": "Berger Paints completes ₹20.94 crore acquisition of Rocland",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQzBoUEFCeU9tZDNCMHBCMjZDcVRBWEV5aXp3WU5abGxEdnlaMFNpVnMxdjFMN0NFRHRIYms2X0xlS2tmNkNWd3RIRXhfZ3ZGME9FZS1ndFlPMzJ4LXpBM2hOWmRnM3djaDJXdGVxSkpSLWtMWjV3UUlsX3VYbkJscXlRM3ZrdUlucE1xdjdYczZLajg0TTlaVEU2WGNyYkFiN2xSemloaDJfNGZaX2ZFa1hR?oc=5",
+      "snippet": "scanx.trade",
+      "published": "2026-12-31T16:20:52+00:00"
     },
     {
       "n": 17,
-      "title": "American Industrial Technologies Executes Definitive Merger Agreement to Go Public on Nasdaq Through $450 Million Merger with SIM Acquisition Corp. I",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOaXVWT1JHcmFYa25WaV9oSWJZVnp5V0loRlpvU1d5V2tPTElrX3dvVU1OR3M5aUNhZE93cGxXSFpuaXFnaTBlMjFlTjY3Qks1Tzk4bFNDZXNCMW8xTzVGdERtQzFVSmRmQ2YyVmdteXJQdTZzcExPS2huX2I1UVp4bUZTTVVEcm5kYlNjT09tS0YwWmw4UDU1SHBnRVNRV3dmRnNZZUNiWHRwNEdleDhwdnBVWUx2c0syLWMtc2szWEtSX2kxMEJqVXZZazY3bDNfR0VNT1pEcC1VT1JfaTFOTS1zc2ZwaVZpYldJcHlMdW9VcHVkRkwwQ2RNbEQtNzlBNnJ5ODJYX3RTMW10a256TGFLNjRvZ2Z5OW1GQ0xsbTc0aTNOcS1BN2pESEZuRTdTY1E?oc=5",
-      "snippet": "TradingView",
-      "published": "2026-12-30T21:45:00+00:00"
+      "title": "Berger Paints India Limited Completes 100% Rocland Acquisition",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSmJSOXlpVmFaNVVPdG90TDNlZUMxeTRWbkZWUTFMajd5d0x0UHVJaVpuRVRZVUZQT2VxbHUxRWR1b0x3RTZVV2EzUkZGLVE2VWRJdTcyQWhtdzg4bHE4UUphZXhmaS1QZG81bVRwMWUxV3RreXF1X2dTQWdWMFgtSDdsYlN6YWcwQzZaNHpFYzR1WFV2?oc=5",
+      "snippet": "Multibagg AI",
+      "published": "2026-12-31T16:15:07+00:00"
     },
     {
       "n": 18,
-      "title": "Miami tech firm acquired by cybersecurity giant for $6.3 billion in all-cash deal",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcUZiYTY1cFpWN1p1cC1XTDJyVHZaRjRLOEl0ZTlyeTFaS29iZl9oRS1zQVAwUDV0bEd5VzhxeHBVRnNJV0R0OTNiWTBlYkNfUzhEMzJZZ3BfdlJjSkpsb19PMEhpZkFQaEdReGU5VDdGSHltUldEMFQzVEphVUh2YUpKdGg5V0I5eHB4MUtxbGF6VXdvNDVpZ0M1T21qei1WNG1jZQ?oc=5",
-      "snippet": "The Business Journals",
-      "published": "2026-12-31T17:13:00+00:00"
+      "title": "Magnolia Oil & Gas Is in Lead to Acquire WildFire for Over $4 Billion",
+      "source": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWmtLY0dNdjktSzUzMTNMeUZkb0Fqa2poNE14bmpUeS0xM00yODIzT2lHLXJnNmFreHoza0dybS1femRMV1FET1ZFbFBwcG1sSXNMeVR0QzZCclUxazBRVjF5X21kalpPUThLZU1kNFpJU3ZvN25QNWd3cjh6RzQ2ZlJvTDdrdmRWVzNwcFRiSFFjVVlHRXFicl9YSmtVQQ?oc=5",
+      "snippet": "EnergyNow.com",
+      "published": "2026-12-31T18:42:59+00:00"
     },
     {
       "n": 19,
-      "title": "Kingston Collection, Dartmouth Mall owners in acquisition talks, report says",
-      "source": "The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT2F4cWcyVEV3XzRUVjVYM190ZzVpeEtHZ09lTjZXOTVvMkRxNzZHWFJVSmk2b0FyYjZqbW1GaV9GZzFaUmY5ejhIaGdSbG9HRWJVLWFsSHBJWllLT1F2MVFkS0dhUG52bXhxRWNQZ2phZmFsZUcyWlNlVXFOWDFVLWo3elB0R0tTQl8tUks1NnlWMGdZQ1gzZlNUdWZVX3pOcEE?oc=5",
-      "snippet": "The Business Journals",
-      "published": "2026-12-31T16:55:00+00:00"
+      "title": "M&A: Magnolia Oil & Gas to Buy WildFire Energy in $4.06 Billion Deal",
+      "source": "EnergyNow.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcVBXM1dLLWlsb1FCVHVmZ29aejE5aUc5cldRczNkZ2tTNEY2elZNTGctQzJkWXU1ak9jTVVSQnc5RVhBSGs5QWpOeWVnc1pwRENIVWQ4eURYdlVIQ1JmRVFkZkJPTHJYUVowT1k0XzhoYzhCbEhRc0ZhRUpmZGN0cno3VUZUM0hmZUt3OGFQd0c1MjZqQnc?oc=5",
+      "snippet": "EnergyNow.com",
+      "published": "2026-12-31T18:32:37+00:00"
     },
     {
       "n": 20,
-      "title": "Array Technologies Surpasses 100 GW Delivered, Announces Shoals Merger",
-      "source": "kalkine.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDNTWjdENGhhN1ZPT3VSQ0dXX01YV2wxOWRPeHRwbmcyYmhaUXc0d2lKWF93VDNvZGx6VFowa2FzNEVWNEVEeFV4VkoyS2JYaG9iT0U5Y3MyR3RIbzYtbFVRTnFhZTJsc1FNNFNyTWQ3MDFIRG1CQnhfdGcyajNtWktwSHZveUNDWUNiUGdLMGZ1S3NXM2F3UzNLcnN6RnczYnBwakJYZkc0clF0?oc=5",
-      "snippet": "kalkine.com",
-      "published": "2026-12-31T16:23:37+00:00"
+      "title": "Magnolia Oil & Gas completes acquisition of WildFire Energy",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzBIRmZDQkFqTzFJUUQ2dnhLc2FLUDJrN3BZOWhtTVFWbTM1SVhaUVN4MEhQQ3ZSSG80ZDdLMUV1NjJVWnZrVktuV0dlLUozMjctU096bEd2MzdzMzQ5cWlKN3dDeld5bzRWMzVxSnNnRWZRRzJzbnplVXhMQ0RLdEItZlR1N2xCc3dJcERaT2dyRFU2S05jM3JsdDRqRnVzZ3k1S0RjUms2ZTZXcVZyWg?oc=5",
+      "snippet": "scanx.trade",
+      "published": "2026-12-13T08:37:23+00:00"
     },
     {
       "n": 21,
-      "title": "White House fires ally of former Trump official who criticized Iran war",
-      "source": "Politico",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3NwUElWMVNOZFp1c05ZRllsRDhVQktrZXc3aUY4RkJiNVBJcTZYUHR4Tm5xaS0waHF4bk9YMEV4V0tzNHUzWXctVS1VZnBqMlh0TlFSRFRLLVg2a0FreE4xTXFGalF3aWo4ODY0dHp5aVRsMWdKcVprTE96eWh4UU5fRWdGdkFf?oc=5",
-      "snippet": "Politico",
-      "published": "2026-12-31T17:40:00+00:00"
+      "title": "Baazar Style Retail plans Rs 400 crore High Spirit acquisition",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOXFoUGFmT3Z5aDkwdXFadEJSZnlIdkRPeXg5b01vbHBiRDY4MUJnZnZIbWM0T3d5YVF2Vy1GaTc2UTYwbVE2RF9ZNVJnNWp6NVdVTVdDQ1Rnc1o5a2NrRDZZZGp2dlhiTXRyRHlLZFpOOHRlNHU4WC0wNDc3NzZnRWNzQnZLS0RrZTJXS2JEWXhsQ2RmZ0E?oc=5",
+      "snippet": "Multibagg AI",
+      "published": "2027-01-01T18:17:33+00:00"
     },
     {
       "n": 22,
-      "title": "Why Is OppFi (OPFI) Stock Down Today? Called-Off BNCCORP Merger Deal",
-      "source": "GuruFocus",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVHJPNHNQSDYwVGFJNTNmZXBRWHVqVWVYRWVUbjFERW1fdGtzUmNLWEFFUWd1QUp5R2M5UXRweVpvTzYwQW1Zdk1ZOW8xcURXZFNqUl9lUzlqU3FrdFRuT2hLM3FtUi1Qb1VUU0ZqOEpmMktfbTh2Ym9qejNMTVVSeW1xdUVSNmpsTC1DVG1zZDFxaXAzblFKOEN1OF81eDhhRWxKbXNB?oc=5",
-      "snippet": "GuruFocus",
-      "published": "2026-12-31T16:11:57+00:00"
+      "title": "Acast agrees to buy Libsyn for an estimated $106 million in cash, Variety reports",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Bc3pXTjVzck1hdWVNckhlci1wemdqcmNZYkdYaEYxa1cwb2RCVmptbndzNC1ySjJpamVaZVRzV0tFN21zOTB5dEtoODRWeEwy?oc=5",
+      "snippet": "Digg",
+      "published": "2027-01-01T17:21:20+00:00"
     },
     {
       "n": 23,
-      "title": "Billionaire George Soros’ Fund Bought 3.6 Million Shares of a Power Company Just Months Before a $10.7 Billion Buyout Closed",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnJBRU4tNVNDejFvdld4R3d4eS14S0ZUUG8tQXdtOGxSR0p6YTBXY2Vsa29BcHhwdjlLRXVYaWFWQm9XNnZYOEV1NVdLUHNEVG9abDlWUFpxbUsxemwwcXZOb2NtaTg2dE1UZnlqeTRvbEVYeHZNbHNDc2dkZnk0TlkxbndVVGVCUzVkTVEwVUpLUzBiMWhYNHB5b1QzeTJBVGNj?oc=5",
-      "snippet": "Yahoo Finance",
-      "published": "2026-12-31T15:27:05+00:00"
+      "title": "Libsyn Announces Completion of Acquisition by Acast",
+      "source": "Newswire",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON0pDU2RpSk5UWTRPbkVMWTkxb3QxRDNacU1TNmJsQ1NtaW0tRk8wMmtLYkVpSkVsN0I0MTl2WGZ4QURBYW52bGhqUFMtMGJGWFdaR0E5LVpPQ1Z0TFdaQWJPZ2RBNTQtZzByMFJtRjdodWhEWC1CeG15LWJVMjRRWUhsLUpXdE12cHdQUWFPRTlKcnZBNHJxZGlIVXFKNUZ0UjEydWVQVndkSjBKZmE1X1k2R3NlMG9kZjBOWEk2U0lSYV9pelEtQ0Fn?oc=5",
+      "snippet": "Newswire",
+      "published": "2026-12-29T20:15:00+00:00"
     },
     {
       "n": 24,
-      "title": "CCC Intelligent Solutions Edges Up to $7.75 Following Stockholder Approval of Buyout",
-      "source": "재경일보",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WOVpTSjR4d0x4SFlNc1Y4RGFYT04tQUJ1M1BjWnh0M2ZOaDR2WTFSa3RNM3ROSFlEdXRONlBXdmxBM0JPQ3ZhWTRrMlg1UW5icWczTDE4SHVLM0MxbVgwVUFB?oc=5",
-      "snippet": "재경일보",
-      "published": "2026-12-31T15:19:00+00:00"
+      "title": "Imperial Brands says it could back £30.2 billion takeover proposal from Altria and Japan Tobacco",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqVWhVRFhnbHR0YzhjWnVLb2RBdEVDTTA5OEY2bTVLQWNEb1lpWkh4MzNsbWJVcmQyT2Q0ZUk0RmFxNkRkanpDMTRZX09HcG4xUVE?oc=5",
+      "snippet": "Digg",
+      "published": "2027-01-01T15:08:25+00:00"
     },
     {
       "n": 25,
-      "title": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire...",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSk1KWFZoSE1OZXU0OGxlM2RqX3h5MFdTQW4zR1phSzYzVWtpUjUwQUFpM1pndmNqbXJDRzZMOGRBZmtvYmQ2QkNSZDRuTW82eC1QamZwYWVZLTR3NlNhbWloWmFFUHhvNEIyN1NfUFJqcFB3Rml6X2FzYTJYNlo4SklwWEJVejNTMXdpcXBueEhwaVBhNzVlN0xRdG1wRXNpYks4Z3Zyem5TNUhlSkhBNjFRV01XbGxfVWlxeU13aGh6WVpnbHBZ?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-31T14:37:56+00:00"
+      "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+      "source": "Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0ydUhOWXZ0ZnVhbG5seV8ydkhPekxyejZnSUkxbG4tNUlZVndpZTJCUnpnZXZPcmttMWV5eTlVOFFEVGJzVGg5YUdoU3J3Tmo4b2xiOEZoSGVQUUlSbXFfMGJmeDlxeTVsOVVUM2RKOUc?oc=5",
+      "snippet": "Financial Times",
+      "published": "2026-12-23T13:37:25+00:00"
     },
     {
       "n": 26,
-      "title": "VANI: Vivani Medical Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits",
-      "source": "Quantisnow",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVENlTFRCbjVoU0g2QUtNbXRnMkVNQ2FWbTJYTllRb0FTaVpFSDBfdVV3Umt3aVJWTmNPU2g1Z3VpM2w1UDg5TDNKT1cxTFBjeVlFWGhpc1drTkpFczFvZWJyODcxZlZQbWc4VHFsRGlaaFZDOXo0YnpKZ3FCRFpDakNfLUdISmxoS1k3bVdnbjV2ZTR5WGxHWUNjNmxyTzVkbURCYXFIV1k?oc=5",
-      "snippet": "Quantisnow",
-      "published": "2026-12-31T14:15:37+00:00"
+      "title": "Altria and Japan Tobacco submit fourth takeover bid for Imperial Brands at £38.50 per share",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLVJTVG1MVkhsVE1QaGk4RGFtSTdsZFo2TFU2Y29jWldnY0o2RThmdTRGUVVsY2RwdDVzTWZaZnkyZkw1b2dUWm1zTzBKS1hOdGMzRUFrQ3lqS1RUMUFqUFYySE55dkdSODczXzRxV3RDX3dtLTZpcVRPcFlyR3h4V084LTNnZlZYNmZ6RUc2MHJNZlVUQ2pzWUVuZ3FTNG4wbk5BT0dObkI2Y3I1Q1RiM0pyMXh5VlJhbGQxZVBPVUlTSzlJOE45Wk5nM09vTjFTbFU2eS1SOEZndjBpRHhIclRZVWZoUzl1?oc=5",
+      "snippet": "TradingView",
+      "published": "2026-12-21T07:54:00+00:00"
     },
     {
       "n": 27,
-      "title": "2026 Pharma Flashback: Deals, Approvals, Trial Breakthroughs & Setbacks",
-      "source": "Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbXc2R0xKSWt6MzlGQW1oS2l5MUItaGVFcU1YbUJROFpNUjhBY1lIdmNpamNLNDI0aWw3ZGR3Z0JyY2tqNlB6ZTJiZUluMmFsenNUbWpvYlBQeW9panZpYmM2dGhURVh4Y1ZyaHEzU3ZxN2YzSFpERWx0dVdXSXg2SDV1ckdsYkl6SDBGZTlZWEYxQU9YbExQWGl1RGFnZUk?oc=5",
-      "snippet": "Nasdaq",
-      "published": "2026-12-31T14:09:00+00:00"
+      "title": "Altria and Japan Tobacco Increase Imperial Brands Takeover Bid to $36.4 Billion",
+      "source": "Goa Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSlk5VVc2akVva1Q3bHdNUkFMYmlTSFRrcVVjRVB1MG5yRXRRNWVBSTlpc25YSXJNZFJZUFpnRmE1dWRxeFFDeGxEYnM5SkZEaHRMU3NkR2xjMXh6VE5DV21Fc0JnUC1CS1cya0JrMHN1YlgwS3k2Q2VHZmJXSDEzVFdrZUJrVFFlM1RNZmh4NldNQmktOFZaSGZGdjBhR2NSVXFIUHN2Yw?oc=5",
+      "snippet": "Goa Chronicle",
+      "published": "2026-12-17T04:30:00+00:00"
     },
     {
       "n": 28,
-      "title": "PE Weekly: M&A Roundup Dec. 25-31",
-      "source": "ACG Insights",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2UUs5NEZWWmZPVGFsX0tkQkUwQXFkVkdFa2kxdndjUWJodDJRWkJ1dFk1WlB6VDVKcUJkQllpQXJYY1RTS04tQ2l0T1NsM2xxRmtYWTB4ZnpJV1EtdzcxQkJhc1NwV0NTcXZQSzZn?oc=5",
-      "snippet": "ACG Insights",
-      "published": "2026-12-31T14:00:57+00:00"
+      "title": "Imperial Brands provisionally backs ‘final’ US$38.5-billion Altria, Japan Tobacco takeover bid",
+      "source": "The Globe and Mail",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONXlCN1hFRWlRTHpHd200eVVMaUxNellvV0dZN3FYbmZaWDl6aGFwZHA0RW9LZ0h4VWt4TUNuNlg4X1gxT0RuM214dnR5ZzlJQXNOOGVMU2R2Ym13RFJPdVlHVVJBY0xRbmNCTF9UMVBFSFJuVDh4ZUxTY2RFRHdsUU9sTTQxRklBYVc5bThmZ0hSUVNRSGN6aVU1WVFCWlBuWU80VnZPeDJKLWxZaGU3ZnMzRDRYY0M4VDdv?oc=5",
+      "snippet": "The Globe and Mail",
+      "published": "2026-12-24T13:04:31+00:00"
+    },
+    {
+      "n": 29,
+      "title": "Altria, Japan Tobacco plan joint takeover bid for UK's Imperial Brands, Nikkei Asia reports",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcFNseGRmWnoyZjBIaWFnZkhUdG5BZVBXOHM5VnNRZlhRdVl5TUFjcF8tMDY5Q0JQbjhraDllR0xrbkt5LXNpVU5aSEZyTzF1VHVNUmVHMzBkZndFQjdibW9hbVBVQy1GekJPUVFDSzJwcjV4RU85ZU42dVVOYmZvUVBVOGppNWVLbkpRUzkwTnBFa1FtaVM1WExZSDBJbHhRSV9jVU5XSmp4TWM0N0ptRVUxTGhSbVpkRlo4eUFKYUltdjVNa1RWRG9Zcmc?oc=5",
+      "snippet": "Reuters",
+      "published": "2026-12-11T13:02:33+00:00"
+    },
+    {
+      "n": 30,
+      "title": "Altria, Japan Tobacco raise Imperial Brands takeover bid to £29bn",
+      "source": "Galaxy Television",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlpTYTZIcC1BTk9YR3g4bTVoSVdhNEJuWGFzYmVpMmpCeE5sRmdfSnd5aDYtOVBjQWd4ZFZfMHFvb0syV0pRSGE1U2dLTlVMVmN2a000UndfV0RwYTVYaVhBUTZ1NzFaUUdZSU9zbUJZY1FTdktVY0dIZjcwdkxDVGU3QVZocjRSZVkxNUdqRFdieWZXaHVDX1VWOTg3Slc1WU9vSTRfUXo3enFRanBpU25n?oc=5",
+      "snippet": "Galaxy Television",
+      "published": "2026-12-21T10:53:09+00:00"
+    },
+    {
+      "n": 31,
+      "title": "Video | Beats 360: Best Audio Wearable of 2026? | Tech360",
+      "source": "NDTV",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbjZaeWZBUUZjb0g1TzVWaGdSa1h1VmppRG42RFo4QVVkazN6ZzNuQVUwTkNFZUNxR2tPZUtLSWdXcmNfT1g3eDNWNDM4TVJWOUNZVVlweks0MUtaRDRSQ3hnT0luTTRQSDhITGRyVmtXTXJMM2N5eUJxVGRTMGpTY1RMbkdZOE0?oc=5",
+      "snippet": "NDTV",
+      "published": "2027-01-01T18:20:30+00:00"
+    },
+    {
+      "n": 32,
+      "title": "Ignatious",
+      "source": "yespress.io",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5VOHN3Y0VKa2U0Ymx1NjUtdWJ3SndEY2gtenV5X25uUm40dlJGa3lQNk9GOGpIczZaY2lBcWNTdklucTQ?oc=5",
+      "snippet": "yespress.io",
+      "published": "2027-01-01T17:34:40+00:00"
+    },
+    {
+      "n": 33,
+      "title": "MVP MMA executive Nakisa Bidarian releases statement after mass fighter releases",
+      "source": "MMA Fighting",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQU3cxN21ra1ZhcU9BeDFqWlFVeTI3eGdYWFQ3ak1NbHliTjZFNmp2RnQ5dGxVR3puWlQzU09mQ3V6OXg2ZlY3TndBZW1kaG94Rk55X09teEJIaFIweUp4RS1WNTVrTjdDZFExTUJEbjFCRDhVQXlNbVRGMmZOU2pSR0dNLU9BckpJYUg1QXFQQWhORklscmNjcU1RNFhzZm9MWWJTYVRVZVNjcHFhV0dYRV9KM0Y1QWk3STFPcS1XR00?oc=5",
+      "snippet": "MMA Fighting",
+      "published": "2027-01-01T17:16:26+00:00"
+    },
+    {
+      "n": 34,
+      "title": "Rett Crocker",
+      "source": "yespress.io",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVM2Y3aU4yM01oSGFzWVRZa1M2ODZ3VGgzNi1mZGNYbWlwcjhGejcwdG9iR0RmN2twS1RidWEtVm5jdzRWSUNZ?oc=5",
+      "snippet": "yespress.io",
+      "published": "2027-01-01T17:01:33+00:00"
+    },
+    {
+      "n": 35,
+      "title": "Former WilmerHale lawyer denies spying for China as investigators examine alleged relationships with U.S. diplomats",
+      "source": "Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mWEowYVVTTURqR3EtOXAzVDN5dnBMVEI2R2k1UXUwUkJWX09PLTAtWUprVF9lN011b0V1aTdQNVNJVnNqRTM0dnZ6OXQ3R3UyckdRRnBna2dCZWpkNDFXMXMwRE1qM1ZtSFNxM3AzY1gwRGpwUFE?oc=5",
+      "snippet": "Latin Times",
+      "published": "2027-01-01T16:35:04+00:00"
+    },
+    {
+      "n": 36,
+      "title": "JPMorgan in talks to let AI agents pay with Chase cards, The Information reports",
+      "source": "Digg",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9BMkhoNEhfQ29wNVhsdUFxanpDam5Ld0ZkazJNRk1KNWpLSGVlN2Fld25keTJPMzdPbFBCQUlnOUJHcjVR?oc=5",
+      "snippet": "Digg",
+      "published": "2027-01-01T16:20:06+00:00"
+    },
+    {
+      "n": 37,
+      "title": "NHAI tightens bid scrutiny, rejects below-cost offer",
+      "source": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUEZRSUp0VEFHSERXOGFQRXJuMUpwQTNwRHhuRUdCRWlBR01rMnBvcU9xT09sVnlIOGpHdmMwcTJmcWJxUm1PS19zMUl0Ti1FN0FxRmI2NzhsR2hqOFo3Q3FfdDI5VzRXUGpHT3kyVFN1VlJ5aE5ObHRORER4MWJVLWl4QUJxdUlUZWdURmwxbUtralBYM0hPQXQ5a2Jzd1dydlE2MDFqejI4ZmVNdXZDY2Q2WnVXdjNT0gG_AUFVX3lxTE5Ld2ZXMEo3ekJPdE8yc0dzeHR6QklSdmhFYnhmSXVKOTZIbWkxMHZGS3FMRE5ncVFtbmVfUVF2cFBNa25HbDhzLS10cmp3eWdNZFZ3OHVvOWVwU2hPYmU5d2x3MDhIZUlMZjVLWm5sdllmWFVseUFmT3o1OVhwckUzUWh2ZlozNGdlUUVUNTNhTEE0amttVU9BZVZYYmd2VzdxblE1SGNSaWh4T19feWNsWjlVOG54VUZ1RU5MZzh3?oc=5",
+      "snippet": "The Financial Express",
+      "published": "2027-01-01T16:11:30+00:00"
+    },
+    {
+      "n": 38,
+      "title": "Palo Alto Strategy Group",
+      "source": "yespress.io",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVU5TRnVIY2JneE04bjg0N01Od3BHa2pabmZiWnBBcFdQd3FQTVdQLUZJNkM1d0RnQi1JNTBBcVF3U096SUJMU3M5Q1VuNFAxOEhCbmRZcw?oc=5",
+      "snippet": "yespress.io",
+      "published": "2027-01-01T14:48:12+00:00"
     }
   ],
   "cited": [
@@ -501,16 +580,11 @@
     3,
     4,
     5,
-    6,
     7,
-    8,
     9,
     10,
     11,
     12,
-    13,
-    14,
-    15,
     16,
     17,
     18,
@@ -518,32 +592,92 @@
     20,
     21,
     22,
-    23
+    23,
+    24,
+    26,
+    27,
+    28,
+    31,
+    32,
+    33
   ],
   "invalid_citations": [
-    1
+    1,
+    2
   ],
-  "example_prompt": "Deal: Carlyle and GPI.\nStage: Announced.\n\nHeadlines:\n[1] Reuters, Dec 31 12:43 PM ET: Carlyle teams up with GPI founder Manzana's FM to take Italian firm private\n    Reuters\n[2] Dealroom, Dec 31 10:38 AM ET: Carlyle, GPI founder launch €434.8M bid to take Italian firm private\n    Dealroom\n[3] Private Equity Wire, Dec 31 10:30 AM ET: Carlyle backs founder-led take-private of Italy's GPI at €434.8m valuation\n    Private Equity Wire\n[4] Global Banking & Finance Review, Dec 31 05:26 AM ET: Carlyle, FM Launch €435M Offer to Take Italy's GPI Private\n    Global Banking & Finance Review\n\nWrite the subheading and sentences.",
+  "example_prompt": "Deal: Bridgepoint and EKF Diagnostics.\nStage: Rumored.\n\nHeadlines:\n[1] The Times, Jan 01 01:20 PM ET: Bridgepoint in takeover approach for EKF Diagnostics\n    The Times\n[2] Sky News, Jan 01 07:00 AM ET: Bridgepoint eyes take-private of London-listed EKF Diagnostics\n    Sky News\n\nWrite the subheading and sentences.",
   "retrieval": [
     {
-      "deal": "Carlyle / GPI",
-      "query": "Carlyle GPI acquisition merger deal",
+      "deal": "Bridgepoint / EKF Diagnostics",
+      "query": "Bridgepoint EKF Diagnostics acquisition merger deal",
       "hits": [
         {
+          "n": 1,
+          "similarity": 0.773
+        },
+        {
           "n": 2,
-          "similarity": 0.769
+          "similarity": 0.732
+        }
+      ]
+    },
+    {
+      "deal": "Perion shareholders / Affle",
+      "query": "Perion shareholders Affle acquisition merger deal",
+      "hits": [
+        {
+          "n": 5,
+          "similarity": 0.812
+        },
+        {
+          "n": 6,
+          "similarity": 0.808
+        },
+        {
+          "n": 7,
+          "similarity": 0.807
+        },
+        {
+          "n": 8,
+          "similarity": 0.806
         },
         {
           "n": 3,
-          "similarity": 0.749
+          "similarity": 0.796
         },
         {
           "n": 4,
-          "similarity": 0.748
+          "similarity": 0.792
+        }
+      ]
+    },
+    {
+      "deal": "CrowdStrike / Zscaler",
+      "query": "CrowdStrike Zscaler acquisition merger deal",
+      "hits": [
+        {
+          "n": 11,
+          "similarity": 0.869
         },
         {
-          "n": 1,
-          "similarity": 0.746
+          "n": 12,
+          "similarity": 0.832
+        },
+        {
+          "n": 13,
+          "similarity": 0.825
+        },
+        {
+          "n": 14,
+          "similarity": 0.788
+        },
+        {
+          "n": 9,
+          "similarity": 0.787
+        },
+        {
+          "n": 15,
+          "similarity": 0.781
         }
       ]
     },
@@ -552,109 +686,93 @@
       "query": "Berger Paints Rocland acquisition merger deal",
       "hits": [
         {
-          "n": 5,
+          "n": 16,
           "similarity": 0.892
         },
         {
-          "n": 6,
+          "n": 17,
           "similarity": 0.849
         }
       ]
     },
     {
-      "deal": "Blueport Acquisition / SingAuto",
-      "query": "Blueport Acquisition SingAuto acquisition merger deal",
-      "hits": [
-        {
-          "n": 8,
-          "similarity": 0.857
-        },
-        {
-          "n": 7,
-          "similarity": 0.839
-        }
-      ]
-    },
-    {
-      "deal": "Zscaler / CrowdStrike",
-      "query": "Zscaler CrowdStrike acquisition merger deal",
-      "hits": [
-        {
-          "n": 11,
-          "similarity": 0.861
-        },
-        {
-          "n": 12,
-          "similarity": 0.826
-        },
-        {
-          "n": 13,
-          "similarity": 0.816
-        },
-        {
-          "n": 14,
-          "similarity": 0.776
-        },
-        {
-          "n": 15,
-          "similarity": 0.773
-        },
-        {
-          "n": 9,
-          "similarity": 0.771
-        }
-      ]
-    },
-    {
-      "deal": "SIM / American Industrial Technologies",
-      "query": "SIM American Industrial Technologies acquisition merger deal",
-      "hits": [
-        {
-          "n": 16,
-          "similarity": 0.908
-        },
-        {
-          "n": 17,
-          "similarity": 0.856
-        }
-      ]
-    },
-    {
-      "deal": "Cybersecurity giant / Miami tech firm",
-      "query": "Cybersecurity giant Miami tech firm acquisition merger deal",
-      "hits": [
-        {
-          "n": 18,
-          "similarity": 0.884
-        }
-      ]
-    },
-    {
-      "deal": "Kingston Collection / Dartmouth Mall",
-      "query": "Kingston Collection Dartmouth Mall acquisition merger deal",
+      "deal": "Magnolia Oil & Gas / WildFire",
+      "query": "Magnolia Oil & Gas WildFire acquisition merger deal",
       "hits": [
         {
           "n": 19,
-          "similarity": 0.833
+          "similarity": 0.86
+        },
+        {
+          "n": 18,
+          "similarity": 0.854
+        },
+        {
+          "n": 20,
+          "similarity": 0.849
         }
       ]
     },
     {
-      "deal": "Shoals / Array Technologies",
-      "query": "Shoals Array Technologies acquisition merger deal",
+      "deal": "Baazar Style Retail / High Spirit",
+      "query": "Baazar Style Retail High Spirit acquisition merger deal",
       "hits": [
         {
-          "n": 20,
-          "similarity": 0.807
+          "n": 21,
+          "similarity": 0.816
+        }
+      ]
+    },
+    {
+      "deal": "Acast / Libsyn",
+      "query": "Acast Libsyn acquisition merger deal",
+      "hits": [
+        {
+          "n": 23,
+          "similarity": 0.839
+        },
+        {
+          "n": 22,
+          "similarity": 0.826
+        }
+      ]
+    },
+    {
+      "deal": "Imperial Brands / Altria and Japan Tobacco",
+      "query": "Imperial Brands Altria and Japan Tobacco acquisition merger deal",
+      "hits": [
+        {
+          "n": 25,
+          "similarity": 0.868
+        },
+        {
+          "n": 26,
+          "similarity": 0.868
+        },
+        {
+          "n": 27,
+          "similarity": 0.867
+        },
+        {
+          "n": 28,
+          "similarity": 0.866
+        },
+        {
+          "n": 29,
+          "similarity": 0.866
+        },
+        {
+          "n": 30,
+          "similarity": 0.865
         }
       ]
     }
   ],
   "stats": {
-    "headlines_fetched": 197,
-    "headlines_new": 110,
-    "index_size": 2539,
-    "deals_found": 39,
+    "headlines_fetched": 198,
+    "headlines_new": 88,
+    "index_size": 2521,
+    "deals_found": 36,
     "deals_shown": 8,
     "extraction_calls": 10,
     "llm_calls": 19
